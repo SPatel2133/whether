@@ -26,7 +26,7 @@ class FetchError(Exception):
 
 class Fetcher:
     def __init__(self, cache_dir, timeout_s=30, max_retries=5, backoff_s=1.5, min_interval_s=0.25,
-                 offline=False, opener=None):
+                 offline=False, opener=None, store=True):
         self.cache_dir = Path(cache_dir)
         self.timeout_s = timeout_s
         self.max_retries = max_retries
@@ -34,6 +34,7 @@ class Fetcher:
         self.min_interval_s = min_interval_s
         self.offline = offline
         self.opener = opener or urllib.request.urlopen
+        self.store = store  # False: every request goes to the network and nothing is written to disk
         self._last = 0.0
         self.manifest_path = self.cache_dir / "manifest.jsonl"
 
@@ -54,6 +55,8 @@ class Fetcher:
         return d / f"{h}.body", d / f"{h}.meta.json"
 
     def _manifest(self, rec):
+        if not self.store:
+            return
         self.manifest_path.parent.mkdir(parents=True, exist_ok=True)
         with open(self.manifest_path, "a") as f:
             f.write(canonical_json(rec) + "\n")
@@ -61,7 +64,7 @@ class Fetcher:
     def get(self, provider, base, endpoint, params=None):
         key, norm = self.request_key(provider, endpoint, params)
         body_p, meta_p = self._paths(provider, key)
-        if body_p.exists() and meta_p.exists():
+        if self.store and body_p.exists() and meta_p.exists():
             meta = json.loads(meta_p.read_text())
             body = body_p.read_bytes()
             if sha256_bytes(body) == meta["sha256"]:
@@ -86,9 +89,10 @@ class Fetcher:
                     raise urllib.error.HTTPError(url, status, "bad status", None, None)
                 meta = {"provider": provider, "endpoint": endpoint, "params": norm, "url": url,
                         "sha256": sha256_bytes(body), "retrieved_utc": utc_now_iso(), "status": status,
-                        "bytes": len(body), "path": str(body_p), "attempts": attempt + 1}
-                atomic_write(body_p, body)
-                atomic_write(meta_p, json.dumps(meta, sort_keys=True))
+                        "bytes": len(body), "path": str(body_p) if self.store else None, "attempts": attempt + 1}
+                if self.store:
+                    atomic_write(body_p, body)
+                    atomic_write(meta_p, json.dumps(meta, sort_keys=True))
                 self._manifest({"ok": True, **meta})
                 return body, meta
             except urllib.error.HTTPError as e:

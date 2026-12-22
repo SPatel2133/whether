@@ -102,6 +102,25 @@ def parse_candle(c):
     }
 
 
+def live_candle(c):
+    """A candle from the live endpoint in the archive's shape (`close` instead of `close_dollars`), which parse_candle reads.
+
+    The live format was checked on 2026-12-22 against all 285 candles of 30 open contracts. Prices are decimal-dollar
+    strings, and `price.close_dollars` is missing when nothing traded. Anything else raises, so a changed format is a
+    failed capture and never a wrong price."""
+    def dollars(side, required=True):
+        value = (c.get(side) or {}).get("close_dollars")
+        if value is None and not required:
+            return None
+        if not isinstance(value, str) or "." not in value or not 0 <= float(value) <= 1:
+            raise ValueError(f"unrecognised live candle {side} {value!r}")
+        return value
+
+    return {"end_period_ts": int(c["end_period_ts"]), "yes_bid": {"close": dollars("yes_bid")},
+            "yes_ask": {"close": dollars("yes_ask")}, "price": {"close": dollars("price", required=False)},
+            "volume": c["volume_fp"], "open_interest": c["open_interest_fp"]}
+
+
 def is_archived(market, cutoff_data):
     st = parse_iso(cutoff_data.get("market_settled_ts"))
     ts = parse_iso(market.get("settlement_ts")) or parse_iso(market.get("close_time"))

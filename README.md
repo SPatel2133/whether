@@ -4,6 +4,9 @@ Can a model beat Kalshi weather markets?
 
 **A well-measured null:** Pre-registered on 1,140 events in 5 cities, recalibration Δ = −0.0063 nats [−0.0146, +0.0016] was not supported. No supported profit after fees: −$0.0010/event [−$0.0049, +$0.0028].
 
+**Next, registered and not yet run:** [v4](docs/v4-preregistration.md) will test v3's best exploratory lead, recalibration at 14:00, on days
+that had not happened when it was registered. It has no data and no result yet.
+
 ![Paper P&L per strategy after fees](docs/figures/pnl_0800.svg)
 
 [Live demo](https://spatel2133.github.io/whether/demo/) · [Full report](evidence/v3/REPORT.md)
@@ -25,10 +28,31 @@ trust a null result is the point of the project.
 | [v1](evidence/nyc-0800-v1/REPORT.md) NYC, 287 events | Does an adaptive market + weather blend beat a fixed blend? | No: Δ = +0.0001 nats, 95% CI [−0.00005, +0.0003]. The fixed blend puts 100% weight on the market. |
 | [v2](evidence/nyc-0800-v2/REPORT.md) NYC, 287 events | Do a full-day forecast proxy and morning observations help? | Weather model improves by 0.16 nats (CI [−0.22, −0.10]), but it still trails the market (1.44 vs 0.99), and blends stay ≈ market. |
 | [v3](evidence/v3/REPORT.md) 5 new cities, 1,140 events | Pre-registered: does sharpening market odds (p^α, α ≈ 1.2) help, and is it profitable after fees? | Log loss Δ = −0.0063, CI [−0.0146, +0.0016]: not supported. P&L = −$0.0010 per event, CI [−0.0049, +0.0028]: no supported profit. A post-hoc leak-free rerun (pooled fit only on data before the first test day) agrees. |
+| [v4](docs/v4-preregistration.md) the same 5 cities, future days | Pre-registered: does v3's exploratory 14:00 gain hold on new days? | **Not run yet.** Window 2027-01-11 to 2027-08-22, scored once on 2027-08-30, at least 850 events. |
 
 The weather model loses money (−$0.053 per event), and buying the favourite breaks even before fees but loses after them.
 Later in the day the market's lead over the weather model *grows*, from 0.46 to 0.62 nats. The exploratory 14:00 cutoff shows
-the strongest calibration gain (Δ −0.019, CI excludes 0), which is the hypothesis for a future pre-registered test.
+the strongest calibration gain (Δ −0.019, CI excludes 0). That is a lead and not a result; v4 is the test of it.
+
+## v4: registered, not yet run
+
+What exists so far is the registration and the code that enforces it:
+- **One frozen hypothesis.** v3's α, unchanged, must beat raw market odds by at least 0.01 nats with a 7-day CI below 0. A hash pins every
+  registered value, and the registration says in advance what counts as failure.
+- **A sample size from v3's own variance.** 850 events, or 170 days of five cities, give 80% power to detect a gain of 0.0154 nats, which
+  is what v3 showed when all five cities were live (`scripts/v4_power.py`). The window holds 1,120.
+- **A daily collector.** `collect` stores quotes, forecast and observations as of the cutoff, one write-once record per city and day with
+  SHA-256 manifests. Missed days are recorded with a reason and never filled in. It never reads outcomes.
+- **Sealed scoring.** `seal` freezes predictions after the window closes. `score` refuses before the registered date and sample size,
+  without a committed seal, or a second time.
+
+```sh
+.venv/bin/python -m forecast_lab --config configs/v4-live-1400.toml collect   # then, after the window: seal, commit, score
+```
+
+The new Weather Company rule wording was read from open contracts and is matched exactly
+([docs/settlement-regimes.md](docs/settlement-regimes.md)). The live price, forecast and observation feeds were read once for all five
+cities, without recording anything. No capture has been stored yet. Operating steps: [docs/CHECKPOINT.md](docs/CHECKPOINT.md#v4-live-test).
 
 ## How it works
 
@@ -60,7 +84,8 @@ Engineering choices worth a look:
 - **Reproducibility.** Every HTTP response is cached by request key with sha256 manifests. Rebuilds are byte-identical (tests check
   feature hashes and golden replay fingerprints), and the per-event evidence is committed as deterministic gzip with checksums.
 - **Data audit findings, fixed rather than ignored.** Kalshi switched settlement source from the NWS to The Weather Company on
-  2026-08-14, so only NWS-regime days are used. Candles appear only when the order book changes, so quotes carry forward under a
+  2026-08-14, so v1 to v3 use only NWS days, v4 will use only Weather Company days, and the code refuses to mix them
+  ([docs/settlement-regimes.md](docs/settlement-regimes.md)). Candles appear only when the order book changes, so quotes carry forward under a
   24 h freshness rule. Empty books are excluded. The NWS climate day runs midnight to midnight *standard* time, which v2 got wrong
   and v3 corrects ([docs/v2-erratum.md](docs/v2-erratum.md)).
 
@@ -87,23 +112,26 @@ Kalshi and IEM payloads are not committed because their redistribution terms are
 .venv/bin/python -m pytest -q          # offline; tests that need the data cache skip without it
 .venv/bin/python -m ruff check .
 .venv/bin/python scripts/make_figures.py   # figures from committed evidence
+.venv/bin/python scripts/v4_power.py       # recompute and check v4's sample size
 ```
 
 Full pipeline commands (download → build → fit → evaluate → backtest → pooled) are in [docs/CHECKPOINT.md](docs/CHECKPOINT.md);
-experiment specs are in [docs/experiment.md](docs/experiment.md) and [docs/v3-preregistration.md](docs/v3-preregistration.md).
+experiment specs are in [docs/experiment.md](docs/experiment.md), [docs/v3-preregistration.md](docs/v3-preregistration.md) and
+[docs/v4-preregistration.md](docs/v4-preregistration.md).
 
 ## Limitations
 
 - Fills are assumed in full at the quoted bid/ask; the candles carry no depth. This is the main optimism in the backtest.
 - MOS publication time is assumed to be runtime + 7.5 h (archive timestamps record model runtime only), with an 11 h strict rerun.
 - The current fee schedule (effective 2026-07-07) is applied to the whole history.
-- Weather-Company-regime days, Denver and some ambiguous older rule wordings are excluded by design.
+- v1 to v3 exclude Weather Company days, Denver and some ambiguous older rule wordings by design.
+- v3's α was fitted on NWS-settled days. If v4 fails, it cannot say whether the new settlement source or luck in v3 is the reason.
 
 ## Layout
 
 | Path | Contents |
 |---|---|
-| `forecast_lab/` | `fetch` (cache, retries), `kalshi`, `contracts` (rules → buckets/labels), `weather` (MOS/ASOS), `replay` (as-of snapshot), `dataset`, `models`, `evaluation`, `backtest`, `pooled`, `service` + `demo` |
+| `forecast_lab/` | `fetch` (cache, retries), `kalshi`, `contracts` (rules → buckets/labels), `weather` (MOS/ASOS), `replay` (as-of snapshot), `dataset`, `models`, `evaluation`, `backtest`, `pooled`, `service` + `demo`; for v4: `v4` (registered values), `collect`, `sealed` |
 | `configs/` | one frozen TOML per experiment / city / cutoff |
 | `evidence/` | reports, summaries, sealed predictions, trades, checksums |
 | `docs/` | experiment specs, pre-registration, fees, erratum, figures |

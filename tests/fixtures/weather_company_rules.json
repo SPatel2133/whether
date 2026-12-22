@@ -1,0 +1,336 @@
+{
+ "about": "Open Weather Company contracts for 2026-12-22, read 2026-12-22T01:38Z from GET /markets?event_ticker=. Holds no price and no result. Rule sentences are kept as SHA-256 only.",
+ "event_date": "2026-12-22",
+ "events": {
+  "chi": {
+   "event_id": "KXHIGHCHI-26DEC22",
+   "place": "Chicago (CLIMDW)",
+   "contracts": [
+    {
+     "ticker": "KXHIGHCHI-26DEC22-B53.5",
+     "strike_type": "between",
+     "floor_strike": 53,
+     "cap_strike": 54,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:26.637905Z",
+     "rules_primary_sha256": "33b6492dadaf4b462139058e0fa0583c2362dd0c4f2f6a292b56cf7be28c6072"
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC22-B55.5",
+     "strike_type": "between",
+     "floor_strike": 55,
+     "cap_strike": 56,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:26.637905Z",
+     "rules_primary_sha256": "de208d2897f7dea159dffddd01528c8282e3acff35577e56b0b0c8df794e029a"
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC22-B57.5",
+     "strike_type": "between",
+     "floor_strike": 57,
+     "cap_strike": 58,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:26.637905Z",
+     "rules_primary_sha256": "c0842ef2e0c68eae03fe38009ed684c89cccc54827b0b4e9d55c5fbc95000eb4"
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC22-B59.5",
+     "strike_type": "between",
+     "floor_strike": 59,
+     "cap_strike": 60,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:26.637905Z",
+     "rules_primary_sha256": "4f52a3e3eb59f137b0740a01e1cea27677d919f742f35ed73fc515d6a9228edc"
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC22-T53",
+     "strike_type": "less",
+     "floor_strike": null,
+     "cap_strike": 53,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:26.637905Z",
+     "rules_primary_sha256": "c08865e4af449a54310fa858f2c11543e76a7bc4938a86d5df4cf3ec25ea6423"
+    },
+    {
+     "ticker": "KXHIGHCHI-26DEC22-T60",
+     "strike_type": "greater",
+     "floor_strike": 60,
+     "cap_strike": null,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:26.637905Z",
+     "rules_primary_sha256": "09063f87d1e83467f2e856c7e5e76c89e6c0045384a0f8e94c5613a9caa138d4"
+    }
+   ]
+  },
+  "mia": {
+   "event_id": "KXHIGHMIA-26DEC22",
+   "place": "Miami (CLIMIA)",
+   "contracts": [
+    {
+     "ticker": "KXHIGHMIA-26DEC22-B76.5",
+     "strike_type": "between",
+     "floor_strike": 76,
+     "cap_strike": 77,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:29.343322Z",
+     "rules_primary_sha256": "8c8d63138f1a7ea5a5576cf5f5f44755b8fc5c76fe3c2d74bad7cf7a9d73f56d"
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC22-B78.5",
+     "strike_type": "between",
+     "floor_strike": 78,
+     "cap_strike": 79,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:29.343322Z",
+     "rules_primary_sha256": "d191ce941e5b4261f5119140827ed6447eba08998a9ca9b80d0b84413700725b"
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC22-B80.5",
+     "strike_type": "between",
+     "floor_strike": 80,
+     "cap_strike": 81,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:29.343322Z",
+     "rules_primary_sha256": "94a9f133691e91d3f48a824d98320ac252a88918d25d8df8347055ce046ae613"
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC22-B82.5",
+     "strike_type": "between",
+     "floor_strike": 82,
+     "cap_strike": 83,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:29.343322Z",
+     "rules_primary_sha256": "22b793daa96f61fcab26052285acc9aabaa77084bff9c3f8c5fcbac08c0dbd4d"
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC22-T76",
+     "strike_type": "less",
+     "floor_strike": null,
+     "cap_strike": 76,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:29.343322Z",
+     "rules_primary_sha256": "3c7cb8317fbc24f64706d7cb1f3c7dc72a6d0e1c32a53e41a95264d41dd71521"
+    },
+    {
+     "ticker": "KXHIGHMIA-26DEC22-T83",
+     "strike_type": "greater",
+     "floor_strike": 83,
+     "cap_strike": null,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:29.343322Z",
+     "rules_primary_sha256": "96f96de386383faa5e9fee1c3353b01f9e2e1c67d354af09d6140f935d3432e4"
+    }
+   ]
+  },
+  "aus": {
+   "event_id": "KXHIGHAUS-26DEC22",
+   "place": "Austin (CLIAUS)",
+   "contracts": [
+    {
+     "ticker": "KXHIGHAUS-26DEC22-B72.5",
+     "strike_type": "between",
+     "floor_strike": 72,
+     "cap_strike": 73,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:27.301751Z",
+     "rules_primary_sha256": "d26ced5cb5b1ed4246a5aee177077e52f832d1719d27f308940f5eceeff3ad44"
+    },
+    {
+     "ticker": "KXHIGHAUS-26DEC22-B74.5",
+     "strike_type": "between",
+     "floor_strike": 74,
+     "cap_strike": 75,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:27.301751Z",
+     "rules_primary_sha256": "38c8a39147e7582b2f173fabe9436ee38f29c1eefc7715431dcf99bdd2fa3869"
+    },
+    {
+     "ticker": "KXHIGHAUS-26DEC22-B76.5",
+     "strike_type": "between",
+     "floor_strike": 76,
+     "cap_strike": 77,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:27.301751Z",
+     "rules_primary_sha256": "22a28c500da3c08006c0c1251c440f274b5d04e7f5cf2e1d4fffc3216f63a099"
+    },
+    {
+     "ticker": "KXHIGHAUS-26DEC22-B78.5",
+     "strike_type": "between",
+     "floor_strike": 78,
+     "cap_strike": 79,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:27.301751Z",
+     "rules_primary_sha256": "a5564eeefc12162420cae92700f636f6628e7cd20536554b26f1e4729b1a8d67"
+    },
+    {
+     "ticker": "KXHIGHAUS-26DEC22-T72",
+     "strike_type": "less",
+     "floor_strike": null,
+     "cap_strike": 72,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:27.301751Z",
+     "rules_primary_sha256": "bcaae83e611f6396472d25fe9f6b7e622dd3d208d1a57d2bb4ead218db267dd0"
+    },
+    {
+     "ticker": "KXHIGHAUS-26DEC22-T79",
+     "strike_type": "greater",
+     "floor_strike": 79,
+     "cap_strike": null,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T05:59:00Z",
+     "created_time": "2026-12-21T10:31:27.301751Z",
+     "rules_primary_sha256": "8ff0a33aaaf73bbf1235dc36cb2069b3fab1b87bcd86916a9a415c1e02d3ca2e"
+    }
+   ]
+  },
+  "lax": {
+   "event_id": "KXHIGHLAX-26DEC22",
+   "place": "Los Angeles (CLILAX)",
+   "contracts": [
+    {
+     "ticker": "KXHIGHLAX-26DEC22-B61.5",
+     "strike_type": "between",
+     "floor_strike": 61,
+     "cap_strike": 62,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T07:59:00Z",
+     "created_time": "2026-12-21T10:31:34.330173Z",
+     "rules_primary_sha256": "15f0c0a21c34bd572348759e37d27286505b7a38c4800c87edbb47882680eaec"
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC22-B63.5",
+     "strike_type": "between",
+     "floor_strike": 63,
+     "cap_strike": 64,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T07:59:00Z",
+     "created_time": "2026-12-21T10:31:34.330173Z",
+     "rules_primary_sha256": "102d5adfb6f389146c035fdf947f11b2cfd60b5bbcf4a853e1b110df4babfddf"
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC22-B65.5",
+     "strike_type": "between",
+     "floor_strike": 65,
+     "cap_strike": 66,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T07:59:00Z",
+     "created_time": "2026-12-21T10:31:34.330173Z",
+     "rules_primary_sha256": "d604653e144ac324a96d34e868e4cbec0da11ef660c3012b1e37cc5f076c2100"
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC22-B67.5",
+     "strike_type": "between",
+     "floor_strike": 67,
+     "cap_strike": 68,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T07:59:00Z",
+     "created_time": "2026-12-21T10:31:34.330173Z",
+     "rules_primary_sha256": "2519a20f9e10db92d2e280e9ec960158bd33aa58d52a0a013d6b0905bec1b8b9"
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC22-T61",
+     "strike_type": "less",
+     "floor_strike": null,
+     "cap_strike": 61,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T07:59:00Z",
+     "created_time": "2026-12-21T10:31:34.330173Z",
+     "rules_primary_sha256": "526257cbef8ecc18926d39bdf9aaa2d992155cbb0e8639c96cd368284b143537"
+    },
+    {
+     "ticker": "KXHIGHLAX-26DEC22-T68",
+     "strike_type": "greater",
+     "floor_strike": 68,
+     "cap_strike": null,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T07:59:00Z",
+     "created_time": "2026-12-21T10:31:34.330173Z",
+     "rules_primary_sha256": "ee9c0da8071b18ee238c2d38dace51981cb84bd12d74f416e478136882a77e64"
+    }
+   ]
+  },
+  "phil": {
+   "event_id": "KXHIGHPHIL-26DEC22",
+   "place": "Philadelphia (CLIPHL)",
+   "contracts": [
+    {
+     "ticker": "KXHIGHPHIL-26DEC22-B47.5",
+     "strike_type": "between",
+     "floor_strike": 47,
+     "cap_strike": 48,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:33.725238Z",
+     "rules_primary_sha256": "f8ad60a3f44085249a1d89229a5653671474fd6c4ad7383da04704165be39b05"
+    },
+    {
+     "ticker": "KXHIGHPHIL-26DEC22-B49.5",
+     "strike_type": "between",
+     "floor_strike": 49,
+     "cap_strike": 50,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:33.725238Z",
+     "rules_primary_sha256": "af2f1faddc5de70ae6edcfc9b4ccc02b69890d6dfe5ad564fe43b577ffb011e7"
+    },
+    {
+     "ticker": "KXHIGHPHIL-26DEC22-B51.5",
+     "strike_type": "between",
+     "floor_strike": 51,
+     "cap_strike": 52,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:33.725238Z",
+     "rules_primary_sha256": "b276c67e3e487b47c1baf75ffcffbe2732ab87edd43d32f339db7c9352dd9e43"
+    },
+    {
+     "ticker": "KXHIGHPHIL-26DEC22-B53.5",
+     "strike_type": "between",
+     "floor_strike": 53,
+     "cap_strike": 54,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:33.725238Z",
+     "rules_primary_sha256": "6d9cea91ea417d3f997046feab5efce4719c736c54b96abe48f88300dd4d4ce3"
+    },
+    {
+     "ticker": "KXHIGHPHIL-26DEC22-T47",
+     "strike_type": "less",
+     "floor_strike": null,
+     "cap_strike": 47,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:33.725238Z",
+     "rules_primary_sha256": "162fd2b14184228d1d81a51408e91f5d845c1259d2d0d70c57a9540c769b5101"
+    },
+    {
+     "ticker": "KXHIGHPHIL-26DEC22-T54",
+     "strike_type": "greater",
+     "floor_strike": 54,
+     "cap_strike": null,
+     "open_time": "2026-12-21T15:00:00Z",
+     "close_time": "2026-12-23T04:59:00Z",
+     "created_time": "2026-12-21T10:31:33.725238Z",
+     "rules_primary_sha256": "59382c68ab0e9c449a53d13fd951f421752f249215740aa6923426d2bcdc7ac1"
+    }
+   ]
+  }
+ }
+}

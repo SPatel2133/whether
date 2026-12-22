@@ -1,4 +1,8 @@
-"""Dated eligibility and interval normalization from actual contract rule text."""
+"""Dated eligibility and interval normalization from actual contract rule text.
+
+Two sources have settled these series: the National Weather Service up to 2026-08-13 and The Weather Company from
+2026-08-14. An event belongs to the one source its rules name. Each config accepts one source, and a text that names both
+or neither is rejected (docs/settlement-regimes.md)."""
 import re
 from datetime import date, datetime
 
@@ -10,6 +14,20 @@ NEG_INF = None  # open lower tail
 POS_INF = None  # open upper tail
 
 MONTHS = {m: i for i, m in enumerate(["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"], 1)}
+
+NWS, TWC, UNKNOWN = "NWS", "TWC", "UNKNOWN"
+SOURCE_NAMES = {NWS: "National Weather Service", TWC: "The Weather Company"}
+
+# The Weather Company sentence, read from the 30 open contracts for 2026-12-22 in v4's five cities. Strict on purpose: if
+# Kalshi changes the sentence, events are rejected as unknown_rule_wording instead of guessed at. Then set
+# TWC_WORDING_CONFIRMED to False until the new text has been read (docs/settlement-regimes.md). Nothing parsed under an
+# unconfirmed wording may be scored.
+TWC_WORDING_CONFIRMED = True
+TWC_PARSE_VERSION = "rules-twc-v1" if TWC_WORDING_CONFIRMED else "rules-twc-v1-unconfirmed"
+RE_TWC_RULE = re.compile(
+    r"If the maximum temperature recorded at [A-Z][A-Za-z .]+ \(CLI[A-Z]{3}\) for (?P<date>[A-Z][a-z]{2,8} \d{1,2}, \d{4}), "
+    r"is (?:between -?\d+--?\d+|greater than -?\d+|less than -?\d+)° fahrenheit according to The Weather Company, "
+    r"then the market resolves to Yes\.")
 
 RE_BETWEEN = re.compile(r"is between (-?\d+)-(-?\d+)°")
 RE_GREATER = re.compile(r"is greater than (-?\d+)°")
@@ -24,14 +42,44 @@ def event_date_from_ticker(event_ticker):
     return date(2000 + int(m.group(1)), MONTHS[m.group(2)], int(m.group(3)))
 
 
+def event_ticker(series, event_date):
+    """The inverse of event_date_from_ticker, e.g. KXHIGHCHI-27JAN11."""
+    month = next(name for name, number in MONTHS.items() if number == event_date.month)
+    return f"{series}-{event_date.year % 100:02d}{month}{event_date.day:02d}"
+
+
 def rule_regime(text):
+    """The settlement source a rule text names. Naming both sources, or neither, is UNKNOWN."""
     if not text:
         return None
-    if "National Weather Service" in text:
-        return "NWS"
-    if "The Weather Company" in text:
-        return "TWC"
-    return "UNKNOWN"
+    named = [regime for regime, name in SOURCE_NAMES.items() if name in text]
+    return named[0] if len(named) == 1 else UNKNOWN
+
+
+def accepted_regime(cfg):
+    """The one settlement source a config accepts. Every config before v4 is NWS."""
+    return cfg.get("regime", NWS)
+
+
+def require_regime(rows, regime, where):
+    """Stop if any row was settled by another source, so that two regimes never meet in one fit, score or pool."""
+    others = sorted({str(row.get("regime")) for row in rows} - {regime})
+    if others:
+        raise ValueError(f"{where} accepts {regime}-settled events only, but got {', '.join(others)}")
+
+
+def twc_wording_matches(text, event_date):
+    """Whether a rule text is exactly the known Weather Company sentence, for this event date."""
+    match = RE_TWC_RULE.fullmatch(" ".join((text or "").split()))
+    return bool(match and event_date) and _rule_date(match.group("date")) == event_date
+
+
+def _rule_date(text):
+    month, day, year = text.replace(",", "").split()
+    try:
+        return date(int(year), MONTHS[month[:3].upper()], int(day))
+    except (KeyError, ValueError):
+        return None
 
 
 def parse_interval(market):
@@ -102,10 +150,13 @@ def contains(lo, hi, t):
     return (lo is None or t >= lo) and (hi is None or t <= hi)
 
 
-def normalize_event(event_ticker, markets, cutoff_utc, station_phrase=None):
+def normalize_event(event_ticker, markets, cutoff_utc, station_phrase=None, regime=NWS):
     """Build the event rules record (no outcome fields) plus a separate label record.
 
-    cutoff_utc: datetime. Eligibility universe = contracts created and open at the cutoff."""
+    cutoff_utc: datetime. Eligibility universe = contracts created and open at the cutoff.
+    regime: the settlement source the caller accepts. Events settled by the other one are excluded."""
+    if regime not in SOURCE_NAMES:
+        raise ValueError(f"unknown settlement regime {regime!r}")
     rec = {"event_id": event_ticker, "parse_version": RULE_PARSE_VERSION, "reasons": [], "buckets": []}
     ed = event_date_from_ticker(event_ticker)
     rec["event_date"] = ed.isoformat() if ed else None
@@ -115,10 +166,15 @@ def normalize_event(event_ticker, markets, cutoff_utc, station_phrase=None):
     if not markets:
         rec["reasons"].append(R.MISSING_CATALOGUE)
         return rec, None
-    if rec["regime"] in ("MISSING", "MIXED", "UNKNOWN"):
+    if rec["regime"] in ("MISSING", "MIXED", UNKNOWN):
         rec["reasons"].append(R.MISSING_RULE_EVIDENCE)
-    elif rec["regime"] != "NWS":
+    elif rec["regime"] != regime:
         rec["reasons"].append(R.OTHER_REGIME)
+    elif regime == TWC:
+        rec["parse_version"] = TWC_PARSE_VERSION
+        rec["wording_confirmed"] = TWC_WORDING_CONFIRMED
+        if not all(twc_wording_matches(m.get("rules_primary"), ed) for m in markets):
+            rec["reasons"].append(R.UNKNOWN_RULE_WORDING)
     text0 = markets[0].get("rules_primary") or ""
     if station_phrase is None:
         rec["station"] = "Central Park, New York (CLINYC)" if "Central Park" in text0 else (
@@ -135,7 +191,7 @@ def normalize_event(event_ticker, markets, cutoff_utc, station_phrase=None):
         except ValueError:
             pass
     rec["day_convention"] = ("NWS Climatological Report (Daily): calendar day midnight-midnight local standard time"
-                             if rec["regime"] == "NWS" else "per rules text")
+                             if rec["regime"] == NWS else "per rules text")
     eligible, ineligible = [], []
     for m in markets:
         op, cl, cr = parse_iso(m.get("open_time")), parse_iso(m.get("close_time")), parse_iso(m.get("created_time"))
@@ -143,7 +199,7 @@ def normalize_event(event_ticker, markets, cutoff_utc, station_phrase=None):
             eligible.append(m)
         else:
             ineligible.append(m["ticker"])
-    if station_phrase and rec["regime"] == "NWS" and any(
+    if station_phrase and rec["regime"] == regime and any(
             station_phrase.casefold() not in (m.get("rules_primary") or "").casefold() for m in eligible):
         rec["reasons"].append(R.OTHER_REGIME)
     rec["not_listed_at_cutoff"] = sorted(ineligible)

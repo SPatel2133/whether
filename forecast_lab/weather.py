@@ -154,13 +154,17 @@ def fetch_asos(fetcher, cfg, year):
               "year2": year + 1, "month2": 1, "day2": 1, "tz": "Etc/UTC", "format": "onlycomma",
               "latlon": "no", "missing": "M", "trace": "T", "direct": "no"}
     body, meta = fetcher.get(PROVIDER, src["iem_asos"], "", params)
+    return parse_asos_csv(body.decode()), meta
+
+
+def parse_asos_csv(text):
     out = []
-    for r in csv.DictReader(io.StringIO(body.decode())):
+    for r in csv.DictReader(io.StringIO(text)):
         t = (r.get("tmpf") or "M").strip()
         if t in ("M", ""):
             continue
         out.append((datetime.strptime(r["valid"], "%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc), float(t)))
-    return out, meta
+    return out
 
 
 def observation_summary(observations, event_date, cutoff_utc, latency_min, tz=NY, day_window=None):
