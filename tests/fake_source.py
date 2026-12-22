@@ -10,6 +10,24 @@ LATE_TEMP = 987.0    # an observation or forecast run from after the cutoff
 MIDS = (.03, .07, .60, .20, .07, .03)
 
 
+class FakeResponse:
+    """What urllib hands back, for testing the real HTTP code without a network."""
+
+    status = 200
+
+    def __init__(self, body):
+        self.body = body
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        return False
+
+    def read(self):
+        return self.body
+
+
 class FakeSource:
     def __init__(self, cfg, places, day, rule=TWC_RULE):
         self.calls, self.fail, self.settled, self.mids, self.hook = [], {}, False, MIDS, None

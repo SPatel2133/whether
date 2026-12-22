@@ -12,7 +12,7 @@ from forecast_lab import config as C
 from forecast_lab import reasons as R
 from forecast_lab.fetch import FetchError
 from forecast_lab.service import assert_outcome_free
-from tests.fake_source import LATE_TEMP, LIVE_PRICE, FakeSource
+from tests.fake_source import LATE_TEMP, LIVE_PRICE, FakeResponse, FakeSource
 from tests.synth import RULE
 
 CONFIG = Path(__file__).resolve().parents[1] / "configs" / "v4-live-1400.toml"
@@ -146,7 +146,7 @@ def test_day_without_a_run_is_a_miss_and_is_never_backfilled(cfg, source):
     before = stored(cfg)
     collect.run(cfg, source, at(next_morning + timedelta(minutes=5)), quiet)
     assert source.calls == [] and stored(cfg) == before
-    assert collect.coverage(cfg) == {"captured": 0, "missed": 5}
+    assert collect.coverage(cfg) == {"captured": 0, "missed": 5, "unreadable": 0}
 
 
 def test_failed_attempts_are_kept_with_the_miss(cfg, source):
@@ -222,6 +222,30 @@ def test_nws_contracts_are_flagged_as_the_other_regime(cfg, source):
     assert R.OTHER_REGIME in record(cfg)["market_problems"]
 
 
+def test_a_surprise_in_one_city_does_not_stop_the_others(cfg, source):
+    honest = source.markets
+    source.markets = lambda event_id: 1 / 0 if "MIA" in event_id else honest(event_id)
+    lines = []
+    assert collect.run(cfg, source, at(MIA_CUTOFF + timedelta(minutes=6)), lines.append) == 1
+    assert record(cfg, "mia") is None and record(cfg, "phil")["status"] == "captured"
+    assert any("mia: FAILED, ZeroDivisionError: division by zero" in line for line in lines)
+
+
+def test_corrupt_files_never_block_later_captures(cfg, source):
+    collect.run(cfg, source, at(MIA_CUTOFF + timedelta(minutes=6)), quiet)
+    (collect.record_dir(cfg, DAY, "mia") / "manifest.json").write_text('{"status": "capt')
+    (collect.record_dir(cfg, DAY, "phil") / "manifest.json").unlink()
+    log = collect.attempt_log(cfg, DAY, "lax")
+    log.write_text('{"event":"started","utc":"2027-01-11T22:05:00Z"}\n{"event":"netw')
+    tomorrow = DAY + timedelta(days=1)
+    fresh = FakeSource(cfg, list(source.places.values()), tomorrow)
+    assert collect.run(cfg, fresh, at(v4.cutoff(cfg, v4.city(cfg, "mia"), tomorrow) + timedelta(minutes=6)), quiet) == 0
+    assert record(cfg, "mia", tomorrow)["status"] == "captured"
+    assert record(cfg, "mia") == record(cfg, "phil") == {"status": "unreadable"}  # neither repaired nor replaced
+    assert collect.coverage(cfg)["unreadable"] == 2
+    assert [attempt["event"] for attempt in record(cfg, "lax")["attempts"]] == ["started", "unreadable log line"]
+
+
 def test_unlisted_event_fails_and_is_retried(cfg, source):
     source.markets = lambda event_id: ([], {})
     assert collect.run(cfg, source, at(MIA_CUTOFF + timedelta(minutes=6)), quiet) == 2
@@ -234,13 +258,22 @@ def test_days_before_the_window_are_rehearsals_and_days_after_it_are_ignored(cfg
     early = date(2027, 1, 5)
     collect.run(cfg, FakeSource(cfg, places, early), at(v4.cutoff(cfg, places[1], early) + timedelta(minutes=6)), quiet)
     assert record(cfg, "mia", early)["phase"] == "rehearsal"
-    assert collect.coverage(cfg) == {"captured": 0, "missed": 0}
+    assert set(collect.coverage(cfg).values()) == {0}
 
     late = FakeSource(cfg, places, date(2027, 8, 23))
     lines = []
     collect.run(cfg, late, at(datetime(2027, 8, 23, 18, 6, tzinfo=timezone.utc)), lines.append)
     assert late.calls == [] and "2027-08-23 mia: the test window is over" in lines
-    assert collect.coverage(cfg) == {"captured": 0, "missed": 224 * 5}
+    assert collect.coverage(cfg) == {"captured": 0, "missed": 224 * 5, "unreadable": 0}
+
+
+def test_nobody_is_asked_about_a_rehearsal_day_once_its_window_has_closed(cfg):
+    early = date(2027, 1, 5)
+    source = FakeSource(cfg, [v4.city(cfg, code) for code in cfg["registered"]["cities"]], early)
+    lines = []
+    late = v4.cutoff(cfg, v4.city(cfg, "lax"), early) + timedelta(minutes=121)
+    assert collect.run(cfg, source, at(late), lines.append) == 0
+    assert source.calls == [] and "2027-01-05 lax: too late today" in lines
 
 
 def test_damage_to_a_stored_file_is_detected(cfg, source):
@@ -281,22 +314,6 @@ def test_ambiguous_live_prices_are_rejected(close):
         kalshi.live_candle({"end_period_ts": 7, "yes_bid": {"close": close}})
 
 
-class Response:
-    status = 200
-
-    def __init__(self, body):
-        self.body = body
-
-    def __enter__(self):
-        return self
-
-    def __exit__(self, *_):
-        return False
-
-    def read(self):
-        return self.body
-
-
 def test_live_source_asks_for_nothing_past_the_cutoff_and_writes_nothing(cfg):
     urls = []
     bodies = {"/markets?": b'{"markets": []}',
@@ -306,7 +323,7 @@ def test_live_source_asks_for_nothing_past_the_cutoff_and_writes_nothing(cfg):
 
     def opener(request, timeout):
         urls.append(request.full_url)
-        return Response(next(body for key, body in bodies.items() if key in request.full_url))
+        return FakeResponse(next(body for key, body in bodies.items() if key in request.full_url))
 
     cfg["http"]["min_interval_s"] = 0
     live = collect.LiveSource(cfg, opener=opener)

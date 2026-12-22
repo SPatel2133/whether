@@ -19,9 +19,9 @@ from zoneinfo import ZoneInfo
 from . import contracts, kalshi, replay, v4, weather
 from .fetch import Fetcher, FetchError
 from .service import assert_outcome_free
-from .util import atomic_write, canonical_json, iso_utc, parse_iso, read_jsonl, sha256_bytes, write_json
+from .util import atomic_write, canonical_json, iso_utc, parse_iso, sha256_bytes, write_json
 
-CAPTURED, MISSED = "captured", "missed"
+CAPTURED, MISSED, UNREADABLE = "captured", "missed", "unreadable"
 INPUTS = ("markets", "candles", "forecast", "observations")
 MARKET_FIELDS = ("ticker", "event_ticker", "strike_type", "floor_strike", "cap_strike", "rules_primary",
                  "rules_secondary", "open_time", "close_time", "created_time")
@@ -146,6 +146,11 @@ def snapshot(cfg, place, day, inputs):
     return rules, row
 
 
+def market_problems(rules, row):
+    """Every reason this event would not be eligible (pre-registration §4). Weather is context and never one of them."""
+    return sorted({*rules["reasons"], *(bucket["disposition"] for bucket in row["buckets"] if bucket["disposition"] != "ok")})
+
+
 # ---------------------------------------------------------------- records
 
 def record_dir(cfg, day, code):
@@ -153,8 +158,14 @@ def record_dir(cfg, day, code):
 
 
 def read_record(cfg, day, code):
-    path = record_dir(cfg, day, code) / "manifest.json"
-    return json.loads(path.read_text()) if path.exists() else None
+    """The day's manifest, or None if there is no record. A damaged record still counts as one: it is never replaced."""
+    folder = record_dir(cfg, day, code)
+    if not folder.exists():
+        return None
+    try:
+        return json.loads((folder / "manifest.json").read_text())
+    except (OSError, ValueError):
+        return {"status": UNREADABLE}
 
 
 def read_inputs(folder):
@@ -182,7 +193,7 @@ def write_once(folder, contents, manifest):
         try:
             os.rename(staging, folder)  # refuses to replace a directory that has files in it
         except OSError:
-            if (folder / "manifest.json").exists():
+            if folder.exists():
                 return False
             raise
         return True
@@ -201,9 +212,18 @@ def log_attempt(cfg, day, code, now, event):
         stream.write(canonical_json({"utc": iso_utc(now.timestamp()), "event": event}) + "\n")
 
 
+def read_attempts(cfg, day, code):
+    path, attempts = attempt_log(cfg, day, code), []
+    for line in path.read_text().splitlines() if path.exists() else []:
+        try:
+            attempts.append(json.loads(line))
+        except ValueError:  # a line cut short by a crash must not block the collector
+            attempts.append({"event": "unreadable log line"})
+    return attempts
+
+
 def record_miss(cfg, place, day, now, reason=None):
-    path = attempt_log(cfg, day, place["code"])
-    attempts = read_jsonl(path) if path.exists() else []
+    attempts = read_attempts(cfg, day, place["code"])
     if reason is None:
         reason = "every_attempt_failed" if attempts else "collector_not_run"
     return write_once(record_dir(cfg, day, place["code"]), {}, {
@@ -227,22 +247,23 @@ def record_missed_days(cfg, now):
 
 # ---------------------------------------------------------------- one pass
 
+def describe(error):
+    """A short failure name: ours or the fetcher's if there is one, else the error itself (say, an unknown payload shape)."""
+    known = getattr(error, "failure", None) or getattr(error, "failure_class", None)
+    return known or f"{type(error).__name__}: {error}"[:200]
+
+
 def capture(cfg, place, day, source, clock):
-    """Make today's capture for one city, or raise CaptureFailed. Returns a line to show."""
+    """Make today's capture for one city. Returns a line to show, or raises and stores nothing."""
     opens, closes = v4.capture_window(cfg, place, day)
     started = clock()
     log_attempt(cfg, day, place["code"], started, "started")
-    try:
-        inputs, requests, context_failures = fetch_inputs(cfg, place, day, source)
-        rules, row = snapshot(cfg, place, day, inputs)
-    except FetchError as error:
-        raise CaptureFailed(error.failure_class) from error
-    except (ValueError, KeyError, TypeError, AttributeError) as error:  # a payload in a shape this code does not know
-        raise CaptureFailed(f"malformed_payload: {type(error).__name__}: {error}"[:200]) from error
+    inputs, requests, context_failures = fetch_inputs(cfg, place, day, source)
+    rules, row = snapshot(cfg, place, day, inputs)
     finished = clock()
     if finished > closes:
         raise CaptureFailed("finished_after_window")
-    problems = sorted({*rules["reasons"], *(bucket["disposition"] for bucket in row["buckets"] if bucket["disposition"] != "ok")})
+    problems = market_problems(rules, row)
     written = write_once(
         record_dir(cfg, day, place["code"]),
         {**{f"{name}.json": inputs[name] for name in INPUTS}, "snapshot.json": row},
@@ -280,23 +301,25 @@ def run(cfg, source, clock, say=print, registered=v4.REGISTERED_SHA256):
         else:
             try:
                 result = capture(cfg, place, day, source, clock)
-            except CaptureFailed as error:
+            except Exception as error:  # this runs unattended: whatever goes wrong in one city, the others go on
                 failed += 1
-                log_attempt(cfg, day, code, clock(), error.failure)
-                if error.final:
-                    record_miss(cfg, place, day, clock(), error.failure)
-                retry = not error.final and clock() < closes
-                result = f"FAILED, {error.failure}; " + (f"rerun before {iso_utc(closes.timestamp())}" if retry else "no retry today")
+                failure, final = describe(error), getattr(error, "final", False)
+                log_attempt(cfg, day, code, clock(), failure)
+                if final:
+                    record_miss(cfg, place, day, clock(), failure)
+                retry = not final and clock() < closes
+                result = f"FAILED, {failure}; " + (f"rerun before {iso_utc(closes.timestamp())}" if retry else "no retry today")
         say(f"{day} {code}: {result}")
     tally = coverage(cfg)
-    say(f"test days so far: {tally[CAPTURED]} captured, {tally[MISSED]} missed. "
+    unreadable = f", {tally[UNREADABLE]} unreadable" if tally[UNREADABLE] else ""
+    say(f"test days so far: {tally[CAPTURED]} captured, {tally[MISSED]} missed{unreadable}. "
         f"The test needs {cfg['registered']['min_events']} scored events by {cfg['registered']['window_end']}.")
     return failed
 
 
 def coverage(cfg):
     """How many city-days of the test window have each kind of record. Carries no outcome information."""
-    tally = {CAPTURED: 0, MISSED: 0}
+    tally = {CAPTURED: 0, MISSED: 0, UNREADABLE: 0}
     for day in v4.window_days(cfg):
         for code in cfg["registered"]["cities"]:
             record = read_record(cfg, day, code)
