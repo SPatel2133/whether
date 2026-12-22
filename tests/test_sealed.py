@@ -303,6 +303,48 @@ def test_score_matches_an_independent_calculation(captured):
     assert sum(city["n"] for city in summary["secondary"]["by_city"].values()) == 25
 
 
+def test_scorer_returns_v3s_published_1400_result_when_given_v3s_predictions(cfg):
+    """The same code that will score v4, on the one dataset whose answer is already known."""
+    published = json.loads((ROOT / "evidence/v3/pooled-1400/summary.json").read_text())["h1"]
+    reg = cfg["registered"]
+    reg["cities"] = C.load(ROOT / "configs/v4-live-1400.toml")["registered"]["cities"]
+    reg.update({"window_start": published["calendar_span"][0], "window_end": published["calendar_span"][1],
+                "score_on": "2026-08-20", "min_events": published["n"]})
+    reg["decision"]["bootstrap_reps"] = 2000
+    predictions, winners = [], {}
+    for code in reg["cities"]:
+        folder = ROOT / f"evidence/v3/{code}-1400/eval-test"
+        families = {}
+        for row in util.read_jsonl(folder / "evaluation_rows.jsonl"):
+            families.setdefault(row["event_id"], {})[row["family"]] = row
+        for row in util.read_jsonl(folder / "predictions.jsonl"):
+            scored = families[row["event_id"]]
+            if ".market_raw@" not in row["model_id"] or not all("log_loss" in scored[f] for f in backtest.COMMON_FAMILIES):
+                continue
+            raw, recalibrated = sealed.probabilities(row["probabilities"], reg["model"])
+            winners[row["event_id"]] = scored["market_raw"]["winner_bucket"]
+            predictions.append({"event_id": row["event_id"], "event_date": scored["market_raw"]["event_date"], "city": code,
+                                "buckets": [{"bucket_id": b, "ticker": b, "lo": None, "hi": None} for b in row["bucket_ids"]],
+                                "market_raw": raw, "market_recal_pooled": recalibrated, "paper_trades": None})
+    util.write_jsonl(evidence(cfg, "predictions.jsonl"), predictions)
+    util.write_json(evidence(cfg, "seal.json"), {
+        "registered_sha256": v4.registered_sha256(cfg), "counts": {},
+        "predictions_sha256": util.sha256_bytes(evidence(cfg, "predictions.jsonl").read_bytes()),
+        "city_days": [{"event_date": day.isoformat(), "city": code} for day in v4.window_days(cfg) for code in reg["cities"]]})
+
+    def outcomes(rows):
+        return {row["event_id"]: [{"ticker": b["ticker"], "status": "finalized", "settlement_ts": "2026-08-14T12:00:00Z",
+                                   "result": "yes" if b["ticker"] == winners[row["event_id"]] else "no"}
+                                  for b in row["buckets"]] for row in rows}
+
+    summary = do_score(cfg, outcomes, now=datetime(2026, 8, 20, tzinfo=timezone.utc))
+    assert summary["h1"]["n"] == published["n"] == 1139
+    assert summary["h1"]["mean_delta"] == pytest.approx(published["mean_delta"], abs=1e-9)
+    assert summary["h1"]["ci95_block"] == pytest.approx(published["ci95_block"], abs=1e-9)
+    for days, interval in published["sensitivity"].items():
+        assert summary["h1"]["sensitivity"][days] == pytest.approx(interval, abs=1e-9)
+
+
 def test_paper_profit_is_settled_with_fees_and_slippage_from_the_sealed_trades(captured):
     captured["registered"]["paper"]["margin"] = 0.0
     for manifest in Path(captured["paths"]["capture_dir"]).glob("2027-*/*/manifest.json"):
@@ -363,8 +405,8 @@ def test_result_does_not_depend_on_how_late_the_command_runs(captured):
 
 def test_seal_commit_requires_an_unchanged_committed_seal(tmp_path):
     def git(*args):
-        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.test", *args], cwd=tmp_path, check=True,
-                       capture_output=True)
+        identity = ["-c", "user.name=t", "-c", "user.email=t@example.test", "-c", "commit.gpgsign=false"]
+        subprocess.run(["git", *identity, *args], cwd=tmp_path, check=True, capture_output=True)
 
     assert sealed.seal_commit(tmp_path) is None  # not a repository
     git("init")
