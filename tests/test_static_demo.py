@@ -94,6 +94,13 @@ def test_outcomes_url_is_only_referenced_inside_reveal():
     assert re.search(r"fetch\(['\"]data/outcomes\.json['\"]\)", html)
 
 
+def test_page_says_v4_is_not_yet_run_exactly_while_that_is_true():
+    html = (ROOT / "docs/demo/index.html").read_text(encoding="utf-8")
+    assert "blob/main/docs/v4-preregistration.md" in html and (ROOT / "docs/v4-preregistration.md").is_file()
+    scored = (ROOT / "evidence/v4/summary.json").exists()
+    assert ("v4, one test on future days, is registered but not yet run" in html) is not scored
+
+
 def test_demo_uses_six_families_in_order_and_marks_golden_pool_unavailable():
     html = (ROOT / "docs/demo/index.html").read_text(encoding="utf-8")
     match = re.search(r"const FAMILY_ORDER = \[(.*?)\];", html, re.DOTALL)

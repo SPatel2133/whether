@@ -74,5 +74,6 @@ downloaded again later. Back that folder up.
    capture that fails is retried by the next run. At least 850 of the 1,120 city-days are needed.
 4. **Seal** after 19:00 Eastern on 2027-08-22: `python -m forecast_lab --config CFG seal`, then commit `evidence/v4/`.
 5. **Score** on 2027-08-30: `python -m forecast_lab --config CFG score`, then commit `evidence/v4/` and write the report, whatever it says.
+   Update the README and the v4 line in `docs/demo/index.html` in the same change; a test fails until the page is updated.
 
 Do not look up results for the window before step 5.
