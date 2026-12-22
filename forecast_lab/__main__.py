@@ -4,12 +4,12 @@ import csv
 import io
 import json
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import backtest as B
+from . import collect, contracts, dataset, download, v3, v4, weather
 from . import config as C
-from . import contracts, dataset, download, v3, weather
 from . import evaluation as E
 from . import pooled as P
 from .service import ReplayService, load_state, models_dir
@@ -425,6 +425,28 @@ def cmd_nyc_reanalysis(args):
     }, indent=1))
 
 
+def _utc_now():
+    return datetime.now(timezone.utc)
+
+
+def _v4_cfg(args):
+    cfg = _cfg(args)
+    if "registered" not in cfg:
+        sys.exit("this command needs --config configs/v4-live-1400.toml")
+    return cfg
+
+
+def cmd_collect(args):
+    """Capture what is due now and record what was missed. Safe to run as often as you like."""
+    cfg = _v4_cfg(args)
+    try:
+        failed = collect.run(cfg, collect.LiveSource(cfg), _utc_now)
+    except v4.Refusal as refusal:
+        sys.exit(f"REFUSED: {refusal}")
+    if failed:
+        sys.exit(1)
+
+
 def cmd_demo(args):
     from . import demo
     demo.serve(_cfg(args), args.model, args.port, args.host)
@@ -487,6 +509,9 @@ def main(argv=None):
     g.set_defaults(f=cmd_golden)
     rp = sub.add_parser("report")
     rp.set_defaults(f=cmd_report)
+    co = sub.add_parser("collect", help="v4: capture today's as-of snapshot for every city that is due")
+    co.add_argument("--config", dest="config", default=argparse.SUPPRESS)
+    co.set_defaults(f=cmd_collect)
     d = sub.add_parser("demo")
     d.add_argument("--model", required=True)
     d.add_argument("--port", type=int, default=8765)

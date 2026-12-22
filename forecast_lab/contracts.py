@@ -43,6 +43,12 @@ def event_date_from_ticker(event_ticker):
     return date(2000 + int(m.group(1)), MONTHS[m.group(2)], int(m.group(3)))
 
 
+def event_ticker(series, event_date):
+    """The inverse of event_date_from_ticker, e.g. KXHIGHCHI-27JAN11."""
+    month = next(name for name, number in MONTHS.items() if number == event_date.month)
+    return f"{series}-{event_date.year % 100:02d}{month}{event_date.day:02d}"
+
+
 def rule_regime(text):
     """The settlement source a rule text names. Naming both sources, or neither, is UNKNOWN."""
     if not text:
