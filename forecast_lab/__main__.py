@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import backtest as B
-from . import collect, contracts, dataset, download, v3, v4, weather
+from . import collect, contracts, dataset, download, sealed, v3, v4, weather
 from . import config as C
 from . import evaluation as E
 from . import pooled as P
@@ -439,12 +439,30 @@ def _v4_cfg(args):
 def cmd_collect(args):
     """Capture what is due now and record what was missed. Safe to run as often as you like."""
     cfg = _v4_cfg(args)
-    try:
-        failed = collect.run(cfg, collect.LiveSource(cfg), _utc_now)
-    except v4.Refusal as refusal:
-        sys.exit(f"REFUSED: {refusal}")
-    if failed:
+    if _refusing(lambda: collect.run(cfg, collect.LiveSource(cfg), _utc_now)):
         sys.exit(1)
+
+
+def _refusing(action):
+    """Run a v4 step; a registered rule that forbids it ends the command with exit code 2."""
+    try:
+        return action()
+    except v4.Refusal as refusal:
+        print(f"REFUSED: {refusal}", file=sys.stderr)
+        sys.exit(2)
+
+
+def cmd_seal(args):
+    cfg = _v4_cfg(args)
+    counts = _refusing(lambda: sealed.seal(cfg, _utc_now()))
+    print(json.dumps({"sealed": str(Path(cfg["paths"]["evidence_dir"]) / sealed.SEAL), "city_days": counts}, indent=1))
+    print("Commit the seal now. Scoring refuses until it is committed.")
+
+
+def cmd_score(args):
+    cfg = _v4_cfg(args)
+    summary = _refusing(lambda: sealed.score(cfg, _utc_now(), sealed.KalshiOutcomes(cfg)))
+    print(json.dumps({key: summary[key] for key in ("conclusion", "h1", "coverage")}, indent=1))
 
 
 def cmd_demo(args):
@@ -512,6 +530,12 @@ def main(argv=None):
     co = sub.add_parser("collect", help="v4: capture today's as-of snapshot for every city that is due")
     co.add_argument("--config", dest="config", default=argparse.SUPPRESS)
     co.set_defaults(f=cmd_collect)
+    se = sub.add_parser("seal", help="v4: freeze the predictions once the test window has closed")
+    se.add_argument("--config", dest="config", default=argparse.SUPPRESS)
+    se.set_defaults(f=cmd_seal)
+    sc = sub.add_parser("score", help="v4: score the sealed predictions, once, on or after the registered date")
+    sc.add_argument("--config", dest="config", default=argparse.SUPPRESS)
+    sc.set_defaults(f=cmd_score)
     d = sub.add_parser("demo")
     d.add_argument("--model", required=True)
     d.add_argument("--port", type=int, default=8765)

@@ -38,6 +38,17 @@ def atomic_write(path, data):
         raise
 
 
+def create_json(path, obj):
+    """write_json for files that may exist only once: raises FileExistsError and never replaces."""
+    path = Path(path)
+    draft = path.with_name(f".{path.name}-{os.getpid()}")
+    write_json(draft, obj)
+    try:
+        os.link(draft, path)
+    finally:
+        os.unlink(draft)
+
+
 def write_json(path, obj):
     atomic_write(path, json.dumps(obj, indent=2, sort_keys=True, allow_nan=False) + "\n")
 
