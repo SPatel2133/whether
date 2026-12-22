@@ -308,26 +308,34 @@ def test_event_ticker_round_trips():
         assert contracts.event_date_from_ticker(contracts.event_ticker("KXHIGHCHI", day)) == day
 
 
-@pytest.mark.parametrize("side,expected", [
-    ({"close": "0.4500"}, 0.45), ({"close": 45}, 0.45), ({"close": 1}, 0.01), ({"close": 45, "close_dollars": "0.4550"}, 0.455),
-    ({"close": None}, None), ({}, None),
+def raw_live_candle(**changes):
+    """The live endpoint's real shape: every price is a decimal-dollar string and there is no plain `close`."""
+    prices = {f"{name}_dollars": "0.4500" for name in ("open", "high", "low", "close")}
+    return {"end_period_ts": 7, "yes_bid": prices, "yes_ask": {**prices, "close_dollars": "0.4700"},
+            "price": {**prices, "mean_dollars": "0.4500", "previous_dollars": "0.4400"},
+            "volume_fp": "3.00", "open_interest_fp": "12.00", **changes}
+
+
+def test_live_candles_are_read_in_dollars():
+    parsed = kalshi.parse_candle(kalshi.live_candle(raw_live_candle()))
+    assert parsed == {"end_ts": 7, "bid": 0.45, "ask": 0.47, "trade_close": 0.45, "volume": 3.0, "open_interest": 12.0}
+    untraded = kalshi.live_candle(raw_live_candle(price={"previous_dollars": "0.4400"}, volume_fp="0.00"))
+    assert kalshi.parse_candle(untraded)["trade_close"] is None
+
+
+@pytest.mark.parametrize("changes", [
+    {"yes_bid": {"close": 45}}, {"yes_bid": {"close_dollars": 45}}, {"yes_bid": {"close_dollars": "45"}},
+    {"yes_ask": {"close_dollars": "45.00"}}, {"yes_ask": {"close_dollars": None}}, {"yes_ask": {}}, {"price": {"close_dollars": 0.45}},
 ])
-def test_live_candles_are_read_in_dollars(side, expected):
-    parsed = kalshi.parse_candle(kalshi.live_candle({"end_period_ts": 7, "yes_bid": side, "yes_ask": side, "price": {},
-                                                     "volume": 3}))
-    assert parsed["bid"] == parsed["ask"] == expected and parsed["volume"] == 3.0 and parsed["end_ts"] == 7
-
-
-@pytest.mark.parametrize("close", ["45", "1", 0.45, "45.00", True, "abc."])
-def test_ambiguous_live_prices_are_rejected(close):
+def test_a_changed_live_price_format_is_an_error_not_a_price(changes):
     with pytest.raises(ValueError):
-        kalshi.live_candle({"end_period_ts": 7, "yes_bid": {"close": close}})
+        kalshi.live_candle(raw_live_candle(**changes))
 
 
 def test_live_source_asks_for_nothing_past_the_cutoff_and_writes_nothing(cfg):
     urls = []
     bodies = {"/markets?": b'{"markets": []}',
-              "/candlesticks?": b'{"candlesticks": [{"end_period_ts": 5, "yes_bid": {"close": 40}, "yes_ask": {"close": 42}}]}',
+              "/candlesticks?": json.dumps({"candlesticks": [raw_live_candle()]}).encode(),
               "mos.py": b"runtime,ftime,station,model,n_x,tmp\n2027-01-11 06:00:00,2027-01-12 00:00:00,KMIA,GFS,80,\n",
               "asos.py": b"station,valid,tmpf\nMIA,2027-01-11 18:00,71.0\nMIA,2027-01-11 18:20,M\n"}
 
@@ -339,7 +347,7 @@ def test_live_source_asks_for_nothing_past_the_cutoff_and_writes_nothing(cfg):
     live = collect.LiveSource(cfg, opener=opener)
     assert live.markets("KXHIGHMIA-27JAN11")[0] == []
     rows, meta = live.candles("KXHIGHMIA", "KXHIGHMIA-27JAN11-T80", 100, 200)
-    assert kalshi.parse_candle(rows[0])["bid"] == 0.40 and meta["sha256"] and meta["path"] is None
+    assert kalshi.parse_candle(rows[0])["bid"] == 0.45 and meta["sha256"] and meta["path"] is None
     assert live.forecast("KMIA", MIA_CUTOFF - timedelta(hours=36), MIA_CUTOFF)[0][0]["n_x"] == 80.0
     assert live.observations("MIA", MIA_CUTOFF, MIA_CUTOFF)[0] == [(datetime(2027, 1, 11, 18, tzinfo=timezone.utc), 71.0)]
     assert "event_ticker=KXHIGHMIA-27JAN11" in urls[0]

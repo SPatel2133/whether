@@ -40,8 +40,8 @@ class CaptureFailed(Exception):
 class LiveSource:
     """Public read-only Kalshi and IEM endpoints. Responses go to the caller and are never cached on disk.
 
-    The contract listing has been read live. Candles, forecast and observations have not: v4 was written offline. A capture
-    before the window opens is a rehearsal."""
+    All four feeds were read live on 2026-12-22 for the five cities, through fetch_inputs and snapshot, without storing
+    anything. A capture before the window opens is a rehearsal."""
 
     def __init__(self, cfg, opener=None):
         http = cfg["http"]

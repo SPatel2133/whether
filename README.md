@@ -51,8 +51,8 @@ What exists so far is the registration and the code that enforces it:
 ```
 
 The new Weather Company rule wording was read from open contracts and is matched exactly
-([docs/settlement-regimes.md](docs/settlement-regimes.md)). Still unproven: v4 was written offline, so the live price, forecast and
-observation responses have not been tried yet. Operating steps: [docs/CHECKPOINT.md](docs/CHECKPOINT.md#v4-live-test).
+([docs/settlement-regimes.md](docs/settlement-regimes.md)). The live price, forecast and observation feeds were read once for all five
+cities, without recording anything. No capture has been stored yet. Operating steps: [docs/CHECKPOINT.md](docs/CHECKPOINT.md#v4-live-test).
 
 ## How it works
 
