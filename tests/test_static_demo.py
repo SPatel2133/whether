@@ -94,6 +94,21 @@ def test_outcomes_url_is_only_referenced_inside_reveal():
     assert re.search(r"fetch\(['\"]data/outcomes\.json['\"]\)", html)
 
 
+def test_demo_opens_on_a_city_where_prev_and_next_have_somewhere_to_go():
+    html = (ROOT / "docs/demo/index.html").read_text(encoding="utf-8")
+    events = json.loads((DATA_DIR / "events.json").read_text(encoding="utf-8"))["events"]
+    start = re.search(r'const START_CITY = "(\w+)";', html).group(1)
+    assert sum(event["city"] == start for event in events) > 100
+    assert "previousButton.disabled = !neighbour(-1);" in html and "nextButton.disabled = !neighbour(1);" in html
+    assert f'fillEvents("nyc", "{GOLDEN_EVENT_ID}")' in html  # New York stays one click away
+
+
+def test_site_root_sends_visitors_to_the_demo():
+    root = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+    assert '<meta http-equiv="refresh" content="0; url=demo/">' in root and '<a href="demo/">' in root
+    assert (ROOT / "docs/demo/index.html").is_file()
+
+
 def test_page_says_v4_is_not_yet_run_exactly_while_that_is_true():
     html = (ROOT / "docs/demo/index.html").read_text(encoding="utf-8")
     assert "blob/main/docs/v4-preregistration.md" in html and (ROOT / "docs/v4-preregistration.md").is_file()

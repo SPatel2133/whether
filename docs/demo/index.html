@@ -30,9 +30,10 @@
     label { display: grid; gap: 6px; color: var(--muted); font-size: .82rem; font-weight: 650; }
     select, button { min-height: 42px; padding: 9px 12px; border: 1px solid #cbd7e0; border-radius: 9px; color: var(--ink); background: #fff; font: inherit; }
     button { cursor: pointer; font-weight: 650; transition: transform .12s ease, background .12s ease; }
-    button:hover { transform: translateY(-1px); background: #f5fbfb; }
+    button:hover:not(:disabled) { transform: translateY(-1px); background: #f5fbfb; }
     button.primary { border-color: var(--accent); color: #fff; background: var(--accent); }
-    button.primary:hover { background: #066d78; }
+    button.primary:hover:not(:disabled) { background: #066d78; }
+    button:disabled { cursor: default; opacity: .5; }
     .event-heading { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 14px; }
     h2 { margin: 0; font-size: clamp(1.1rem, 2.5vw, 1.55rem); }
     .meta { margin: 7px 0 0; color: var(--muted); font-size: .9rem; line-height: 1.5; }
@@ -79,7 +80,7 @@
     <div class="header-inner">
       <p class="brand">A measured replay</p>
       <h1>Whether? — Kalshi weather-market replay</h1>
-      <p>Static replay at 08:00 local. Derived values from committed evidence; outcomes load only when you click Reveal.</p>
+      <p>See the odds that a prediction market and five models gave for a city's high temperature at 8 a.m. on a past day, then click Reveal to see what happened.</p>
       <p>Next: v4, one test on future days, is registered but not yet run, so it has no results. <a href="https://github.com/SPatel2133/whether/blob/main/docs/v4-preregistration.md">Read the registration</a></p>
     </div>
   </header>
@@ -92,8 +93,8 @@
         <select id="event"></select>
       </label>
       <button id="golden" type="button">Golden case (NYC Aug 13)</button>
-      <button id="previous" type="button" aria-label="Previous event">← Prev</button>
-      <button id="next" type="button" aria-label="Next event">Next →</button>
+      <button id="previous" type="button" aria-label="Previous event" disabled>← Prev</button>
+      <button id="next" type="button" aria-label="Next event" disabled>Next →</button>
     </section>
     <section class="card" aria-live="polite">
       <div class="event-heading">
@@ -113,7 +114,7 @@
           <tfoot id="table-foot"></tfoot>
         </table>
       </div>
-      <p class="table-note">Probabilities are rounded to six decimals. Reveal adds the winning bucket and each model's log loss.</p>
+      <p class="table-note">Every number comes from the evidence files in the repository, rounded to six decimals. Outcomes load only when you click Reveal, which adds the winning bucket and each model's log loss.</p>
     </section>
   </main>
   <footer>
@@ -121,6 +122,7 @@
     · <a href="https://github.com/SPatel2133/whether/blob/main/evidence/v3/REPORT.md">Full report (evidence/v3/REPORT.md)</a>
   </footer>
   <script>
+    const START_CITY = "aus"; // New York has only the golden case, so Prev and Next would have nowhere to go
     const FAMILY_ORDER = [
       "market_raw",
       "market_recal",
@@ -139,6 +141,8 @@
     };
     const citySelect = document.getElementById("city");
     const eventSelect = document.getElementById("event");
+    const previousButton = document.getElementById("previous");
+    const nextButton = document.getElementById("next");
     const revealButton = document.getElementById("reveal");
     const statusNode = document.getElementById("reveal-status");
     let events = [];
@@ -167,6 +171,11 @@
 
     function currentEvent() {
       return events.find(event => event.event_id === eventSelect.value);
+    }
+
+    function neighbour(offset) {
+      const cityEvents = currentCityEvents();
+      return cityEvents[cityEvents.indexOf(currentEvent()) + offset];
     }
 
     function orderedFamilies() {
@@ -199,6 +208,8 @@
       const winnerIndex = revealedWinner
         ? event.buckets.findIndex(bucket => bucket.bucket_id === revealedWinner)
         : -1;
+      previousButton.disabled = !neighbour(-1);
+      nextButton.disabled = !neighbour(1);
       revealButton.textContent = isRevealed ? "Revealed" : "Reveal";
       revealButton.disabled = isRevealed;
       document.getElementById("event-title").textContent =
@@ -323,8 +334,8 @@
         option.textContent = name;
         citySelect.append(option);
       }
-      citySelect.value = events[0].city;
-      fillEvents(citySelect.value, events[0].event_id);
+      citySelect.value = START_CITY;
+      fillEvents(START_CITY);
     }
 
     citySelect.addEventListener("change", () => fillEvents(citySelect.value));
@@ -338,16 +349,8 @@
       citySelect.value = "nyc";
       fillEvents("nyc", "KXHIGHNY-26AUG13");
     });
-    document.getElementById("previous").addEventListener("click", () => {
-      const list = currentCityEvents();
-      const index = list.findIndex(event => event.event_id === eventSelect.value);
-      if (index > 0) fillEvents(citySelect.value, list[index - 1].event_id);
-    });
-    document.getElementById("next").addEventListener("click", () => {
-      const list = currentCityEvents();
-      const index = list.findIndex(event => event.event_id === eventSelect.value);
-      if (index + 1 < list.length) fillEvents(citySelect.value, list[index + 1].event_id);
-    });
+    previousButton.addEventListener("click", () => fillEvents(citySelect.value, neighbour(-1).event_id));
+    nextButton.addEventListener("click", () => fillEvents(citySelect.value, neighbour(1).event_id));
     revealButton.addEventListener("click", async () => {
       revealButton.disabled = true;
       try {
