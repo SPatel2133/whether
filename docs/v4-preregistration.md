@@ -154,6 +154,11 @@ how the text is recognised. It may not change the criteria in §4, and no price 
 
 If the new contracts no longer ask for one station's highest temperature on one day, v4 is cancelled and reported as cancelled.
 
+**Repair made on 2026-12-22 (UTC), before any capture.** The rule text of the 30 open contracts for that day in the five cities was read.
+The assumed sentence was wrong, so the parser pattern and the station phrases were corrected. The contracts still ask for one station's
+highest temperature on one day, and their codes name the same five stations as v3 (CLIMDW, CLIMIA, CLIAUS, CLILAX, CLIPHL). No price
+or result was used. §1 to §8 and the registered values are unchanged. Details: `docs/settlement-regimes.md`.
+
 ## 10. Known limits
 - Capture times come from the clock of the machine that runs the collector. Pushing the repository is what gives them an outside date.
 - The window runs from January to August. Autumn is not tested.

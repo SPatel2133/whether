@@ -3,9 +3,9 @@ from datetime import datetime, timedelta, timezone
 
 RULE = ("If the highest temperature recorded in Central Park, New York for {mon} {d}, {y} as reported by the "
         "National Weather Service's Climatological Report (Daily), is {cond}, then the market resolves to Yes.")
-# Synthetic and UNCONFIRMED: the real Weather Company sentence is not in this repository (docs/settlement-regimes.md).
-TWC_RULE = ("If the highest temperature recorded in Central Park, New York for {mon} {d}, {y} as reported by "
-            "The Weather Company, is {cond}, then the market resolves to Yes.")
+# The real sentence: tests/test_regimes.py checks it against the hashes of 30 real contracts.
+TWC_RULE = ("If the maximum temperature recorded at {place} for {mon3} {d}, {y}, is {cond} fahrenheit according to "
+            "The Weather Company, then the market resolves to Yes.")
 
 
 def iso(dt):
@@ -13,7 +13,7 @@ def iso(dt):
 
 
 def markets(event_id="KXHIGHNY-26JUL15", day=(2026, 7, 15), edges=(81, 83, 85, 87), winner=1, value=82,
-            open_shift_h=-18, rule=RULE):
+            open_shift_h=-18, rule=RULE, place="Central Park (CLINYC)"):
     y, mo, d = day
     mon = datetime(y, mo, d).strftime("%B")
     op = datetime(y, mo, d, 14, tzinfo=timezone.utc) - timedelta(days=1)
@@ -25,7 +25,7 @@ def markets(event_id="KXHIGHNY-26JUL15", day=(2026, 7, 15), edges=(81, 83, 85, 8
     out = []
     for i, (suf, cond, st, fl, cp) in enumerate(specs):
         out.append({"ticker": f"{event_id}-{suf}", "event_ticker": event_id, "strike_type": st, "floor_strike": fl,
-                    "cap_strike": cp, "rules_primary": rule.format(mon=mon, d=d, y=y, cond=cond),
+                    "cap_strike": cp, "rules_primary": rule.format(mon=mon, mon3=mon[:3], d=d, y=y, cond=cond, place=place),
                     "open_time": iso(op), "close_time": iso(cl), "created_time": iso(op - timedelta(hours=1)),
                     "status": "finalized", "result": "yes" if i == winner else "no",
                     "settlement_ts": iso(cl + timedelta(hours=8)), "expiration_value": str(value)})

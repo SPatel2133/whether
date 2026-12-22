@@ -18,16 +18,15 @@ MONTHS = {m: i for i, m in enumerate(["JAN", "FEB", "MAR", "APR", "MAY", "JUN", 
 NWS, TWC, UNKNOWN = "NWS", "TWC", "UNKNOWN"
 SOURCE_NAMES = {NWS: "National Weather Service", TWC: "The Weather Company"}
 
-# UNCONFIRMED WORDING. No Weather Company rule text is stored in this repository: v1 to v3 recorded only that the new rules
-# name the source and start on 2026-08-14. This pattern assumes the NWS sentence with the source swapped. It is strict on
-# purpose, so a different real wording is rejected instead of guessed at. Once a real text has been read, correct the
-# pattern, add that text to the tests and set TWC_WORDING_CONFIRMED (docs/settlement-regimes.md). Until then nothing
-# parsed here may be scored.
-TWC_WORDING_CONFIRMED = False
+# The Weather Company sentence, read from the 30 open contracts for 2026-12-22 in v4's five cities. Strict on purpose: if
+# Kalshi changes the sentence, events are rejected as unknown_rule_wording instead of guessed at. Then set
+# TWC_WORDING_CONFIRMED to False until the new text has been read (docs/settlement-regimes.md). Nothing parsed under an
+# unconfirmed wording may be scored.
+TWC_WORDING_CONFIRMED = True
 TWC_PARSE_VERSION = "rules-twc-v1" if TWC_WORDING_CONFIRMED else "rules-twc-v1-unconfirmed"
 RE_TWC_RULE = re.compile(
-    r"If the highest temperature recorded (?:in|at) .+? for (?P<date>[A-Z][a-z]{2,8} \d{1,2}, \d{4}) "
-    r"as reported by The Weather Company, is (?:between -?\d+--?\d+|greater than -?\d+|less than -?\d+)°, "
+    r"If the maximum temperature recorded at [A-Z][A-Za-z .]+ \(CLI[A-Z]{3}\) for (?P<date>[A-Z][a-z]{2,8} \d{1,2}, \d{4}), "
+    r"is (?:between -?\d+--?\d+|greater than -?\d+|less than -?\d+)° fahrenheit according to The Weather Company, "
     r"then the market resolves to Yes\.")
 
 RE_BETWEEN = re.compile(r"is between (-?\d+)-(-?\d+)°")
@@ -70,7 +69,7 @@ def require_regime(rows, regime, where):
 
 
 def twc_wording_matches(text, event_date):
-    """Whether a rule text is the assumed (unconfirmed) Weather Company sentence for this event date."""
+    """Whether a rule text is exactly the known Weather Company sentence, for this event date."""
     match = RE_TWC_RULE.fullmatch(" ".join((text or "").split()))
     return bool(match and event_date) and _rule_date(match.group("date")) == event_date
 

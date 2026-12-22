@@ -57,8 +57,8 @@ def test_model_and_margin_are_v3s_frozen_1400_values():
         assert REG["model"]["prob_floor"] == v3["models"]["prob_floor"]
         assert REG["quotes"] == v3["quotes"]
         station = CFG["stations"][code]
-        assert (station["phrase"], station["mos"], station["asos"]) == (
-            v3["station_phrase"], v3["sources"]["mos_station"], v3["sources"]["asos_station"])
+        assert (station["mos"], station["asos"]) == (v3["sources"]["mos_station"], v3["sources"]["asos_station"])
+        assert station["phrase"].endswith(f"(CLI{station['asos']})")  # the new rules name the station v3 used
 
 
 def test_window_is_in_the_future_whole_weeks_and_scored_after_it_closes():

@@ -1,18 +1,24 @@
 """Settlement regimes: one source per event, one source per config, and unknown wordings rejected.
 
-The Weather Company texts here are synthetic. The real wording is unconfirmed (docs/settlement-regimes.md)."""
+The Weather Company sentence is checked against real contracts by hash (tests/fixtures/weather_company_rules.json)."""
 import copy
+import json
 from datetime import date
+from pathlib import Path
 
 import pytest
 
-from forecast_lab import contracts, dataset, pooled, replay
+from forecast_lab import config as C
+from forecast_lab import contracts, dataset, pooled, replay, v4
 from forecast_lab import evaluation as E
 from forecast_lab import reasons as R
+from forecast_lab.util import sha256_bytes
 from tests.synth import RULE, TWC_RULE, markets
 
 EVENT, DAY = "KXHIGHNY-26SEP15", date(2026, 9, 15)
 CUT = replay.cutoff_utc(DAY, "14:00")
+ROOT = Path(__file__).resolve().parents[1]
+REAL = json.loads((ROOT / "tests" / "fixtures" / "weather_company_rules.json").read_text())
 
 
 def board(rule=TWC_RULE):
@@ -47,10 +53,27 @@ def test_nws_event_is_rejected_by_a_weather_company_config():
     assert R.OTHER_REGIME in normalize(board(RULE))["reasons"]
 
 
-def test_weather_company_records_say_the_wording_is_unconfirmed():
+@pytest.mark.parametrize("code", sorted(REAL["events"]))
+def test_real_contracts_of_every_v4_city_are_accepted(code):
+    cfg, day = C.load(ROOT / "configs" / "v4-live-1400.toml"), date.fromisoformat(REAL["event_date"])
+    place, event = v4.city(cfg, code), REAL["events"][code]
+    rows = []
+    for contract in event["contracts"]:
+        low, high = contract["floor_strike"], contract["cap_strike"]
+        cond = {"between": f"between {low}-{high}°", "greater": f"greater than {low}°", "less": f"less than {high}°"}
+        text = TWC_RULE.format(place=event["place"], mon3=day.strftime("%b"), d=day.day, y=day.year,
+                               cond=cond[contract["strike_type"]])
+        assert sha256_bytes(text.encode()) == contract["rules_primary_sha256"]  # this is the sentence Kalshi published
+        rows.append({**contract, "rules_primary": text})
+    assert event["event_id"] == contracts.event_ticker(place["series"], day)
+    record, _ = contracts.normalize_event(event["event_id"], rows, v4.cutoff(cfg, place, day),
+                                          station_phrase=place["phrase"], regime=cfg["registered"]["regime"])
+    assert record["reasons"] == [] and record["partition_ok"] and len(record["buckets"]) == 6
+
+
+def test_records_say_whether_the_weather_company_wording_was_confirmed():
     record = normalize(board())
-    assert contracts.TWC_WORDING_CONFIRMED is False  # flip only with a real rule text added to this file
-    assert record["wording_confirmed"] is False and record["parse_version"].endswith("-unconfirmed")
+    assert record["wording_confirmed"] is True and record["parse_version"] == "rules-twc-v1"
     nws = normalize(board(RULE), regime=contracts.NWS)
     assert "wording_confirmed" not in nws and nws["parse_version"] == "rules-v1"
 
@@ -64,14 +87,16 @@ def test_event_with_both_sources_across_contracts_is_rejected_by_either_config()
 
 
 @pytest.mark.parametrize("old,new", [
-    ("highest temperature", "lowest temperature"),
-    ("highest temperature", "highest hourly temperature"),
-    ("as reported by The Weather Company", "according to The Weather Company"),
-    ("as reported by The Weather Company", "as reported by The Weather Company's forecast"),
-    ("September 15, 2026", "September 16, 2026"),
-    ("for September 15, 2026 ", ""),
+    ("maximum temperature", "minimum temperature"),
+    ("maximum temperature", "maximum hourly temperature"),
+    ("according to The Weather Company", "as reported by The Weather Company"),
+    ("according to The Weather Company", "according to The Weather Company's forecast"),
+    ("Sep 15, 2026", "Sep 16, 2026"),
+    ("for Sep 15, 2026, ", ""),
+    ("(CLINYC) ", ""),
     ("then the market resolves to Yes.", "then the market resolves to Yes. Otherwise it resolves to No."),
-    ("°, then", ".5°, then"),
+    ("° fahrenheit", ".5° fahrenheit"),
+    ("° fahrenheit", "° celsius"),
 ])
 def test_unknown_weather_company_wordings_are_rejected(old, new):
     changed = board()
@@ -86,7 +111,7 @@ def test_station_phrase_is_required_in_the_new_regime_too():
 
 def test_unknown_wording_is_the_reported_exclusion_reason():
     changed = board()
-    changed[0]["rules_primary"] = changed[0]["rules_primary"].replace("highest", "maximum")
+    changed[0]["rules_primary"] = changed[0]["rules_primary"].replace("maximum", "highest")
     assert dataset.primary_reason(normalize(changed), None, {"flags": []})[:2] == ("rules_valid", R.UNKNOWN_RULE_WORDING)
 
 

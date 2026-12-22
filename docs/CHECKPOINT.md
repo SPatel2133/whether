@@ -65,9 +65,10 @@ downloaded again later. Back that folder up.
 
 1. **Rehearse before 2027-01-11.** Run `python -m forecast_lab --config CFG collect` inside a city's capture window. In Eastern time:
    14:05 to 16:00 for Miami and Philadelphia, 15:05 to 17:00 for Chicago and Austin, 17:05 to 19:00 for Los Angeles. Days before the
-   window are stored as rehearsals and never scored. This is also the first contact with the live endpoints, so read every line it prints.
-2. **Confirm the rule wording** from the stored `markets.json` files, following `docs/settlement-regimes.md`. If a line says
-   `unknown_rule_wording` or `other_regime`, the assumed sentence or a station phrase is wrong.
+   window are stored as rehearsals and never scored. This is also the first contact with the live price, forecast and observation
+   endpoints, so read every line it prints. `captured` with nothing after it is what you want.
+2. **Watch the rule wording.** It was read from open contracts on 2026-12-22. If a line says `unknown_rule_wording` or `other_regime`,
+   Kalshi has changed the text: follow `docs/settlement-regimes.md`.
 3. **Schedule it** every ten minutes from 14:00 to 19:00 Eastern, every day, on a machine that is awake then. Extra runs do nothing. A
    capture that fails is retried by the next run. At least 850 of the 1,120 city-days are needed.
 4. **Seal** after 19:00 Eastern on 2027-08-22: `python -m forecast_lab --config CFG seal`, then commit `evidence/v4/`.

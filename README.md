@@ -50,9 +50,9 @@ What exists so far is the registration and the code that enforces it:
 .venv/bin/python -m forecast_lab --config configs/v4-live-1400.toml collect   # then, after the window: seal, commit, score
 ```
 
-Two things are unconfirmed because v4 was written offline: the exact Weather Company rule text, and the live endpoints' response format.
-Sealing refuses until the wording is confirmed ([docs/settlement-regimes.md](docs/settlement-regimes.md)). Operating steps:
-[docs/CHECKPOINT.md](docs/CHECKPOINT.md#v4-live-test).
+The new Weather Company rule wording was read from open contracts and is matched exactly
+([docs/settlement-regimes.md](docs/settlement-regimes.md)). Still unproven: v4 was written offline, so the live price, forecast and
+observation responses have not been tried yet. Operating steps: [docs/CHECKPOINT.md](docs/CHECKPOINT.md#v4-live-test).
 
 ## How it works
 

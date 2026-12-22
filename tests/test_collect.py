@@ -207,7 +207,7 @@ def test_garbled_weather_does_not_lose_the_market_capture(cfg, source):
 
 
 def test_unknown_rule_wording_is_captured_word_for_word_and_reported(cfg, source):
-    source.rule = source.rule.replace("as reported by The Weather Company", "per The Weather Company's daily summary")
+    source.rule = source.rule.replace("according to The Weather Company", "per The Weather Company's daily summary")
     lines = []
     collect.run(cfg, source, at(MIA_CUTOFF + timedelta(minutes=6)), lines.append)
     assert record(cfg)["market_problems"] == [R.UNKNOWN_RULE_WORDING]
@@ -218,6 +218,7 @@ def test_unknown_rule_wording_is_captured_word_for_word_and_reported(cfg, source
 
 def test_every_run_says_that_the_wording_is_unconfirmed_until_it_is(cfg, source, monkeypatch):
     lines = []
+    monkeypatch.setattr(contracts, "TWC_WORDING_CONFIRMED", False)
     collect.run(cfg, source, at(MIA_CUTOFF), lines.append)
     assert "still unconfirmed" in lines[-1]
     monkeypatch.setattr(contracts, "TWC_WORDING_CONFIRMED", True)

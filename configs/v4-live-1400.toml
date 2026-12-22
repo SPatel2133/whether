@@ -64,29 +64,29 @@ timezone = "America/Los_Angeles"
 series = "KXHIGHPHIL"
 timezone = "America/New_York"
 
-# Station phrases are v3's, read from NWS rules. They are unconfirmed for Weather Company rules (pre-registration §9).
+# Phrases are as the Weather Company rules write them, read from open contracts on 2026-12-22 (pre-registration §9).
 [stations.chi]
-phrase = "Chicago Midway"
+phrase = "Chicago (CLIMDW)"
 mos = "KMDW"
 asos = "MDW"
 
 [stations.mia]
-phrase = "Miami International Airport"
+phrase = "Miami (CLIMIA)"
 mos = "KMIA"
 asos = "MIA"
 
 [stations.aus]
-phrase = "Austin Bergstrom"
+phrase = "Austin (CLIAUS)"
 mos = "KAUS"
 asos = "AUS"
 
 [stations.lax]
-phrase = "Los Angeles Airport"
+phrase = "Los Angeles (CLILAX)"
 mos = "KLAX"
 asos = "LAX"
 
 [stations.phil]
-phrase = "Philadelphia International Airport"
+phrase = "Philadelphia (CLIPHL)"
 mos = "KPHL"
 asos = "PHL"
 

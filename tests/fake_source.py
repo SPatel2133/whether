@@ -49,7 +49,7 @@ class FakeSource:
     def markets(self, event_id):
         place = self.places[event_id]
         records = markets(event_id, (self.day.year, self.day.month, self.day.day),
-                          rule=self.rule.replace("Central Park, New York", place["phrase"]))
+                          rule=self.rule, place=place["phrase"])
         for record in records:
             for field in ("result", "settlement_ts", "expiration_value"):
                 record[field] = record[field] if self.settled else ""
