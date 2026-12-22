@@ -15,7 +15,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import FEATURE_VERSION
+from . import FEATURE_VERSION, contracts
 from . import models as M
 from . import reasons as R
 from .replay import cutoff_utc, market_vector
@@ -59,12 +59,12 @@ def label_ok(lab, boundary_dt=None):
     return True
 
 
-def trainable(feats, labels, start, end_excl, boundary_dt):
-    """Events usable for fitting: rules-valid NWS rows in [start, end_excl) with labels settled before boundary."""
+def trainable(feats, labels, start, end_excl, boundary_dt, regime=contracts.NWS):
+    """Events usable for fitting: rules-valid rows of one regime in [start, end_excl), labels settled before boundary."""
     out = []
     for e, r in feats.items():
         d = d_of(r)
-        if not (start <= d < end_excl) or r.get("reasons") or r.get("regime") != "NWS":
+        if not (start <= d < end_excl) or r.get("reasons") or r.get("regime") != regime:
             continue
         if label_ok(labels.get(e), boundary_dt):
             out.append(e)
@@ -112,6 +112,7 @@ def weather_inputs(cfg, row):
 
 
 def fit_upstream(cfg, feats, labels, train_ids, lam=None):
+    contracts.require_regime([feats[e] for e in train_ids], contracts.accepted_regime(cfg), "fit")
     sup = M.Support(cfg["support"]["lo_f"], cfg["support"]["hi_f"])
     floor = cfg["models"]["prob_floor"]
     vals, doys = [], []
@@ -269,9 +270,10 @@ def fit(cfg, feats, labels, boundary=None, log=print):
     sp = cfg["split"]
     boundary = boundary or date.fromisoformat(sp["test_start"])
     bdt = cutoff_utc(boundary, cfg["cutoff_local"], cfg.get("timezone", "America/New_York"))
-    dev_ids = trainable(feats, labels, date.fromisoformat(sp["dev_start"]), boundary, bdt)
+    regime = contracts.accepted_regime(cfg)
+    dev_ids = trainable(feats, labels, date.fromisoformat(sp["dev_start"]), boundary, bdt, regime)
     excluded_late = [e for e, r in feats.items() if date.fromisoformat(sp["dev_start"]) <= d_of(r) < boundary
-                     and not r.get("reasons") and r.get("regime") == "NWS" and labels.get(e)
+                     and not r.get("reasons") and r.get("regime") == regime and labels.get(e)
                      and not labels[e].get("reasons") and labels[e].get("winner_bucket")
                      and e not in dev_ids]
     K = cfg["models"]["blend_folds"]
@@ -501,6 +503,7 @@ def block_bootstrap_means(dates, deltas, block_days, reps, seed, start, end):
 
 
 def evaluate_rows(cfg, state, feats, labels, ids):
+    contracts.require_regime([feats[e] for e in ids], contracts.accepted_regime(cfg), "evaluation")
     floor = cfg["models"]["prob_floor"]
     preds, evals = [], []
     for e in ids:

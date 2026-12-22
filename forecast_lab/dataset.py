@@ -70,7 +70,8 @@ def build_event(src, event_id, local_hhmm=None, lag_h=None, scenario=None, drop_
     timezone_name = cfg.get("timezone", "America/New_York")
     day_window = cfg["weather"].get("day_window")
     cut = replay.cutoff_utc(d, local_hhmm, timezone_name)
-    rules, label = contracts.normalize_event(event_id, markets, cut, station_phrase=cfg.get("station_phrase"))
+    rules, label = contracts.normalize_event(event_id, markets, cut, station_phrase=cfg.get("station_phrase"),
+                                             regime=contracts.accepted_regime(cfg))
     prov = {"candles": {}, "fetch_failures": []}
     candles = {}
     for b in rules.get("buckets", []):
@@ -127,7 +128,7 @@ def primary_reason(rules, label, row, regime="NWS"):
     if not rules.get("buckets") and R.MISSING_CATALOGUE in rules.get("reasons", []):
         return "catalogue", R.MISSING_CATALOGUE, flags
     if rules.get("reasons"):
-        order = [R.MISSING_RULE_EVIDENCE, R.OTHER_REGIME, R.INVALID_PARTITION]
+        order = [R.MISSING_RULE_EVIDENCE, R.OTHER_REGIME, R.UNKNOWN_RULE_WORDING, R.INVALID_PARTITION]
         return "rules_valid", next((o for o in order if o in rules["reasons"]), rules["reasons"][0]), flags
     if row.get("market_status") != "complete":
         order = [R.FETCH_FAILED, R.QUOTES_UNAVAILABLE, R.QUOTES_EMPTY_BOOK, R.CROSSED_BOOK, R.QUOTES_STALE, R.PARTIAL_BOARD]

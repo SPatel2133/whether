@@ -189,7 +189,7 @@ def cmd_evaluate(args):
     else:
         start, end = date.fromisoformat(sp["audit_start"]), date.fromisoformat(sp["audit_end"])
     ids = sorted((e for e, r in feats.items() if start <= date.fromisoformat(r["event_date"]) <= end
-                  and r.get("regime") == "NWS" and not r.get("reasons")), key=lambda e: feats[e]["event_date"])
+                  and r.get("regime") == contracts.accepted_regime(cfg) and not r.get("reasons")), key=lambda e: feats[e]["event_date"])
     preds, evals = E.evaluate_rows(cfg, state, feats, labels, ids)
     out = Path(cfg["paths"]["evidence_dir"]) / f"eval-{args.split}"
     write_jsonl(out / "predictions.jsonl", preds)

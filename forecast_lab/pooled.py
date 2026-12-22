@@ -10,6 +10,7 @@ import numpy as np
 
 from . import backtest as B
 from . import config as C
+from . import contracts
 from . import evaluation as E
 from . import models as M
 from .evaluation import block_bootstrap_means
@@ -22,6 +23,13 @@ def _pooled_is_exploratory(pool_cfg, city_configs):
     return (any(cfg["cutoff_local"] != "08:00" for cfg in city_configs.values())
             or pool_cfg.get("exploratory", False)
             or pool_cfg.get("leak_free", False))
+
+
+def require_one_regime(city_configs):
+    """Cities settled by different sources may not share a pool."""
+    regimes = {contracts.accepted_regime(cfg) for cfg in city_configs.values()}
+    if len(regimes) > 1:
+        raise ValueError(f"pooled cities use different settlement regimes: {', '.join(sorted(regimes))}")
 
 
 def fit_pooled_alpha(dev_rows, floor):
@@ -214,7 +222,8 @@ def validate_frozen_city_state(frozen, city, cfg, state):
 def development_market_rows(cfg, features, labels, state):
     boundary = date.fromisoformat(cfg["split"]["test_start"])
     boundary_utc = cutoff_utc(boundary, cfg["cutoff_local"], cfg.get("timezone", "America/New_York"))
-    train_ids = E.trainable(features, labels, date.fromisoformat(cfg["split"]["dev_start"]), boundary, boundary_utc)
+    train_ids = E.trainable(features, labels, date.fromisoformat(cfg["split"]["dev_start"]), boundary, boundary_utc,
+                            contracts.accepted_regime(cfg))
     train_hash = hashlib.sha256("\n".join(train_ids).encode()).hexdigest()
     upstream = state["upstream"]
     if train_hash != upstream["train_event_ids_sha256"] or len(train_ids) != upstream["n_train_events"]:
@@ -404,6 +413,7 @@ def pooled_dev_stage(pool_cfg, preregistration_sha):
         city_state_shas[city] = state["state_sha256"]
         city_data[city] = {"features": features, "labels": labels}
 
+    require_one_regime(city_configs)
     validate_city_oof_boundaries(oof_by_city, city_configs)
     combined_oof = []
     combined_features, combined_labels = {}, {}
@@ -558,6 +568,7 @@ def _load_pooled_test_inputs(pool_cfg, preregistration_sha):
             "predictions": predictions,
             "prediction_sha256": prediction_sha,
         }
+    require_one_regime(city_configs)
     return output_dir, frozen, city_configs, city_inputs, input_prediction_shas
 
 

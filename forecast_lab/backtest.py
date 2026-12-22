@@ -3,6 +3,7 @@ import math
 from datetime import date
 from decimal import ROUND_CEILING, Decimal
 
+from .contracts import accepted_regime, require_regime
 from .evaluation import block_bootstrap
 
 STRATEGIES = ("market_raw", "market_recal", "fixed_blend", "adaptive_blend", "weather")
@@ -194,6 +195,7 @@ def run_backtest(cfg, predictions, features, labels, start, end, margins, split,
     if not cohort:
         raise ValueError("backtest requires a nonempty five-family common cohort")
     check_prediction_snapshots(features, by_event, cohort)
+    require_regime([features[event_id] for event_id in cohort], accepted_regime(cfg), "backtest")
     strategies = list(STRATEGIES)
     if any("market_recal_pooled" in families for families in by_event.values()):
         strategies.append("market_recal_pooled")

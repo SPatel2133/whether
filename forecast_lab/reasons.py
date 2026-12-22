@@ -2,6 +2,7 @@
 MISSING_CATALOGUE = "missing_catalogue"
 MISSING_RULE_EVIDENCE = "missing_rule_evidence"
 OTHER_REGIME = "other_regime"
+UNKNOWN_RULE_WORDING = "unknown_rule_wording"
 INVALID_PARTITION = "invalid_bucket_partition"
 NOT_LISTED_BY_CUTOFF = "not_listed_by_cutoff"
 QUOTES_UNAVAILABLE = "quotes_unavailable"
