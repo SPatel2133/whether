@@ -314,6 +314,8 @@ def run(cfg, source, clock, say=print, registered=v4.REGISTERED_SHA256):
     unreadable = f", {tally[UNREADABLE]} unreadable" if tally[UNREADABLE] else ""
     say(f"test days so far: {tally[CAPTURED]} captured, {tally[MISSED]} missed{unreadable}. "
         f"The test needs {cfg['registered']['min_events']} scored events by {cfg['registered']['window_end']}.")
+    if not contracts.TWC_WORDING_CONFIRMED:
+        say("The Weather Company rule wording is still unconfirmed, and sealing will refuse. See docs/settlement-regimes.md.")
     return failed
 
 

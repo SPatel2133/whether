@@ -216,6 +216,15 @@ def test_unknown_rule_wording_is_captured_word_for_word_and_reported(cfg, source
     assert "per The Weather Company's daily summary" in markets[0]["rules_primary"]
 
 
+def test_every_run_says_that_the_wording_is_unconfirmed_until_it_is(cfg, source, monkeypatch):
+    lines = []
+    collect.run(cfg, source, at(MIA_CUTOFF), lines.append)
+    assert "still unconfirmed" in lines[-1]
+    monkeypatch.setattr(contracts, "TWC_WORDING_CONFIRMED", True)
+    collect.run(cfg, source, at(MIA_CUTOFF), lines.append)
+    assert "test days so far" in lines[-1]
+
+
 def test_nws_contracts_are_flagged_as_the_other_regime(cfg, source):
     source.rule = RULE
     collect.run(cfg, source, at(MIA_CUTOFF + timedelta(minutes=6)), quiet)
