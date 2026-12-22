@@ -1,0 +1,113 @@
+# Experiment v4: one confirmatory test, on future days, of the 14:00 recalibration that v3 found by exploring.
+# Registered in docs/v4-preregistration.md. The [registered] tables are frozen: sealing and scoring refuse to run if
+# any value in them changes. The other tables are plumbing (paths, endpoints, context data) and may be repaired.
+experiment_id = "v4-live-1400"
+feature_version = "feat-v4"
+
+[registered]
+registered_on = "2026-12-21"
+regime = "TWC"                # The Weather Company settlement; never pooled with NWS days
+cutoff_local = "14:00"
+window_start = "2027-01-11"   # Monday
+window_end = "2027-08-22"     # Sunday, 224 days = 32 whole weeks
+score_on = "2027-08-30"       # the only scoring date
+min_events = 850              # 170 days of five cities; scripts/v4_power.py
+capture_open_min = 5          # a capture may start this many minutes after the cutoff
+capture_close_min = 120       # and must finish by this many minutes after it; there is no backfill
+
+[registered.model]
+baseline = "market_raw"
+candidate = "market_recal_pooled"
+alpha = 1.281918531631442     # v3's 14:00 pooled alpha, not refitted
+prob_floor = 1e-4
+source = "evidence/v3/pooled-1400/pooled_state.json"
+source_sha256 = "9c0dce0d3d9d3d1c63fa41f12bc25fc2716c4503b7d84087ae1406d315b89e6e"
+
+[registered.quotes]
+candle_period_min = 60
+max_quote_age_h = 24.0
+history_window_h = 6.0
+empty_book = "exclude"
+
+[registered.decision]
+threshold_nats = 0.01
+block_days = 7
+block_sensitivity = [3, 14]
+bootstrap_reps = 2000
+seed = 20260813
+
+[registered.paper]            # secondary; cannot change the decision on H1
+margin = 0.05                 # v3's 14:00 pooled margin, not reselected
+contracts = 1
+fee_rate = 0.07
+fee_multiplier = 1.0
+fee_sensitivity = [0.0, 1.0, 2.0]
+slippage_cents = 1
+
+[registered.cities.chi]
+series = "KXHIGHCHI"
+timezone = "America/Chicago"
+
+[registered.cities.mia]
+series = "KXHIGHMIA"
+timezone = "America/New_York"
+
+[registered.cities.aus]
+series = "KXHIGHAUS"
+timezone = "America/Chicago"
+
+[registered.cities.lax]
+series = "KXHIGHLAX"
+timezone = "America/Los_Angeles"
+
+[registered.cities.phil]
+series = "KXHIGHPHIL"
+timezone = "America/New_York"
+
+# Station phrases are v3's, read from NWS rules. They are unconfirmed for Weather Company rules (pre-registration §9).
+[stations.chi]
+phrase = "Chicago Midway"
+mos = "KMDW"
+asos = "MDW"
+
+[stations.mia]
+phrase = "Miami International Airport"
+mos = "KMIA"
+asos = "MIA"
+
+[stations.aus]
+phrase = "Austin Bergstrom"
+mos = "KAUS"
+asos = "AUS"
+
+[stations.lax]
+phrase = "Los Angeles Airport"
+mos = "KLAX"
+asos = "LAX"
+
+[stations.phil]
+phrase = "Philadelphia International Airport"
+mos = "KPHL"
+asos = "PHL"
+
+[paths]
+capture_dir = "data/v4/captures"
+evidence_dir = "evidence/v4"
+
+[sources]
+kalshi_base = "https://api.elections.kalshi.com/trade-api/v2"
+iem_mos = "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py"
+iem_asos = "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py"
+mos_model = "GFS"
+
+[http]
+timeout_s = 30
+max_retries = 3
+backoff_s = 1.5
+min_interval_s = 0.25
+
+# Captured for context only. Neither the forecast nor the observations enter H1 or eligibility.
+[weather]
+lag_h = 7.5
+obs_latency_min = 10
+day_window = "lst"
