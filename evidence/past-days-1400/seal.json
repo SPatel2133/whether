@@ -1,0 +1,4593 @@
+{
+  "city_days": [
+    {
+      "city": "chi",
+      "event_date": "2026-08-14",
+      "input_sha256": "085892a5cfe3209cbb23f1e1f6557d054e06c360ad02a324fc4e85f4e0b00917",
+      "reasons": [
+        "other_regime",
+        "unknown_rule_wording"
+      ],
+      "status": "excluded"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-14",
+      "input_sha256": "86e8dfa8be0d0ee9cf8ef6b68fc3f717f5f2d1284e9e89f5c2ca7c02edcb9ddf",
+      "reasons": [
+        "other_regime",
+        "unknown_rule_wording"
+      ],
+      "status": "excluded"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-14",
+      "input_sha256": "eede45a6aa04d52913ddb0b468a8b2ef561367a2b84b2058aa636e7dba288b90",
+      "reasons": [
+        "other_regime",
+        "unknown_rule_wording"
+      ],
+      "status": "excluded"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-14",
+      "input_sha256": "b847218f6e17d8893490183e6bbbdd15e8b87e6595a6e03ef841e8ba4ff79e13",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-14",
+      "input_sha256": "407e7d79416c00be7a6abba4d387e675adc7bbb9e18324ae6ef802c8e27f324a",
+      "reasons": [
+        "other_regime",
+        "unknown_rule_wording"
+      ],
+      "status": "excluded"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-15",
+      "input_sha256": "82eaa53ee46ce943b5a73b9895359370b63be79e7c605bce41e70da12adc90f3",
+      "reasons": [
+        "other_regime",
+        "unknown_rule_wording"
+      ],
+      "status": "excluded"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-15",
+      "input_sha256": "b8290076d9ccecc8fc734501e28f7e633341d3756eda311137d124a8a2866cc2",
+      "reasons": [
+        "other_regime",
+        "unknown_rule_wording"
+      ],
+      "status": "excluded"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-15",
+      "input_sha256": "ec96ec4510c46a87d389b149a1c6fa8f80acdc1932f07f1b01a8640b6d446ef4",
+      "reasons": [
+        "other_regime",
+        "unknown_rule_wording"
+      ],
+      "status": "excluded"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-15",
+      "input_sha256": "f0b5fb672d32df165255cee3a5d0c80b6764a4af7013ba487cab2736abb7f642",
+      "reasons": [
+        "other_regime",
+        "unknown_rule_wording"
+      ],
+      "status": "excluded"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-15",
+      "input_sha256": "5cc8088e93e97ef491f66ee9f642cb4158cd2c20bb9c739534df8cd643df218d",
+      "reasons": [
+        "other_regime",
+        "unknown_rule_wording"
+      ],
+      "status": "excluded"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-16",
+      "input_sha256": "bc4df4ee58e5bd6e8fbb7aeb9c9dca4d551e164cb179723611692c1756182c46",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-16",
+      "input_sha256": "f362bf1e3678a42341fa425c5198d72e034192b36cf6448e6587bb31afe9c24b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-16",
+      "input_sha256": "6ae143a88a77859c7f7713afddd937c3ab66387831a776955f92861d3df85a94",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-16",
+      "input_sha256": "91cc655a036d512ab383ea1048469edf496c2359cebfbf95ee8ad64a2d87968c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-16",
+      "input_sha256": "f3d35e02288c3712ed8762c6d36eb84270492b463f733ba027889ec682ad9495",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-17",
+      "input_sha256": "07c1698a1c6132ef607ea0b1df336364b314ed68329403d16e21b4d940357b3b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-17",
+      "input_sha256": "84201d12a6d9a1e41746ee57d5e605663a9f10e2d4f3303da321e2d1c103ea52",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-17",
+      "input_sha256": "7276c4cd9413e976bafe244bf0101245e45294489e667ede93f4cd7813472c5a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-17",
+      "input_sha256": "a59371539c6a842b61c84624dc8363f96a4e9fc0f3a66ceeb02fe769bfc28f65",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-17",
+      "input_sha256": "1faf7e2d9036070523431a343ce7fb40ffebc8d6e9720cd49351e03068630a16",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-18",
+      "input_sha256": "ae5d09202d6c91a978db8895178fcff99d12154c224d2626d507079e3631f374",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-18",
+      "input_sha256": "300ed40cb89392580baeeaf1622eae65b27ddde2386948121eec9e37e3c7011c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-18",
+      "input_sha256": "12c37da9dca06ab378ccfaa9f44d286ea41e16527df8cc1ab482974e90ccb75c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-18",
+      "input_sha256": "b8e39bf32a2bcf870936f5c5d62e980fa00ad5f93ecb2bf25298515807852d49",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-18",
+      "input_sha256": "7acb4be077496e70ed407cfc21056e2c7dcdaf098bb7410131fca4fb5aeb417e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-19",
+      "input_sha256": "080dcd9adb4fdde0467d9385f681f2aa7674b01da4f6515160e5ad16c5ccd72b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-19",
+      "input_sha256": "adb63148f8dea7edd81ffe58adb254b744dcfc4b3651ba6acff9621802816726",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-19",
+      "input_sha256": "2f6dd09293859748d5a0b2fe5cd0122e66ad9fed1200029d21e7f66f9944804a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-19",
+      "input_sha256": "f26faead365bb84539a833764759ebfdd0ed170b199c025eace44c4109c3ca1e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-19",
+      "input_sha256": "f03fa49a5a1b905dde42a24e1d26334c233f9a26aa7abf7fc094e5e9b65c4d35",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-20",
+      "input_sha256": "7de5e70a03e422431f4c604dab603255ef21aac29bc19b1f5482aabb0cb9ab5b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-20",
+      "input_sha256": "9d78f0e0904dbab9136a0152c89cb67d121931ec59c0d9f1c2e4faf6d29501d2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-20",
+      "input_sha256": "22d50f6f411dd81e415fe54fcd7e64d5a1db2eabf5cc1a0a05c0f0ab25af45ae",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-20",
+      "input_sha256": "d340645aba3b82e5f91d0775496b1353da5459dd11f647e32d7447498b390951",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-20",
+      "input_sha256": "56145859d8da7998520d555bd1fbdf53060dfefe3c2dbe7fc9b0ee0daa4289e9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-21",
+      "input_sha256": "202514e4d817f65e54884ff2d7ccd10c0867e4dfede8be5da6b1ca2752efb775",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-21",
+      "input_sha256": "4636ebfd98a9c1a14a6a8a8a7a9d51b5291b46b5e7d9c487016ae0106cc49a58",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-21",
+      "input_sha256": "9b1afe4f5ddd6def32e243471fe1bea975aa08d9b79401013a7ab323d578ff1e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-21",
+      "input_sha256": "7a97916270b4664d5021edb70aad78add244bae09b9ce7f0d60543e72805aabb",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-21",
+      "input_sha256": "b9af61df89a23d35f32810dde5c5aa63d41ca5159898681efc902266ca0a0ecb",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-22",
+      "input_sha256": "db07e0feb81571c934cef541527b861835f2459a033ce2d158f8da58011a5c62",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-22",
+      "input_sha256": "a1a5e36963d674a97a7b12a3f8ca70b5e24e92ec33c8e674afe52aa41e5e62a4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-22",
+      "input_sha256": "ee5a9bf474de119d973343a275e922f03678c3b5c657eaad884fef916575e99d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-22",
+      "input_sha256": "5ac19aeaa74482fe3b5e811a33c3b8060f62beccc80ee308fc1daa1f955e1153",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-22",
+      "input_sha256": "79b27acebb1dfcd2e6efc8abafc54da0f810e431cfd0c93922b21e4ca20e5e9a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-23",
+      "input_sha256": "95d72d1f23a8b0177cad52eaefc3c4f9960747e16803c580ef8e7fb292954278",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-23",
+      "input_sha256": "0030045219dc6f99df01acb1ecdc9535d58d3d44b4a3e02f0bf7c9c3198681f9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-23",
+      "input_sha256": "7daeb8ed1f15ad420e4c452be375df490b82c83f846df823a67380daf4c739f0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-23",
+      "input_sha256": "6feb6d7ce42aaa8f8c4f7eaf8257908b03fdfece3520595f601536a6792f05c5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-23",
+      "input_sha256": "e4e6dd11b1afd725092c16e770f1a9d2ddedd2b3ecf73a4d561b8e1254a485ab",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-24",
+      "input_sha256": "73272c4e8170ae679a6a1196a861eccc66d29238d8f8ff387c2b0b0f8f4b4d1a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-24",
+      "input_sha256": "7a564f07ae3cbcf4cb0d5ce8bf7425f1afc4c96cb5e82f0094354ee7fbd001ce",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-24",
+      "input_sha256": "cd08b6b6693bdfd41cbc98fe2db67ecb83d2cda67eab59277b5b6a791a9d6b2d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-24",
+      "input_sha256": "02fd400733b41cef4afc44a5152f624c96e7389202e4fe680cd85cdf26b6f533",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-24",
+      "input_sha256": "47863ec1e93e28f1fd481e22173c47f7b5a8795a30b7ef7075285e1fc1c5f64a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-25",
+      "input_sha256": "5f001f18c9af9a424ba5abc63ca0bc59bfe1412b69a08760c61f849d2d942099",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-25",
+      "input_sha256": "b2c220d47b4e7d460b081749250a01f785f9f6be93f4a3c22c71c1314263ef6b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-25",
+      "input_sha256": "6eda8222380439fcbc3a1cd821db697b43e3ce31c61324ecf83a5c64d7d5b856",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-25",
+      "input_sha256": "4bc158c625fceb3c56622869a61825fe510f13a2cdbf7f3d4761310faeb94ed7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-25",
+      "input_sha256": "4a6a3582e5301ae372e0475044d6f68bb2bb172522609894f2e71f87aaf8e335",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-26",
+      "input_sha256": "8c53d01f83807a4df438c808a6492ee75d47d45fe70fc84a99d3374695f4285d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-26",
+      "input_sha256": "11d314d8460ad9327364dd0c44e0ca3de38a313098fe2311102951b1a8c68eb4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-26",
+      "input_sha256": "387cea4276eb9a5dc87d567ad03d57dcb8a30f0adf0b526372911b1c735ed59e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-26",
+      "input_sha256": "6596f620a6d9cbd0a57eb762018f14365a5ae9b5f059a559ee868101133cbe58",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-26",
+      "input_sha256": "14d697ce771ca6d2d31416b4f5e85b73bd18e408b1eb73e3806cd2ef0c2fa9fb",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-27",
+      "input_sha256": "89c9d5b873e13065617721f99e49bb4030884f2a4fbde8b249267f46c9dc6621",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-27",
+      "input_sha256": "26fe33016fe96da38d49020b1d810a54a8a6876cdbec342bbe556cb56bf0d52e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-27",
+      "input_sha256": "a60b8c7f7b0e687ca730d373268c0827b8ffc90d8262da5b1de9a566bb6b5280",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-27",
+      "input_sha256": "f9d77247d7a48b8e959ca3b807479d84bfdba596888a491bcf6afdcd00bdd065",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-27",
+      "input_sha256": "49ca61c1c85444932babc02f6b3213dfe1224eb1021722229181aa97c815ad02",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-28",
+      "input_sha256": "a9f45690b2fc9a959a6337610f18cf6f1438cf16d00856f978be85eacdf87b29",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-28",
+      "input_sha256": "b2a23352ca78e1317c024daebbf72a0afd64dc9de06bd56c38e231e36fe3b8d9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-28",
+      "input_sha256": "868112d43e176b472802c8e9ec55e33684e5209314e447e2a4334d11afe95968",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-28",
+      "input_sha256": "dc2730d9133cbd2d381a4faae10bfadacf9f11aacbbab39b0dfbd85bea7ea6e1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-28",
+      "input_sha256": "8f1cd6a5ce99b304d8560106251df60b4b8e90c8de2e67ed8e669e06fdd14fc6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-29",
+      "input_sha256": "b874828bce2c20135e1bdf6e2fd2d4bbcf0a17f75f5f0d8e44a9a9894ad5a413",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-29",
+      "input_sha256": "ec15bf54c0f25720e407cebc68c1ba33a78b230f56d0660c17749ca66fb18fcd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-29",
+      "input_sha256": "cf5b80515cda8328979fb632d76e09cbb282bdc020da06dbe4a504bba6501b00",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-29",
+      "input_sha256": "e087ad03b2a3c6af5f70aa75ded5223f897fc9fcd901df2e4ba074ed8fb67717",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-29",
+      "input_sha256": "54e33e41075486edf812f4b29ca927cf6005d36b4af38c849d8071789b8b4075",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-30",
+      "input_sha256": "a5e3344c8a512c2dee156c7eda36a6c6a07746f9b4f1a170fdb0b7dad53aea8e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-30",
+      "input_sha256": "8085e1641495e75821572b578b1deb8c6336ec68d61785947c07e930e103b064",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-30",
+      "input_sha256": "b68a7d5d9170aa9912215514806be9ff633001146d92b61486db20990accaf7b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-30",
+      "input_sha256": "9d8607d46ea01ad522695cff3020827ea6a7cfa55ce65755e5c7b46c629a7dab",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-30",
+      "input_sha256": "cc83ee766c68e83f93737d5a7ddb66e7ed7adb13b2a8006527b7d9569c840351",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-08-31",
+      "input_sha256": "9e2d6cd63d70a40b57a662ed54fd921d28370029ae766450233c4e5353472b22",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-08-31",
+      "input_sha256": "b91079fac655706ec2310ad22f522786a1ff77d57f271dd1d4790a20470542f1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-08-31",
+      "input_sha256": "5cd16a80755ec9accc4cd120b4c54bf099cf08c498a0c9d1cb38bf8aec8fd605",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-08-31",
+      "input_sha256": "6765e7e857d3fd4ea24d51428b71d0096ca46c85f246ff410b7262521280aee1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-08-31",
+      "input_sha256": "06979447d452f93c7754fb1ae495ae5c43809235f22426f2df4fcbd71a526d61",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-01",
+      "input_sha256": "24bba532f9fafcf6ddfe48335605e258ed2432a5166565fdc50d64c29f6f984e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-01",
+      "input_sha256": "9e62c5a0b780c3ed04354f3c8556fc01ce9763cf99532d7a1867ce51384bd3bd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-01",
+      "input_sha256": "073f8c24676387921ab45f266f22bb74faa526b596fb146a4fd61e7abde4ff90",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-01",
+      "input_sha256": "be49fea2552d1eb1d611aa96185563ccbc951d92da2457153811ab0790d74a3d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-01",
+      "input_sha256": "5cdcab857181a8699cde52111c68de248018f057ff008571edefa45c43bbb7c4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-02",
+      "input_sha256": "58828a77521e7d9d2e84c96167790542d45e3dbf2110c7654160be8e3d40ffc8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-02",
+      "input_sha256": "54c6caa459e03424ca903a78dc8d8940365c8bbec0478de9c4c6475ff034add2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-02",
+      "input_sha256": "fe32a7782ffc533821de9b7c11a9eb56da45bce97a0b954bd11895518ad7afab",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-02",
+      "input_sha256": "aabec24f37b7e3ba7162bf7cc3e98a6a01564107e7d40244dd2ea308837b3b22",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-02",
+      "input_sha256": "bfa2106a1f33f7eb4e48a3ca5dfb5845559b69fab30c5550bdbde39bfac0fd2b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-03",
+      "input_sha256": "ebee071dad115ddb54f413deb236e87759143f017227fd0f3f9e64dc983700c7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-03",
+      "input_sha256": "b8fa39d30760216f5016b21e1d3a72947791b46b123b89ee07e97e3dfc2dc19e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-03",
+      "input_sha256": "c489adf64c5c41e6a50aa67883792c94d1313f866ee170d3de2849a77f2064f0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-03",
+      "input_sha256": "d5c520f85e158e12e12b55cb6974b9d654bae1c01951d2c6de90ac37e8d3cece",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-03",
+      "input_sha256": "c53e72729e00c11e692c44a93b52f6c1ac9e762c72dec998ebef6a509dc5899a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-04",
+      "input_sha256": "e59d21d1d1677a62aa16f4a821efe6d6087865360fee68c4670142f25f490295",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-04",
+      "input_sha256": "45564a4639daa66b84bbde333a1d0c043fd592b24e34acd0de07a8feb8b9de35",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-04",
+      "input_sha256": "0a2c1ca9bb9094d72b97a3161d9a8af9afda2ed0123b491977020ddf215710f5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-04",
+      "input_sha256": "e5c6682fe9119b289681919b946015ff7ced560daca82b21292940c000e500da",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-04",
+      "input_sha256": "b0daec0b77cc45f28c9aec707331cb9c2ab68a679ec6838b9133811cd5faa707",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-05",
+      "input_sha256": "c62de33bcd70ed839b552741f807605ad0ee1eae053dcfe774e1388f02fa441f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-05",
+      "input_sha256": "90412c2ec21ef28d7f988e3b44db035f3a66f398c3b394df48794990ee34d3e4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-05",
+      "input_sha256": "4f558d5641b7edafd59070284f328b3a1171f78d1f297db87987dd7860af77c8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-05",
+      "input_sha256": "5826acf6f55579c008f7a655547417ec0d3e9ca71e56aadba20e4e1124eaa435",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-05",
+      "input_sha256": "55d79c2dfbe4751471d5f2139f7ed8125b9bdab1d8dd7a738c3a9e4097775271",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-06",
+      "input_sha256": "c533065db4015266d5b82eaf1c805b3b1d8c1d1a3c9106561512ab13ab0be0e9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-06",
+      "input_sha256": "0cfa4f7ff6fa87de1dd5cb0ad87eabd450407279a248abde8a0fa210c0b467fe",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-06",
+      "input_sha256": "1ba6e1a006ccf77e63e651279582424bbcb9668bdf925be2dc63d9a801afecba",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-06",
+      "input_sha256": "87b8a0a15199422134378da7bb0d69974fd9cfa95b994dd8ea4e047250516cfd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-06",
+      "input_sha256": "2612aa17beb26167114dc06b133928e686baed0912f58b7949b1bc1ecb346cbd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-07",
+      "input_sha256": "6f168ee33e2727d51ac9bf4cc6e45a7d2901122ac29473c374a3e5d37fab9da0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-07",
+      "input_sha256": "97c390cb9e228dcf6de8012140bfe47c189134ac51e4175b66c19dfc532f85e8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-07",
+      "input_sha256": "8b88492babcbb1db5bbb446639120a8b7039e04c27436f3c80717db3e7dd5195",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-07",
+      "input_sha256": "c8425f9131b22ef0eb40ab0acb4bdfaf8316486de56fe341f8414befbf87db7d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-07",
+      "input_sha256": "e1eae34ef66b80c52f378926339ea9f1126800e2ffb4f9e2c991d7c26979b1d7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-08",
+      "input_sha256": "70939056cc81fa4063727c007c0b5af50277e1ff8657dcb3317b5efb94c0fb04",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-08",
+      "input_sha256": "d38908fb149fd0c7b5446b6411a6d9ac026c25897e49200defe3ce5524306c19",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-08",
+      "input_sha256": "3f3073b8e89d022c598f99ba7eaa51eb2ab5bb67d74bcd35df13e5525940e47b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-08",
+      "input_sha256": "0c6f5a4a7ce7d1bbb04ca61e7bed0a2e2f4ab323170dc7d9c5494a5c227939a9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-08",
+      "input_sha256": "d76471c36ad71ac7bb19ca68876dd36912a4a7d4019625e1ad6a824f70b392c5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-09",
+      "input_sha256": "2b57203f4929bdaf7f3dcc2368e3da74343aa54cc97e0b9f428c8b63de6c4ee4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-09",
+      "input_sha256": "4c5caf49f67a53fd5ca6bf266eef3e74e7fc20538d00d98b636c1310af840a39",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-09",
+      "input_sha256": "a2514c76f82c0a0bfb0f35a365c682ec4906b4516ca3601c41349824a3fd297d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-09",
+      "input_sha256": "c30d05847e6511cc56662cb361ad378e2a084da574f6549bf8df1bf14acae34d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-09",
+      "input_sha256": "ac8f3a8916e901c8a3bb997f6c6be2047c66335e1114f0b994d5d56a8af84693",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-10",
+      "input_sha256": "3625ec53378d01aa566eb8eed8c0f922f784f29845b170f88794f77272fe2e5f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-10",
+      "input_sha256": "3c8b2cd333595f36f06c4dab7ab775e47c145fa07ec2c3daa370fa08b90817dd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-10",
+      "input_sha256": "ae9d06c1b5456b908a29008e01366b4e2d2ec5a01365e2ab07067f4450ed00b8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-10",
+      "input_sha256": "23886228734c4b23ec3abf3bf34da25fcd20f81eb11707709d1f046e44d389de",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-10",
+      "input_sha256": "9efab79a69c20f1dfa42a01a50ac8a7d091fc7551ae52827b072c2db91fc0663",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-11",
+      "input_sha256": "257f33a1282c7fb4e9b53d462cda8137fdb7ab5987844da9bc19595e9b064a68",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-11",
+      "input_sha256": "f978f5e41e5b9d7aae8826b096e1a64daba4f8844e3756d6e36366379bafe784",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-11",
+      "input_sha256": "9613bbfef765c6d9e0c4203c3a677ebee3a501f274d3585ef05206b7fa330bbf",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-11",
+      "input_sha256": "7555d03475132184c7e0d9d14891c8e1ece8378d5d2290a1f716e0d5b2ba16ef",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-11",
+      "input_sha256": "4693bdac4501f3aeb69b288f9d3cbb08a9abf6d80ccfba6493f6620a5f6577c7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-12",
+      "input_sha256": "188de7d0008dec8d9d1a42dcb98cfa9b170467e51efd2a00f6bd3dad17d5d6f5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-12",
+      "input_sha256": "746221742948bf4fe5fd3b5d572d3f973a732ffe9b5ad329a808148bda3d2952",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-12",
+      "input_sha256": "40fae9d0b535d26efaf30e68c6fc75bd7f2f283f88641a3a49dfead03196f9d1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-12",
+      "input_sha256": "0f3b171199fd6c85e76f3d83deffff76fc3c464e69eafb8eb2f6dfd27bc4276b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-12",
+      "input_sha256": "9e73655f524cb2440da39c271a4689aafdd7ffcfe33fada3c1caa0542d5cd351",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-13",
+      "input_sha256": "0592c2988afc2312d43eaca1d3de020785ce216f75b3d88ed484d5dc17687e59",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-13",
+      "input_sha256": "5b139cf80e1998eccda2ecf36e330d689c0173ecba1fc24a5b0d9b3f96a08214",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-13",
+      "input_sha256": "a69c9c32f2a8f29ceb28668062c45b7e169e1bd19da6dadcec639abd6ad014e9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-13",
+      "input_sha256": "f762835c2b8061fe98573033dcc1db382d685b02a7714efee6a146ad58b0ac79",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-13",
+      "input_sha256": "d691e149dcbce5a21464bd4f309ce19bd705b7c60abfe74f17d7e8f95fce6b47",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-14",
+      "input_sha256": "5916f62455843871d375511c320d517a65b995d8c63cf61f2444008d087072b1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-14",
+      "input_sha256": "0749e3e646761b8efea8af7d50bfce72e9487e218ccf1ab0969e317733b25afd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-14",
+      "input_sha256": "891a023451ec4e0278bbd63f927bc2b509be53400160fcd843cc0e68d3137827",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-14",
+      "input_sha256": "261318e2e83f23bbcff953245ebfbe529f5ad282d6e2f330ef6445361fa57963",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-14",
+      "input_sha256": "ed79c3cca0af090377dbface9757f1c3af313fb354542e975f9b212c0f4b1bb6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-15",
+      "input_sha256": "cf3672de5d96eb494f61fdfc4a6907df9f789aba2d915fe0d128ca82f61d3048",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-15",
+      "input_sha256": "b48b7b2a8e2e0c4c8b218e45b6db46bca68a418b3f4ad64a56b084c4dc0832f9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-15",
+      "input_sha256": "630863be423cb95f97286d1b23eb4efd9415c9417a81b9d678d49374886fede0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-15",
+      "input_sha256": "5a6ed20320a059c187906afa378ae7233e73fa2177396d333b83cbb130c14159",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-15",
+      "input_sha256": "65e16680b78a49dda27a5c172e5af152e4203e906c38f331cabca311dec7390c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-16",
+      "input_sha256": "20401759ec82e9c81c74278832566026fe629c886ea953ed847e33e29b838b7e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-16",
+      "input_sha256": "041b3d5d88d650983446030ec66b05a4f92587774fa50e4b25fa0a43e41988c3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-16",
+      "input_sha256": "170750583fd8a4f81e9d3582997720fbdd24dc47b849dddb71c92920c9dc5aac",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-16",
+      "input_sha256": "2c61046cb7175861f289cabc3828ebfbf28be462b57aa3b9214ce2eef07df394",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-16",
+      "input_sha256": "1382a3988dc81bfea8c54777c39dda360187f33508d06d9c4f77d7b9fe00b233",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-17",
+      "input_sha256": "b9065146bbe01f41759164126ff521154e90c6d13a1b4701080e31ed7967ea86",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-17",
+      "input_sha256": "263e8128f52e281d8f5cea00d0626131976b89ed72710335bea438a0970a5618",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-17",
+      "input_sha256": "160bcd3e0cba308bc8f9a19d3a65059a2a8e8f193ffd9641f29dc4015f340fb4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-17",
+      "input_sha256": "4e24a3cbfb3b5c4175606537037d947323fc076840531bc9911d2b4bace51b6a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-17",
+      "input_sha256": "74c4036f9ec79a8abc951fc13843393b379de7ba8fb18bb6ce6f56fb89583394",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-18",
+      "input_sha256": "61e1cf4cddf19d181c2781ef151fb90c49126e4dbeaf23d1bfd22c701d2e9325",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-18",
+      "input_sha256": "f01b2a3e2984c21574218a387e96de1076c181be6756de5d4b95a80d9cb6170f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-18",
+      "input_sha256": "926babdfaf551aeb583c47bbad74348d72f2e90dc01adc699a5aa2de7f71fbd5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-18",
+      "input_sha256": "65f50ddff4d9d7a06281f044e210e9f7e1e90ce7a2c456e508c84e8f823fc399",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-18",
+      "input_sha256": "2d8aa6d5666107c7d5f3c5d5fbc9b07d7a5c71696c4bc017ca4a05effd589dde",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-19",
+      "input_sha256": "ba9a7a9d290675a6078c634a3f181d3d6ef43a61ed15eb731e341c67ff89a38a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-19",
+      "input_sha256": "feb003bffd15a19a76934071ce5b3035409547c65036c9b7db44464a973e5170",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-19",
+      "input_sha256": "59cc528352c6e0c1d7288a499aa22ddc426d448246540f471aabffeab4816d58",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-19",
+      "input_sha256": "4c966a3e15d03329a3024968f44d1b605c3b1b63a5fbaa9e39849e628df5685f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-19",
+      "input_sha256": "a79f607ad112d6f31b2557b3eef052d84ecbb84883f778d90244716216929c49",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-20",
+      "input_sha256": "237a52c6a7c83462c159339f38dd02ba7e55390e25430b118d9e7940fe578da9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-20",
+      "input_sha256": "fb64fd664c96ad042dcabebe6f353404b29298d89ccd1e98e437d4d1edfb58c6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-20",
+      "input_sha256": "788f46db2acb93ff701350f7559587e9666a8fab0ed7f01f8479dbd2482a37b7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-20",
+      "input_sha256": "42fee9e871dcf3393d2d1de6f8c863ea4b5470b19110d8a2bb2328a760d1c865",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-20",
+      "input_sha256": "86ebeed89d5218087a91c4f49e296625ff8614765341c2601c7d138903d2c506",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-21",
+      "input_sha256": "baadfc06791de7f755de588cc99995e58ee859ff716abe09d6198d7caac14b79",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-21",
+      "input_sha256": "614031128426ebdf6f50a39bfccbab9abcc3e937ea8f5def847cbd1afb4141b1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-21",
+      "input_sha256": "02882a8ba5d9e063a7319612ef16b301fd40eb2e384f4c1be61af40efd06e719",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-21",
+      "input_sha256": "5ef5c1b8da691d04f0c771ec3e8348b805d3fb61cb1e9a0439e78be4e362ee1f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-21",
+      "input_sha256": "67dcfb0286b8eef2409b7034665a290f4b4f5d16375ff8dd25142444af2f1b71",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-22",
+      "input_sha256": "74fa177fdbd1112ed073599b2278d333800f0ab0bceddf97d29bdad0fdd7a8ec",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-22",
+      "input_sha256": "7ac68554747164359d5fa86470abd3cc986508216370823f19e1f33765a0bfcc",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-22",
+      "input_sha256": "47468c6707dab5dbcf3e30469b906b03c00a9201379a8fd0e58bbe8de1a70e4b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-22",
+      "input_sha256": "ce7b75075cb0438a40e4822ed5725575cb09f969435f0ade10789e7b924d07bd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-22",
+      "input_sha256": "a0a21fbd2921c8d203c118a88a44486c89e9dc80ecfff47a8743199394e24187",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-23",
+      "input_sha256": "e4e668b8a2f92bb957f7cbb658553e3001a494ca7263702d5c3ef0b4116ec44b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-23",
+      "input_sha256": "7719f4ee0ce7129b1f529b2865ad01be53e75b0c492439a368e754d5fd6529e1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-23",
+      "input_sha256": "6983cafb5756255e5bbfff934cdef23913a951603fb0bf08622ca79acb4f71ba",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-23",
+      "input_sha256": "13184a3e3f69200756191baea8830a7c4bcd08347fa3a4dcb073fc3e57f81864",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-23",
+      "input_sha256": "580f9219244a95062a366bb16f3da059ce032186962175ad28a171d57edafc6f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-24",
+      "input_sha256": "fae21db35386d32817becd8d3c6d0c90bf79abefe6ba61cb7b2cfb1ad5df743a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-24",
+      "input_sha256": "35436a1dc3391e0d95f71e38690d8db503ad54bfb9e5470a9e5678dcefc6bdf2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-24",
+      "input_sha256": "9e22f875ff4e8c9f3eb0e293f8ca4ef939a066870e34226b0f3a1c7ccfdbd852",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-24",
+      "input_sha256": "2b80e1939768cc39bc78077f05513eb1d87a47b96f8e351a4412ea009a9b1a54",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-24",
+      "input_sha256": "6b4ccb7f6279700c99457370f7ed88db1c82589801e070997a587b5f11f362d2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-25",
+      "input_sha256": "abac0debebba0fd5c7d2a852fafc642a7e2649f4b16bda1e2f27c25e6fe32489",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-25",
+      "input_sha256": "e10eacd43d1f7962e4473ac83a0033cc220527cca3ed449892d566f485648ad4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-25",
+      "input_sha256": "4e3b0dd546c709c9adb9807989ab12e46dc57fd7dee441eea858cafdfe90a0b9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-25",
+      "input_sha256": "6bbf125c447d40a6d0a335261d79800a941d637261cbe6c35ec2911f494ff56d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-25",
+      "input_sha256": "493f9f385ffe02496b7acbd667d0bda0dcf18e5bc2fdb61dac7bea081c745b54",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-26",
+      "input_sha256": "56d3eb0e8b5612cb33c4b93891cb618f70e9dbdfc1db1867e8ccf129c6a68e87",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-26",
+      "input_sha256": "0db2e6385e5144f77458579740cefc73219db712fab30122b71f59c031dfa45b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-26",
+      "input_sha256": "30bb0a0542f5ea949ead6ace2360c0e493f2e03f053427eafe445e0ba568609b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-26",
+      "input_sha256": "ea30045935bf885e811df16977fd5bd81f81e88a8a093767f4a828ef51e9e95a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-26",
+      "input_sha256": "520dd0a66108e7bf4b35735d05e738fc2dcf93ca1f12502513c90fada8e3e4fa",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-27",
+      "input_sha256": "ff03d8bc04dffa05d8b7f3ecf8cd03ecb52f4352e2301641679361cda2944a23",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-27",
+      "input_sha256": "d901fab9317430cc8dc83cc2bf50971dbb45999887dd07b5ff923a8e9bebd922",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-27",
+      "input_sha256": "7f3d93f0e5f31e95d2a000ba89cfc1957ceb3d0aec915bfc6c245e4f857f6d02",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-27",
+      "input_sha256": "d18003f80887a7ade2bfdf8cee5903fd55e207a142d77be3a2b2f37cf3949786",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-27",
+      "input_sha256": "6df25d3b6c3ca6399a163cd9380a1c5608b3323def508686498ca993f1bd44b1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-28",
+      "input_sha256": "e98b4e25fdd95d207a8478198a6a7dd024cff9acdbfdd758ec1bdfe93c544136",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-28",
+      "input_sha256": "298125ec6f8cc77bded7a8a8216ec00d17373189e932646a92146b995a2a4945",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-28",
+      "input_sha256": "c0fa484380865cee4b19050a8853250e5d89fc153092cb51bc93365505626c60",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-28",
+      "input_sha256": "69b32e110c2c464cea0d60fba01b34ce72148609a5816ff2ee689232bf19bd9c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-28",
+      "input_sha256": "8489dcd82ece2f30a0e631bae08db5114b9767ce296df82ca884fde7f9c69fdd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-29",
+      "input_sha256": "c8abb9220a418643f3096a6183b92a5bde3b90000d3408748c41a4a415eb1978",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-29",
+      "input_sha256": "de3c1d10ef44d9ff6c1b2e18c4c2eeb9a8fcba24419f300290949b600b855bc2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-29",
+      "input_sha256": "eb9202191fa4670af3503622e9980b7f2c050948cc598a32b7e859d758cbf947",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-29",
+      "input_sha256": "27eea53152cc50beebf9a57ff6da285cf5aede03c7eaccad611c65444d4a2988",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-29",
+      "input_sha256": "a099b832bed4e5682fcf699740500836ab5e97d3e6e29ffbeac0065083e5a799",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-09-30",
+      "input_sha256": "9c91485adefd9a4480e36946349764437699461df6c09b010fec963b1a91f518",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-09-30",
+      "input_sha256": "18e258ad99b29dc5c880103315f685d97f70e179ffec515a4e041efcf9fdd093",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-09-30",
+      "input_sha256": "78cc2f24b037ca71ec468b01d97e222bde7f0008d05c8ec270ba276dee5deee7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-09-30",
+      "input_sha256": "4a6a4256932b6d08774c3d15b97c5a147082ce880fbdb4eb302f834b0e33707c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-09-30",
+      "input_sha256": "8d98e710bb4f92fd922a930e65bfbae9abd5a6555ca591e27996cb65a8e49c70",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-01",
+      "input_sha256": "95ae2d9f5766877268431bd88f86e441e7d6ea338f93731dde94bf9f7c3bf8da",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-01",
+      "input_sha256": "fc5913175767a2a67e0d2ef85a7797cfade6df3bc40b5c81958f52e68eff3ab1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-01",
+      "input_sha256": "c96f1666766e7bdf557bc7abda46cf3389e430a2a3f38ddd511a4dc9c7af1e88",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-01",
+      "input_sha256": "4e5878024e83cce30a6023481a74d99ee1ef8a8ef5655c317dad58447e438aef",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-01",
+      "input_sha256": "34862e97187a463bd679edc3eb294019dda34e139873404decb5bc600394869f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-02",
+      "input_sha256": "4fe1863a98c9db2cec68736c560b9107fe8abe2373b4e28ac17740d433c9d64d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-02",
+      "input_sha256": "3b6ef38cbca5fc3481b860ae2ecad315eb3371e57baf56ca1ecf3384817cd90a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-02",
+      "input_sha256": "23aaed849675ce7496d0dd1ccf0e680449f58fe20fcf48a1a587426fda27752d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-02",
+      "input_sha256": "4916d3739c6518393c8ccc4209d5c6619aa5851f79590dcfc2b03996e53b0a88",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-02",
+      "input_sha256": "5b1c5973b9ad0046ed1327f5a33b85ccd6a8df2e656cb5b88368ae5bceb006e8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-03",
+      "input_sha256": "99e45c00516db8d26eac46cf62baf51f79ac3d6a0f07f5f097f744b80b4d8764",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-03",
+      "input_sha256": "f39224d4f000f42e672e23029a5b151509e0e6c2f87142099177dbc00b4221db",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-03",
+      "input_sha256": "e60e6a2a0085b9bea904eda960c5dcb867a9db11ed4fb31f6dbbd2780a4cfdf2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-03",
+      "input_sha256": "49bc01ea7e7eb4daba611579cbb0a00aa5b31a9d50494ede5a9143c5f8e21aad",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-03",
+      "input_sha256": "493ba1f4e0c4d021b6a2ac3e94b5b9a281d5756b5e1087b9d280d332e49f36b2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-04",
+      "input_sha256": "5c0c1c5abb85de2b3008ac5a0d0addb8aa8d9960c5028d24c62a9d5a55d6d366",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-04",
+      "input_sha256": "1983750a91396741efb767018f83b3f60c49ab473f1059310c99735e817e5f79",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-04",
+      "input_sha256": "9e09e865000815bd0345b42b3c856d8b6fd965c14e7110c1b5de2adf7e5f9f64",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-04",
+      "input_sha256": "53e4e74806ef5b6b63c60f183f4fd849255e761122c718c1c2f4d40a313fda7a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-04",
+      "input_sha256": "e22a0e3c5813c289d0b961a9a62c7bdfc4081c1237d4601e8a34dbde984e2d37",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-05",
+      "input_sha256": "b32a961945671a838a1430f58e1e60a038d82595c75112897a8e58de7de0b69a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-05",
+      "input_sha256": "cbff431526377d0f4db97f169aacb2f54db88f2bcdb339c680b8fb33c2c19fb2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-05",
+      "input_sha256": "582c0bd39a0cc10333aa9657173209aaaa4c962ea80f0318122321c735c16c4b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-05",
+      "input_sha256": "2af180361c5e60666216ed15aa9e25397dcd201d2655ecf95b1f40206f3aba00",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-05",
+      "input_sha256": "3b74aeea53214e4d662e6d7d1f1e6341605ae47e11e498347d4ad3bd59670af1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-06",
+      "input_sha256": "7410e6c6c7be3d60e1d180e8960d3a430d533a262512bb44ab7b2a0ba177640f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-06",
+      "input_sha256": "9947ab696ce4a8a850e71ec7f465d09e2f16f8f4fbeda1942185b0672a28d550",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-06",
+      "input_sha256": "31b9621d7acdd6617acb90e95bef625713fc2e2a4e69156442760d661a7cdcd8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-06",
+      "input_sha256": "6e8c16114df8f19f03259bb18af4125f5a6ef86ea939d9e2e82f2aa865fe642b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-06",
+      "input_sha256": "e11c1398d1bb47b650cdd152a7932d66fc31e1cb7f5caba91f974029e4e65f1c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-07",
+      "input_sha256": "504d4db1a763a3ff10ae373e36a872c69ae9913123a48449f18393e8f26db04e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-07",
+      "input_sha256": "fa64cb7630ba9a3b336608d7af29d14fb2ef4f15ea1c885c48e3edeff3490bdc",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-07",
+      "input_sha256": "dcc29709dc607f3b392da009c00963ea6da40b8f5da7e7ddea86092fc86d7b1a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-07",
+      "input_sha256": "8ec195bc3b21f96058eb9effa1f0e7ae93d4c2c471c784ab648435372c455c5a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-07",
+      "input_sha256": "3d8888f881614536c9d2658a6e65d2f6198bf44fdb0526534b60661971accd35",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-08",
+      "input_sha256": "34d052b2dc328cf6805ce1a0600732ccf12f65c89d6c102abb662efb5117ffc5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-08",
+      "input_sha256": "634ebbfb581c565d2739789ed534ba8cbc9306da804bd0a53b7a6dea915c6b4e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-08",
+      "input_sha256": "c42549f474b000b618ec33f43c4ec6ebf84cefe39f03cfa568dbdae5dff31263",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-08",
+      "input_sha256": "66c1fb97003fff27647fd8ffc222be612b9d1ca69b09c0cdbc680b6c0b2a1de6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-08",
+      "input_sha256": "18b1f38c2fe92feb53bca521510d40033dbd795524e4b072158e596e2d0a21de",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-09",
+      "input_sha256": "1597f595ad6efb2db4f53e8b820bd047f26803e58757d286ebe8d3ec8e6bf345",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-09",
+      "input_sha256": "954ee097d9a4228e5b830c08929aaccdf6d4395cfdafe3242e3f583f7532a8b0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-09",
+      "input_sha256": "dc662581707c3fbb611e26a93701e8cd27e457b68a5991d3e5f3c30a13f6d057",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-09",
+      "input_sha256": "87275d5733f34cb591f9ccc758cba9cd2e841bd30b53b032bc489387923c77d5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-09",
+      "input_sha256": "2681739ff2539145cae46ed89d5e24f8b6ea2ad1f634cb4707060efdc870f877",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-10",
+      "input_sha256": "80d1302b6b6b2ee7ad23d5239255d2de4fb07ae661a9b6e1ce372a21c45c81ca",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-10",
+      "input_sha256": "982edb15a5e22b28c2d5cb5720a769287a665be3947a7573b790132fc19ac22d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-10",
+      "input_sha256": "c7af9ed4b41d0d125753735339652949b0d60bddeeac4f11208895c7941eef24",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-10",
+      "input_sha256": "e2d6c43b830e7b74137cbae006fd564b40773a4ef0c46f6e71908e23be9200e9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-10",
+      "input_sha256": "bbab090b5eb26f9960dc3a0100214df39a1dfd950ea1df890cb724fdc5c7cd96",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-11",
+      "input_sha256": "f600397d1a4aa410003eaa2f7e657dea3d9ccb2a9f90fe035603796dfd0d216e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-11",
+      "input_sha256": "972f46537bd7725b2388b1dd32a503bdecdcc5689eb484d84ab696e3cd68f823",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-11",
+      "input_sha256": "b518b7a032ed36335d9facbd6ef7a04184858a0bb8f11d2c77bba6187b7ae983",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-11",
+      "input_sha256": "3079aa001c7dcd8d3d1ee6ac77a1b99b1135fd3379af12270804db595efa43ab",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-11",
+      "input_sha256": "288fe7f76371bcc52704f2cdc97235ab4662c633ffa5d7e3f35702cefae56adf",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-12",
+      "input_sha256": "e0e74b1ebd726c2b66f933e60c99f0f7a16fd38e98ad4f71bc0bda9d1ccf0370",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-12",
+      "input_sha256": "244b94bd3bd334f3c1d6c2505eb67cd30360b65f46727eab6c234cca306afc54",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-12",
+      "input_sha256": "90a887bba1ef62ab79256df85f3998a53e6b6de5fe8741ff3b9775d89546f888",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-12",
+      "input_sha256": "ea570b4a779136f8f3a8525323144bfc9695703e21f404021b23132601f0f19d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-12",
+      "input_sha256": "ff6f34f9d39e9a1d604b61bee29149dcd43cddfaadd149fc67a4285d60f4ccdf",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-13",
+      "input_sha256": "bed0fcf84cf3ddc86d0a00c088a93f770277d0d2064b0875fea66e3195235835",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-13",
+      "input_sha256": "49c628f6d718af9b0cb30fa44a4e6c3dd5a1ba99faa444b5662563c94df10e5a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-13",
+      "input_sha256": "5d3ea601f02260ee0a2731465def56d9f4ecc52fa15c76e27de4224337d34451",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-13",
+      "input_sha256": "ee88e226bcc92dbdccf7a3461c47aefb7abae9f0d0683c3eaaed4723bb22410a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-13",
+      "input_sha256": "89f174ce41f9c21428b2e12499dc7bd09b74a10a85d43722dddefb9d33a33722",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-14",
+      "input_sha256": "012ed8cac35dfdb9b9d3da8f774b0480027e1923420807206adefc2b30826203",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-14",
+      "input_sha256": "ce99fe780a0d0ac0abe40743ed3aae9e6a832a35778383f06f7b2e16324fec19",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-14",
+      "input_sha256": "bd994453bcabb11ec4ea550ebba26cad1ab692dcdc867b9794d14d6337eaf72d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-14",
+      "input_sha256": "5325f149612f0bcae597a1c479e1bcaba927f62819b440f5edfe8ba350e2e588",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-14",
+      "input_sha256": "55b68e4f9691572988069b86d755349384e769b8ee3520d318b0af1074320825",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-15",
+      "input_sha256": "16e2cbd3af406d264722630671e4312502a650068ebe7ba972c27d08760fb6d0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-15",
+      "input_sha256": "8b6a825dd0e83c8a0ebdd6c4dece56847e33e41e788ca7504e233e635190af76",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-15",
+      "input_sha256": "db4e8cdf7138ef59aa1d090aa3a5a1b1df6d7d3efe4ff67f531e8470877ddec2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-15",
+      "input_sha256": "79d39876a205c72d006d48c53318e1323f764911e85680047f809d57e9d6c860",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-15",
+      "input_sha256": "4a5ce1e541e7b102900eb9e80bfe26c2b2a4ad1701a481b951a45533295571dc",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-16",
+      "input_sha256": "45d1adeaa2df2ae8725f0e2b1ff3eb03063f67b511d68067ff9e6afa355e38c8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-16",
+      "input_sha256": "594e89fad1b1b3ec9c3c979fcda2d3d4d51a7f1240c885cf74686dc6262a6798",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-16",
+      "input_sha256": "aa549d067c8e1b4f2d9278af8c206a50014c71112f832a0a6331a0bce4b5c161",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-16",
+      "input_sha256": "2691d3f519f1bd64a114741ceba2b54f6d936016c0295de0505fa57c4acc506e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-16",
+      "input_sha256": "470e4db14d0a6200443892647e3bfa56778f18dbda43ab5e9225b866d43d44b5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-17",
+      "input_sha256": "b5fbc1598aad4605ccc145d51c2e49bcd159138bc38a23ff1291f2a9bdaa159b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-17",
+      "input_sha256": "7cefff813c6695f6e4acba0785af3f9d0c99048139e05a5d9192b1c1c9fcef75",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-17",
+      "input_sha256": "8f0b3c13c07862a618dc3f6724b71335696e833efb79ea903adac82fb2f6c204",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-17",
+      "input_sha256": "20908fa345a101bcc2b34754bb26314e2a7a37696b17e36db0e0a510262a857b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-17",
+      "input_sha256": "17166e1137c03b98d351ba4d96050bf485d35e90da662f9e11b79a978faa39f6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-18",
+      "input_sha256": "aa4dc836f6973c247d063194123a899286db65ad44867d885c5c52225647af3b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-18",
+      "input_sha256": "097ca334a1f78c214216c5311971496e5f382ab700d57e7a48846335952b8850",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-18",
+      "input_sha256": "c8015444c279dfa6e622ef2b714c872b53b6de6c9f5deb1c6f9ba99f01411546",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-18",
+      "input_sha256": "7ac65c87de615389abb55b1f6dba5bbf4eef5f92cbd413a425292d15d2bb7fa4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-18",
+      "input_sha256": "07bdf75dff6cab36bdcd511014a334cf69f51afe320f7bb42525bc6374ca55a7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-19",
+      "input_sha256": "471a88a6bcb36c56c891cb8ffb0906035dfe3d7bb99ece3b89146f06620e8f10",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-19",
+      "input_sha256": "658436df7d13116e00dc18f7bb338d60f7e77fecdf119ed56b952d5947c8f703",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-19",
+      "input_sha256": "8025e197827ee9494545eb07dcefecf64942ea31b29654496355e957679cb478",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-19",
+      "input_sha256": "f48984838794887eb9caee299998b71fa03bcb8db51eb7bdccfbacef7d706a78",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-19",
+      "input_sha256": "4d5e5a1b46ebc29999b099e99377e165d0e7cc2079a86c0355c47a8a6c725c95",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-20",
+      "input_sha256": "96f2b46b66f04311db8c824385f2f38a64b036a655a3678be60a7cdc8817b3c2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-20",
+      "input_sha256": "1e71f1f835222d545a4e613b79bc7ff9b9cba445450422c7a88c29ac973c5bda",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-20",
+      "input_sha256": "310b1ee9588ff9e6eed85737f9778716376d57434ed6592ce0eee4225a6bc2b7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-20",
+      "input_sha256": "2606b63c4484e032310a2326d9c9a2404413e8a711f6606942d4333e5d053d6c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-20",
+      "input_sha256": "fd8f5330c1ae0b8ba86073da1ac53367d5801226f0e9fd7ccd8cc32a1afb7658",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-21",
+      "input_sha256": "2f666cd88de009d078aaa821384218c4c75e1b6f69cb2b7d5152216a29121e5d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-21",
+      "input_sha256": "272539a23737c139f116f2dc1080ef319fa9c921b0451f3bfb9a9d569ec9d475",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-21",
+      "input_sha256": "cd743d7ae23782e63665ca58af9e01dbdcc7594f4c9b6a6b196658d0025d93a3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-21",
+      "input_sha256": "ec17f83d2cff6df2641dce1a2425841ef7dbc2722a19db56da3e2d08fc597188",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-21",
+      "input_sha256": "bd13bbf4ce2912f30aae368e105f217c951ef751d4840e8eae582f5cafa43a2d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-22",
+      "input_sha256": "8de38da21da2d0d3948dd7c6be9cd976a9866afae32f936d2e72ac3fa54378b2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-22",
+      "input_sha256": "cfd46ad62a5d0c2c2ce59ab317cd8e5f144dbaeebc00e9155ddb4c13e4266e43",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-22",
+      "input_sha256": "3107cfa49572f3d32dc089523de8927eb45a6d49e81d432346c6af6fc4523980",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-22",
+      "input_sha256": "aa76dd736a64a1c2dd1678f6c1ab1f738c0f5d1222a1d9aeba66ae708678fac0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-22",
+      "input_sha256": "3fbd3ced4d4bf05e252e6c0268436857b78683e311ab6c87ade016a7a21868b9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-23",
+      "input_sha256": "69e5d311a4ea52f21c4ff600060b5205b0d6339b26d03d38bf87afe0ee042785",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-23",
+      "input_sha256": "aa918e658ddfbe65e53b7a3d8067d0c509ec8f1d293f48b1230affd3ccefae1e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-23",
+      "input_sha256": "957f9c78d8ff9bfd83d16c348d55d18689fbb95c5d8dd945e68c996bdd5b6025",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-23",
+      "input_sha256": "f4d43944bff8db0961e939dd8c0729672cafa50c5396b1c79cf583efe722f809",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-23",
+      "input_sha256": "6b0a685626d2ea1b230ee79b9cd817bdbf4a5f5d0272aa57c5fc579251a040d6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-24",
+      "input_sha256": "ccc6a8f7e976d3ea4162c3dab0a37568df417348f937b32ae332fdafd65fb38f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-24",
+      "input_sha256": "eea10f275b292f95ec483c9df0c1cd2b47e233f0358ff20ea5a09527dc836ea8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-24",
+      "input_sha256": "fd5488347b6bb1a3ee995c0dbcebc2b899036ef33d66f565fcb6cf535acd28b4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-24",
+      "input_sha256": "04004588d315c3405e03d3ab0c0546f22e35bcf708532dbe02e3e0358e8d2c83",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-24",
+      "input_sha256": "22bdcd879ef08c40ddff462d2180d8f3321c65c84e6306d18ad63140e1b1e74d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-25",
+      "input_sha256": "8d97dc02717a16befc64e23d5ad464029b71705cb577880307381c8256650542",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-25",
+      "input_sha256": "19be8b3565f42fd4f0ee8467f5f294eebb6c07b7721f6d2bbbbf56f2824e5707",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-25",
+      "input_sha256": "11326a555a32e4ca21c95d834662b81ce4fb3d1faa6eac15f5aeea2a28ba0f81",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-25",
+      "input_sha256": "4a1a08ae5db0566e855e8a9fbb79b5c89d6f950f908de843fd86658169b0365f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-25",
+      "input_sha256": "4a7701c8567c4ad257a305e5bbc316d4868c1c693aa5ff34ee3ea2d51cca85f5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-26",
+      "input_sha256": "257d0e8ed4f62d7ecd593968666987ce2fdb7e85396f5d123843b7a2fc83819c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-26",
+      "input_sha256": "923c871cb7dae110ba5f0c218d31b0611eaebdc5d3e3088caa95c90e26efbd0e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-26",
+      "input_sha256": "af10d085b19f75434eb15223f102b44b1d6005a7f6c21bb41fe23a0ddc3acbcd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-26",
+      "input_sha256": "192b7a965006858d49b41def5be7d8ef22b197cddfb6c624507e765988f5bd72",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-26",
+      "input_sha256": "12d92e54ed35f5bf7483eb8f3409bbe3374024aeca45ba89dfe43e043387b428",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-27",
+      "input_sha256": "685569a5d81ac6050ab6ff821539a488bb7fda40a42c33bf493fab225d7245df",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-27",
+      "input_sha256": "dca9b616b5488be0616f59c403c3ddb4f7b02c744f036f6e3decf1a582cf4f11",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-27",
+      "input_sha256": "44942e74ef5a895aadc226064bc9ba12de8fd68392323a2a7819b8f27fe5d0c9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-27",
+      "input_sha256": "a273ba9ee8c8638fb2994df96a5644dcf2708787fa228bad0b2a960805f0a8a1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-27",
+      "input_sha256": "e86598923ef4f8fd96c07c984778c9b58b90d4ced1e610377a0a5368220b961f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-28",
+      "input_sha256": "2b74da3e9ecfd50582efde8413c59887e99852728bae1de3e4d45200394d2de3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-28",
+      "input_sha256": "38b32300272837ae2eaf1729f0698d111aedf8e46bfaced9c462cdf0728c85d5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-28",
+      "input_sha256": "9150eb6cfe660cf6a6ccc1ed4a093c623bb3cd1442fd8f7f49ecd312450dd528",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-28",
+      "input_sha256": "115befc68dc7bf2a3b52abcbc431e26140fcc2277b76f5f4f8e1765cdcb4c46d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-28",
+      "input_sha256": "b41cf9ec3226148f0dce5c0c957c663c3dec1a435c3c258ca78af89a2962d303",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-29",
+      "input_sha256": "5884ac8fd3666057ba6a2d01f8d0f76f927e10b9ea5614261cdbc9562da65fbe",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-29",
+      "input_sha256": "58cdd11ec79fe0a1c8adc675f6306f78df62a141b79550e43d0d45ce1c51214b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-29",
+      "input_sha256": "308743cf3ccf8aea4b2bf044a9b4fe31f68c8d455aada621ed929509375ebb3e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-29",
+      "input_sha256": "abcef04d21aefe5fa1aa614fd3baf512d6c3cb79553a93c39005eb686d619818",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-29",
+      "input_sha256": "d048a4e545ec3f1e7b3e7d05cc4f35205f15f70a0790bed45ce825e367d5b6f5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-30",
+      "input_sha256": "58378a8a843147bcf8218e306fafeeb18804f87a641e7931c5bdd0ba5e35f02a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-30",
+      "input_sha256": "cbe39bc0eaa578a96c218cef9ce56160c9cabbae1eba69ec421d8ade8a361b36",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-30",
+      "input_sha256": "9911b84cd6c73db1e5fb269a6f801a0de8bef14d38f414c823a074acc5dea2a5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-30",
+      "input_sha256": "6045f0d87076366588c8d462841f15e3cf2c48f6614a4c96ec397fbe25b01e13",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-30",
+      "input_sha256": "f16cf23f1e997cfce619f751d9e087ea88bdd72804cf21059adf63b10197cfc0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-10-31",
+      "input_sha256": "0a0d426dc6232a351eb5dbb05087d9eef4da041d1a073cab53b47571358e1ae7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-10-31",
+      "input_sha256": "1ea4841c5bada0d4be0371e719a4a140237750f8012fd692b294ed3de2f0c63a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-10-31",
+      "input_sha256": "2fc17caddeb38e595a15e5c2576c3db72bb42fcc7108a41c9205f9aa9df044df",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-10-31",
+      "input_sha256": "1f1b19acc30374c26d4134f5059c5b925fd6eca9b3ce282a731c331536ef9fa5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-10-31",
+      "input_sha256": "4d77b1fbe2fd2cb193a84beea925950e53b71cc069b863ce3fb149c28ceac049",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-01",
+      "input_sha256": "07eef46450b252e733d7f018ebd1be87ba4d72bc67db11d8b39172040c405c48",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-01",
+      "input_sha256": "b8e38b7422cbce4ba1476621a27fec8431b58bd2a7f332a8fdf6d8a1df3dd830",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-01",
+      "input_sha256": "20f2f451692a15e0ecec2a1b272a5ba5c913e8f229cfd3912284734b42261a32",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-01",
+      "input_sha256": "2259da0f30007fdf9dc8d0ee46195c5ecaea758131c2bf4fc1307ef8740ac390",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-01",
+      "input_sha256": "0fe76ffe16f8b351030a9f4233e0925de7d8d24ed2db68e9cff7205644258b83",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-02",
+      "input_sha256": "4f8350bee4a051681b7fccfd08805012719045b3b84f7a52cf71cda4d6cee777",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-02",
+      "input_sha256": "b3f08a70142f92713a354bff8beba996824d944f6221c8e89b393411abe54df6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-02",
+      "input_sha256": "303a9481bf1296e0606420f6f82599205113faf6be774578ea8e70c78afae4d2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-02",
+      "input_sha256": "f8ca66f475408bbf92702345d7ebf782740bdf4a31d724124f017d4cdb3de89f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-02",
+      "input_sha256": "edea76832b79e71b37a3e0205bb5318296ee1ef4311cced5a2b7e00c53fb583c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-03",
+      "input_sha256": "9da8ac09a63df99296f62d09fb7b41df14eb6321d1d51b77cbe70be07c3e43c6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-03",
+      "input_sha256": "8ee70ba829855b434f8e732a97bf47613341af5aff31a05011c46eaf9eb1583f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-03",
+      "input_sha256": "e6aae18a4203da6b5140c78b77063a15720cb3533149bd48b05e05d27a919458",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-03",
+      "input_sha256": "22bdae32ebf213354f4579b1a2b10654727d401fee1fa4352f3bf1f78bde0e02",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-03",
+      "input_sha256": "632fdc18f4bb1faa8e1b3ceca405f33345de1b209b3f13072cc63bf883cdbceb",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-04",
+      "input_sha256": "926c545edc7cb72156dd5d1879b55937e4da84651491e44c68ba4bf046d40813",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-04",
+      "input_sha256": "5132ecd8380ce6b388fc12933fa7b179bed3526112ab5d48f65b9f93d5df622c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-04",
+      "input_sha256": "1aa4065d00acb59a0db1c048c47005a362e65947a29445bbd9919a1ea81a7c25",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-04",
+      "input_sha256": "e0e172d9acabb1e7b7b9a5018aa7761431f37b7ac7f99d19e88e25b792c76857",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-04",
+      "input_sha256": "086cccc73b19ea80733a6dc0191e27e96b32ae4c21a3614e53af66835ec6fe06",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-05",
+      "input_sha256": "9cf196674ef234b22f0b2fa11c056e43133369f1877e8e8096fb018ea9ae1221",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-05",
+      "input_sha256": "1f0086956222c029755c3ffd4552e67d3244667c1748975b464f2ae2a2fa37de",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-05",
+      "input_sha256": "3e600e54303b9f62a6cdc8fbd3740a65214c93ca9f84e81eec349e0a6dd4b4e8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-05",
+      "input_sha256": "4ed45123dd47cf0f139669f44a4eb874d534362055fd8cf15d479b165263edc6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-05",
+      "input_sha256": "7e0614975d30fdf92cc219bc4c169039113d8b8b3a5e78c7e870a49da0615c4b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-06",
+      "input_sha256": "f57e5fe30786641d8eb3c9aad358f842a0fcd3187f0bcf9afab75a6ff83c2e88",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-06",
+      "input_sha256": "35e69d0a1b08c091e4af6d50796a0d023a28c63a9e350cfd4fe31dbb5a974671",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-06",
+      "input_sha256": "cb29161f157eece90892d8ccfca0898569f5c30e4bac325bf4b23bc7270f6cf9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-06",
+      "input_sha256": "1e67650ae3050d299f82115fb3082b74c6be231ec24446c7ea92bde6f62526db",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-06",
+      "input_sha256": "a832c4b5f669a4ef4abd726432d03fc4dbcbd2558725f2e7228db746cc741991",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-07",
+      "input_sha256": "fb2a848cffbdf9a76a93a6d9808ba6f72369b0d8a67524cf4da92af749deb91a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-07",
+      "input_sha256": "d5e80c42dcaee12ed88737a5860e39cc83d69cb7c2c9e1456e315f004a20bb78",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-07",
+      "input_sha256": "b72a4dfb0fd1d0f662769ac27cb346d87ac06cf921e8badcfe91374f748cd6ee",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-07",
+      "input_sha256": "2d449a4d0f34a9aa86d81fb7a7fc504736085f37860c2057277d88b305276d4a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-07",
+      "input_sha256": "df66cc165100ea50d53f3cc8ce76d3cbe71ee0a786a347eef896cd38350b032f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-08",
+      "input_sha256": "9e4a99f78a6f9a3bc6b7bf59a8fcab1c6f173548bc3dcbee9801152000a44208",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-08",
+      "input_sha256": "9314122982ffb9ef9045bcddb6e68a3ad581534645f56f0a140a1de5025c0e2c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-08",
+      "input_sha256": "e3422a3fc2eb9565b8c8ad6898d35461acf04b17624a3974638f2adca5fe747a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-08",
+      "input_sha256": "1ebdc68b4d11b4c815c5b832ee43f27c456b0650d37d60939cac998b9cee349a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-08",
+      "input_sha256": "8bbcd4fad329b462ff03b35753114bc5809b333c896afdfad8681e79716816e7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-09",
+      "input_sha256": "4691366a9050139761ed22430a35e28a9cbbf0e09673040858b49b37b1addeba",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-09",
+      "input_sha256": "4f04f3c1a8b1a5b9c06ba549675f076b1555057988b78b3e985b5dfa044f5cb3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-09",
+      "input_sha256": "9ed162606f542b0ccfafea5875a3b91ae6fdb2b93ef1d0f91b57e899ce350137",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-09",
+      "input_sha256": "d28f192ad8c493958206051a4abdec3f2484e3890f456a59104a19870a66624b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-09",
+      "input_sha256": "3a085ec48ce4aa882c2d92201b8093139440d6009a5046c0bf6200c84a674c59",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-10",
+      "input_sha256": "1a617b608072787b7b312dcf9e3bf3ff5e361d102631eb50e4bd5fe0f9d4b3b7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-10",
+      "input_sha256": "750e4324c80dce869285932b102e9de9df23303c251f53284ab2c1c9b311cded",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-10",
+      "input_sha256": "8c3b8ec68e6826903940d3befe226703bf5f2cc4a6b277ecb65fa9ad0d3035c3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-10",
+      "input_sha256": "2e5228b608bfb56f46afd7cf4527a3ab4276cfa1808cc2169a9a686c53737746",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-10",
+      "input_sha256": "513ac3a1985af16e4c9b000eefb410ad4104996d018872fbda42b6411017dfd9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-11",
+      "input_sha256": "87831b3671ecb96dc74fa26ba41d2145cb86ca0d7fdcdba0bfc4f9711e1a4b53",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-11",
+      "input_sha256": "04f5cfd32acfaa8a64dc06552a23e2a2187d98c2dc43874c6a5b7a0434fc8dc6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-11",
+      "input_sha256": "8337ce514ea8383bac16b5acb2be68708ebbbcf40ee662935dca773a4c9bcd45",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-11",
+      "input_sha256": "41c1dfed8236e4daa007cce73acbfe21ba1f23020aefc1c80f2f1e6891579650",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-11",
+      "input_sha256": "2deda48370249abdeeaf017d6d8f83f421659ef7e597155c714613cdc08cf0ee",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-12",
+      "input_sha256": "c47ec178cb3d4fd216629dd41d1957a3cd70a34f5dfa79f774d3f191b8d7dc45",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-12",
+      "input_sha256": "7df5688e4e4b8991c97e012df7a1280295bf87dbd01cdd35e9cd2f7c8164147a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-12",
+      "input_sha256": "468590ffe918f468b70a8ba0d141dc94298c339ee493614ee7fd28b6a51128d7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-12",
+      "input_sha256": "72b5aefb76bdc54983cdb918cf7f0da1e4efa9bc9be54a9513be2efb3364ad40",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-12",
+      "input_sha256": "44bfaa71bd90e8a2fdd3f50480ec3fb77b231ac0a71bc54f6bf4cd89eb6bc4dd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-13",
+      "input_sha256": "1762930000e3aa4517767e35a2c3619ddc358f254c4af3baadf7c267f43117c1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-13",
+      "input_sha256": "f2d83c25311ee204bec66c0d289f08a456868fe47bc5675ed374783e4f419524",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-13",
+      "input_sha256": "77436f2dfd368886897ac908e00678190048be0ba65f06bcd866d3ddc7061e18",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-13",
+      "input_sha256": "b09ad9573d0ed53c9f59131c5e2f07d78dcb18d55fa3e49a9c6e61711a8d3da0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-13",
+      "input_sha256": "067b7f29552e030a181d87644e366270274fe6e6dae82c145e0176b1702fe6bb",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-14",
+      "input_sha256": "eee743dd67fb526a02cfee2364cbb5c3e642c72194b9f33227fa13f15c147283",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-14",
+      "input_sha256": "69518c2360eed2741696ec750ec18ec46906f88c30b45af572db9adde66e45bf",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-14",
+      "input_sha256": "e7d8ed9a2153bd19bdd524b536f0e1121bf063f7619d4ea99b1b30d40f61c3bd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-14",
+      "input_sha256": "478a3eba825583f62953a0ad7bb16ced9f3dc0473dc6992a64862304e58bc8d6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-14",
+      "input_sha256": "b3bb671c5471d5c425599af3d7ed9e8c9d01d33cb1de776bc82969b6cb53733d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-15",
+      "input_sha256": "47a2aa76b7ca224e200c9422f2bc39a985d4496f037f27d03019dee22e935359",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-15",
+      "input_sha256": "abfb5c7dc2a5f01d76806dc42e5fe8b9a58a9514659a188327aa6f7dffb5a419",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-15",
+      "input_sha256": "324501d50f64d621e3041e7f8666b3ed655c75a4ff3cb6e8891de54420f328c9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-15",
+      "input_sha256": "345564e0ddc220b388d92dbac82ab98eafc1bc8f80c1855ac6282871ed4cbe93",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-15",
+      "input_sha256": "edc1dda070cb2894d5f8c0f411f37d51dc15bb1e8c5dbcc9b1bf95526ad2c71e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-16",
+      "input_sha256": "f94986bd8097785ad706d50e6d784d9d317b51980a420fe00f8da02a3a6292c8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-16",
+      "input_sha256": "0a89e37419ad782a53dba65bb517d43ca9a4306a2567cd55edda4803edff1256",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-16",
+      "input_sha256": "227ff101fac5e8eaac67ad5a20cba3eadb521e27da0d6d3ef87eafa23986c551",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-16",
+      "input_sha256": "169e477e77506a7863e4bc5266a96fc075f986215b6e120c50970c5143ab5eb9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-16",
+      "input_sha256": "a04a512b68cfb76b52e81effdcbb13925ff20bcc7afb77d1543e23ea02eed7e2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-17",
+      "input_sha256": "16d94489ca0fb539432f646cb6aa0a1aaa1ba588ea097e10632750047212e7bd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-17",
+      "input_sha256": "00570a38eac8313ffa1cb5900cac65220d1548e6aced40aed487536228332de8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-17",
+      "input_sha256": "ce28fcb0dba0f5a7c6c761187fcd226d8050139c1f6c96298b41a60dd31428d8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-17",
+      "input_sha256": "4ef79466585939bbdd293e3719498dfc1d200a205d5612797d2d2d3ad5282a41",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-17",
+      "input_sha256": "ed94d1ef01bd14cfe8cdc84ace939deec5360124c773a503810361831a81cc48",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-18",
+      "input_sha256": "b751fef6f6cd04c3757818848c6c3d5af26b726889a0e614d26b6dd1dd963777",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-18",
+      "input_sha256": "d05b004db982c720e04ba073ceaed62f4b47612edd73cf5a2e7ff4c5226ffe68",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-18",
+      "input_sha256": "1bd31c57d574b308aab130fa67b20fde3ad3cebd92881c16db8c6c79cade8168",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-18",
+      "input_sha256": "7754cbd4c415af190b3e865a6a0e9a70ded0ee820481c29c2bd00f1ec4ce9ad3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-18",
+      "input_sha256": "7209209f47a43eae07f8705be307e64ec20e58a24884cca1c4dd08fa5020f8c9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-19",
+      "input_sha256": "526ccbadeb5be63001c7d12123fec24eeb6efad10d3e8e2796c813fd1dc98a5d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-19",
+      "input_sha256": "c9c1ac621d1a17ef46bb4b1622fa550acde5c4dfaf0ae96a26489548e8dbfc50",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-19",
+      "input_sha256": "674c82f5a497f8a334f66a6c9c5596c482cc72a454968380e371d6b430b033f9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-19",
+      "input_sha256": "5fbfcac830cc16416f87f7107b831861a949159b99631b234cb8bfc044a7868c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-19",
+      "input_sha256": "838ce23da5040a3fc892a1390d10cc1cdc24d9a1f5df4b6932c50635fa8c8865",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-20",
+      "input_sha256": "4ade272f55708f54f9c24ee3cdb922345103a3d81940f85c407ce35c8013dc40",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-20",
+      "input_sha256": "33b440fe7dc6b672c4899a601e282c933661df9a198621117bdeab30d27d9b89",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-20",
+      "input_sha256": "361dc6dc355172fda195cd7b2cce4d1b06982adc24bc9ca27a8f9b158ef72ed9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-20",
+      "input_sha256": "c929ea016df568c5dd8e721a4f87f6551fe37fc790624b36543ed51826923614",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-20",
+      "input_sha256": "a0e176ba3a58353daa703206c525bf5fba7dd4dab2dae891ab09ad71e86b1645",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-21",
+      "input_sha256": "3b2e10e88dd1cd89437f2f7cdf16fcedc95d09e60e0fc47dcaa4d871b19133dd",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-21",
+      "input_sha256": "c9bf6f522fafd346ff1cc4ed96e6afc03fbb2f8baae05d7045c4da51b0f3f73a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-21",
+      "input_sha256": "73241e58b3e1b1cb1b72c47bc89a1396af39e8cb46ee514c19b68962f4f9c303",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-21",
+      "input_sha256": "b085cded17acd9d29d7ed58e766e2101b3a8d9f9df821679067e81a917e25289",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-21",
+      "input_sha256": "68764ad4819f8b4e555b5e894c6f1ceb1f144e4524958955687812283ae847b9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-22",
+      "input_sha256": "cc789446f06064340b33876ba0b885e7cc790755bf61c7a790c85ef9ddc63fff",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-22",
+      "input_sha256": "ddef4e033bdf100d88199d85a685605764832532acbe3184c6ee91d7d464e932",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-22",
+      "input_sha256": "d27337b1bb6642e468f60678fe0abca3e39646ad363328c6332f350b8b1a5655",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-22",
+      "input_sha256": "f1ece5a40bd10f1d3c9e5641e9d4900346f9b218e84e2524ad20e5097a2128d5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-22",
+      "input_sha256": "4cc557cb95c6a934e930a3db2fbb3dc955d0d6d2a4a70a9074a8ed4b8b7b0f5c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-23",
+      "input_sha256": "9154345394641d4a9a8e2f68957af4282d18a58b40533b31f9d42c0560bbe504",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-23",
+      "input_sha256": "d61d7835d219f910851d25b9d6f5023bbf9163e7a4a81c65f9bf5339f7dfd269",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-23",
+      "input_sha256": "5fc694ee2fe755566cadffef2b165cda351c32e9e1f6386dcc7b10bc182b2420",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-23",
+      "input_sha256": "1b9f73116a6f351ad39455d10667712ebc1c43420d674ae5db05a7f475ce0f68",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-23",
+      "input_sha256": "8659b8c44e0b6ee8e7dba7f55f4816808ca6870be55056e46c27cad728ce988e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-24",
+      "input_sha256": "ce979f66c70d7e3ca4e8ef580b44c1450fd1c183f1a9931b87ebce4fa5929022",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-24",
+      "input_sha256": "6bb4b5569f8ddcc6aaead63fcb0652f29b86272bc57582d1e695cd7cf1f2fb65",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-24",
+      "input_sha256": "1a35c04480975a8775733a7ef3b0826087955af35ea8b50c92314ed01a84aed1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-24",
+      "input_sha256": "cec6aa135e0d6d685b2e0ed4f62d0ad16d892e4b3812be2843391607f31281db",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-24",
+      "input_sha256": "70773c0e3c8edd9e65ba7458646432b096c561183830b27dfb4286db79311c6c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-25",
+      "input_sha256": "da5a9c9b9217053bbab7105887dd37582a1ac32af00b76f9d8270b2354be25fa",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-25",
+      "input_sha256": "85e0590d7037adfa77b284bc9baf8b997fc927079be350a23757c036c15bbe23",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-25",
+      "input_sha256": "92c3726e3902b269310d585152060ff5199638f33c9ba54638906bf678887fe5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-25",
+      "input_sha256": "bd1846f93f6a08578661db65941d033459fbfc92e7e16f8295fc4c4e0d27990c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-25",
+      "input_sha256": "0cae2fd1d928b0b2a6acf72803750db710ef9061f66ec8d88f00d8bd679a1b08",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-26",
+      "input_sha256": "def0cb76cb3f036f8529bccc88060f76eb64f04421e4fe45b9e4852b761ab664",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-26",
+      "input_sha256": "d7ffcb91be342e0dcc9c774e78f36944490ae15f405a80eed96ef8a6931b272f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-26",
+      "input_sha256": "3deff6f783ea7b54d22b540c6439486f5989cdc9db06450cd4e017c4b388f3d1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-26",
+      "input_sha256": "43bf9e0cd64065b90551889e6e3f9ec9d2083f6de8ebd70a5a4e196b36b0ac97",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-26",
+      "input_sha256": "6d70dd08f2901372b439376fefb5bc1cbf9df17e78d4351ea06a72b512070686",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-27",
+      "input_sha256": "06dfa9cd53baf66812106b039733b9744766e48e0dce368120c67225a8e4e599",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-27",
+      "input_sha256": "58227b590187973823dc319ebb4c32d8ee5aa60848ca9b081b887b2642c2f5c4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-27",
+      "input_sha256": "d9296c77c95c0750e1c8d4940454193f61e0f8c03df0c5a348e7187b1571278a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-27",
+      "input_sha256": "83e978fec27dad438360bc01520030d199f4cb03de4b28c4d32219e4bc07225e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-27",
+      "input_sha256": "021fea0f81b743401e2ee10209b52bfa6b8c314d721785cc0025bd4e0aff27f3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-28",
+      "input_sha256": "b9a2b69cf58ba683e9346aaeeade3e6e36165ca99ef723740ecb3230d02f2d16",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-28",
+      "input_sha256": "d55d74cc67a4702861a3268fb0dd6f9e47ff7813c14ea7f647fddc734d8825f5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-28",
+      "input_sha256": "ee6a651f7b432f37d966cdd48356d2c07d31c6bd26211de00a6c79912f0588d6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-28",
+      "input_sha256": "773ba948a3ed1b6681bd6ab815ff8abf6e5d402ea966328de9fbc4a2940c18af",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-28",
+      "input_sha256": "af6417261e4a13d287773b60bef388ca6e42410d5be007caad1d18eaa71ddf80",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-29",
+      "input_sha256": "6dffb68eb9f13e1ed979a74f3a9ebb3b59fd18113b06d93faebb6f0144e4addb",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-29",
+      "input_sha256": "26bb6c5eef822abf8604efa8d27056060fd067451bcaf718a98ce03281a08e5b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-29",
+      "input_sha256": "838bcf58a72d7e1b5ee13d49bc75c73a551b2fc9d34409e32731b8fc3cc64a39",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-29",
+      "input_sha256": "c10ae5494cbf3dbaee55bf8409b9a0addac1d7e773568078f041e8e50ec8a78b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-29",
+      "input_sha256": "06bb472774d5eb53323a2fe2440181238e3419250a16e1f7dce9425942a3c322",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-11-30",
+      "input_sha256": "0b6159631943888d4fe3d4632f5907db18e869fcce9c6a24ea6e357a5732c23c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-11-30",
+      "input_sha256": "c2dfb06e2150317bb59aa6e9a0e6262019f7dfee04b344c7c02677a50e80ce97",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-11-30",
+      "input_sha256": "3d1b57cead73f912d65c27f71d09a4d858654c8881ee041ac70ecf733505b0e7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-11-30",
+      "input_sha256": "5088547d563e82ab343b17ea69e3ac3b70131e1312d46440deeb04bcb7d7635f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-11-30",
+      "input_sha256": "31935ed7e59df66afa5a8068dcba4978fabd185ef44ad75b51a2dc6444134034",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-01",
+      "input_sha256": "c20d5132764df09ff404b70a347fc4e6641c872e43b56f9e39a607f10f4b5df0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-01",
+      "input_sha256": "0ef67374e29e16ef02465a605b75fcc9b25c55906601df835cf9d15cc4336322",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-01",
+      "input_sha256": "ffcec6fa30a7b974dc65be1c36e832014c5769137e62ad55a34d05bda010c2b8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-01",
+      "input_sha256": "1348652f153e8cdbeeddf9672cf7348876184cdf9965f57d0aff8a4507d5e642",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-01",
+      "input_sha256": "e24a2b1e0ab1ebf6d5b7612cb7587c4cfddcdd0057a2e0ceaf0fe4374f789146",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-02",
+      "input_sha256": "472236ae2c9c1fcc192ee13f5f5895d4003b72a58e7f598f6ce29b827a062c5d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-02",
+      "input_sha256": "d5b0ab875d4654cb82b339d58eafff91ea025921cece26afe0429ce454f2efc3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-02",
+      "input_sha256": "0644dcd49f4af128cb69bb55297586f5318f93cf606957d8312bb76eb739bdf6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-02",
+      "input_sha256": "0b898c7797b2291aec5849e22e1ab8c5ddfc6724a286920f21078f6a1c43f3fe",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-02",
+      "input_sha256": "2dd1854695fb5b71cb25c30474326469247f353d8e6f7a01776ed969aaed8f8b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-03",
+      "input_sha256": "e6793b944bad53976bb5901a0dc54fd13559b14e9d2f55b79819a7501eaaad23",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-03",
+      "input_sha256": "2af95313937de4adcc407f25af1eef258fb0a1c622f43d21098bf877d70cacc2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-03",
+      "input_sha256": "7ddf3705745b6de8c94b9d2ae19e42ae74c88598170a2d06fddf2ea83340065f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-03",
+      "input_sha256": "89855807c31e17a7198a17b2004caf5600b7a8f982b0432dc948a9d5ab6f6888",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-03",
+      "input_sha256": "59a7d5dc58b897f5d95ef6f7c3fecce21e3246564a7361a033a20b04827170c0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-04",
+      "input_sha256": "810ff832d742fc7b6229400041be42c2923df6db194f351a7f9f24d75b0a4853",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-04",
+      "input_sha256": "58756f18ebf4fbe3f2a32b2a818a0d3782b2ae7963d5f52a462f1b271f9d431e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-04",
+      "input_sha256": "9e56f0b03f94b0c8c00614b4b4840a93563f439cfc5fc599f2f9a24e7e0c48ba",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-04",
+      "input_sha256": "cf973b93697eee4f6567bb25114565e8d34ff18b7ed403a0b606ebd02c66fce0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-04",
+      "input_sha256": "d748349764d8beda1addd5aa02c341662dc26ff20f29a1045ea3aea554d51c11",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-05",
+      "input_sha256": "f440089999a65d7d3c45685c43853a4edcd41c3cfcc0a91b769cf2e0ddda94b2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-05",
+      "input_sha256": "d878b07c34f80090185bb34497de77778f1bbb14edbc5781eb8783d22572ae2d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-05",
+      "input_sha256": "b1ac5380ce5c4d6d610a0eb50e3d6c92311fbb8f3ae52a30f45016fe4744e09d",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-05",
+      "input_sha256": "9248159f5cdaf77253d74ed0668d1b3a993221ddebf0fab9efd605c00b663403",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-05",
+      "input_sha256": "0f1863176420d6ee8563897ef94b13df625d9fea53a4563b4f73ee58fc72baa5",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-06",
+      "input_sha256": "9faf4974bdd219d7153613ebcd132f7eaaaac3d6a89cb45b790f507bbb7efd9e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-06",
+      "input_sha256": "b565d23da812ea8ee9c62269b9007801ab8a376241aa037be55843f270c86121",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-06",
+      "input_sha256": "10478b4c4a00130892907da1f04313111e22cd48931ae8b9dc335043c17a3179",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-06",
+      "input_sha256": "ac14f3deed153b37f38741a9af065f8bd498a1b7020e8749dff721b433d21dc0",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-06",
+      "input_sha256": "447a00c5bcf03491ec9677b5e4c8e6208608e4a63fdfee57381806249d804495",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-07",
+      "input_sha256": "ac6f8a15d12675c9562c8e305a39473c2ab3ba686188f9425ab8b1c1eba83ae2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-07",
+      "input_sha256": "24912675517c83e6011905d9f5ce3e970ff879ba3de1299d873ba9ae67095662",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-07",
+      "input_sha256": "91bdb7d3905accc7a4b4a51f36206eee20a230a704d56f2dd4ed7dfed6a6a4b3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-07",
+      "input_sha256": "731f00c2bd6b28b03fbdcbdbde6aa35667c9a296b6f9a7e8251d0190e7e60677",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-07",
+      "input_sha256": "627ca10648d6e87902e69965de1d2bc825bb47fad4b408c618e70f92582077d2",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-08",
+      "input_sha256": "14e61330bcb4c740aba2f28e97405a87bb8d9c270c318f010dab5767d21ebca6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-08",
+      "input_sha256": "05785668b441a6ce522544a2ec612c3b0ed146f722bd20883294be9f2038bd2f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-08",
+      "input_sha256": "25f8bf3ecbc836647a0bc45b3ebc8479f0f72daf16f6686711dae792d35ba9f8",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-08",
+      "input_sha256": "424db947ba66f0366b0b893d94b40e4c62cbc0c1ffd801b819f9a879080401e3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-08",
+      "input_sha256": "d78e3417113e24b54b423b976b5e95b39628165339666bab92fe09629c920574",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-09",
+      "input_sha256": "46b1d8766a95fce133d226011d8a336cf9a7d6c4c5c1191a4893efef901a1b49",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-09",
+      "input_sha256": "c9d19b84b9ce81292ed870a221cb7dc914ccb82bd33fd9a769e8c98cb8e2f371",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-09",
+      "input_sha256": "9484b16fc263416ae9f4c3615242ced297bd6fb0b6b2b2ef2118ed3f02ece082",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-09",
+      "input_sha256": "fedbdfd2363f548759675a2e983041eef3ecbe4c23bd1cec76875f9747435c60",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-09",
+      "input_sha256": "eab0d523897b476abae20ac5b7f8a499e8310e8b8dc4ee7a31576bc0563fc96a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-10",
+      "input_sha256": "53821099733f6c9db3c61d01041f0e416c75ebcd93c9298e0190293bfb51c742",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-10",
+      "input_sha256": "7c638ae4ea6e3fe4e8fd9fb9c137fc63dff454c1f21fe8c6d2233fff4df6332a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-10",
+      "input_sha256": "09eaf8082814631535579229473047a953cccc87d7c77ddbe8b285986a594a8a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-10",
+      "input_sha256": "7809dada9a1d1f839668b295bba9d5e673391128f5dcd9d4d9f27d68b22a1406",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-10",
+      "input_sha256": "11310d6b0907d6861b4bbfbef7a13a9654fb88a96590f81c142c82521aaffa19",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-11",
+      "input_sha256": "3571e590233a901e94ece52b9b9eefcbfda190e885212b88cf0cfa50c8a59972",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-11",
+      "input_sha256": "988b93478df7f5438bbeb036d78f3ebb5a285b055213b047578b2ee64a7fffb7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-11",
+      "input_sha256": "6639d40ae0fa96408002b32b18c98613bd6c1769c43238fba4aa7913a58cec5b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-11",
+      "input_sha256": "c4f2325a240c1da5db982b72e8e9c2b8a093b6b7ba027ea6f41330f1557272fa",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-11",
+      "input_sha256": "8cd944c58bed9071618f36f7270f1522509c36e6e368ad33cfe2b38c66c8ae31",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-12",
+      "input_sha256": "214bc9d9de40ca3734676efa4ce436f1b3bcd2ca606f39fbccf27c7f9614a90a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-12",
+      "input_sha256": "1581c24caf7df9d186cb4985bb873d955694098ac08467dcc1df0db70aaadebb",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-12",
+      "input_sha256": "684b2f8ecdb3c3e073edb0b0bbaca972e0b34505cb259a62b26ff40514bf02d4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-12",
+      "input_sha256": "c70e532a9d0bee52c29d8ac5cc2a9bc041e542e7556b72a24ab24410ba202067",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-12",
+      "input_sha256": "a5f6480419a61f41b071efb20da49b3edc8e5bc9983b9941c9f63544a2d1c656",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-13",
+      "input_sha256": "b9d694ba055187314cbaa8f0c14b280269d4cddad6492d7646cc97a230ddc6e4",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-13",
+      "input_sha256": "26ec9e258702144bac2dc0ab44b0ddcbf34b79e639ef70a8f06310c52de44111",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-13",
+      "input_sha256": "dc08878770cb2faa75e00766ba51e9e8206b4d6e5637f2b020c2b5b9f2fadb27",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-13",
+      "input_sha256": "05e7033b409438925755e1ac8354759f41e4ad069fe8ad9f071f9ff917a9ebc1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-13",
+      "input_sha256": "e552cf0f9dd760aa35fc571e243f20f8ac983c2f479ac4ebe17717c419eccd6c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-14",
+      "input_sha256": "ed778e724051e0b049821b9d2802da0ce5eeb01a9cd1ff231c7388d9c2a847f9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-14",
+      "input_sha256": "0bd4025c657324c196686e213bc4453d1e6b035c100673b6fd166650bc8815c6",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-14",
+      "input_sha256": "689528a117deb3dc548691610ce2ccd860ee2de198acf177055f912050954411",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-14",
+      "input_sha256": "ccfcf307bf468795964aadb4f5cd703ed797d627123930a44183c291ca64fde3",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-14",
+      "input_sha256": "fc44a816b88f307e1a1b45b8acf64c9d63d9f7e27254b9ed8ea8242a44aa1118",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-15",
+      "input_sha256": "9cee5376586ffa5f5fff0d83f551cf2a566599e8ba5cb84a3fa3222230081dab",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-15",
+      "input_sha256": "0951469fbc7010b06a2bde6474dab7df5b30e443fab54eae236a647021d2fe65",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-15",
+      "input_sha256": "2e5a6c76cb56fa1c9698c188d0a3b1967cdb1e9d4acdfa70594d4972ba08128e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-15",
+      "input_sha256": "5574677ee26c95d14b1b1d09d44e884af1485ac844c4b008900dae2f9ea49b83",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-15",
+      "input_sha256": "b40e11e3da785a09d0dba24f5596269d33a44b994411c6adeea86664edd8de9e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-16",
+      "input_sha256": "9483724af66c1cbec2252d65fe7a41a3d6aa656b9f4c29741496868e143b97ec",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-16",
+      "input_sha256": "063df1caacaeb9549bbcbe6eed1de6567353e36b1ad3c3db47da1a5cc195957b",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-16",
+      "input_sha256": "770a5d24925ab06cb0eca3cd38300fcd788b473850407296f53b7f203548df74",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-16",
+      "input_sha256": "7e0f50d693d1cf8118105e27a30196eccad01ff065b277ee33d71768999d86c1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-16",
+      "input_sha256": "cbb2e02662529241b6c2f64122b08cdb37b304e3e51db1d8e3238674e78a2802",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-17",
+      "input_sha256": "710290073bcaac8a4c63fdb788081cc24e60d09353c5c88af28d6e401dade095",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-17",
+      "input_sha256": "35e46363064fac52fa70792d3232258b8b1a1e42806a4d9e7ea18d0c5da3588a",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-17",
+      "input_sha256": "7bf5398f410f1c60a37251fc8f74d38f6411f374b0a447eb929b0f833b6cb0a9",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-17",
+      "input_sha256": "07ba930ddcde4312efacbacec823aa4fd99b25ffae74b72fca43735c27d520d7",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-17",
+      "input_sha256": "17bf153b59be0a360660654ed48ba8ef3072f14c308c8270f23718cfde9b4c37",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-18",
+      "input_sha256": "2aba7c951317739c6872c3d7fe7b098c59024c756c95eef103744de4bddd8338",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-18",
+      "input_sha256": "681d27e06f24da433106e0a56a0fb65691bdac09e8a645a1c543f7fc4cf74bae",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-18",
+      "input_sha256": "53c539de10d9ca83b7ff4817409bd131a9c596b52e02ecd9e1c711d70629faba",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-18",
+      "input_sha256": "40b07c46a2063a9a94a3a9de8eb8d582738e41b98a7918380e5726180b559850",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-18",
+      "input_sha256": "89e4703e417809a6abdffee1f517d62f4e4b6698df634b0e5582bc4e1e8a8d22",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-19",
+      "input_sha256": "94802644d77de6a24aa09853e3bfae8bcc9925ac85f1b98f0806efe2b2633454",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-19",
+      "input_sha256": "ee1bfb8bc8ab76dc5a316d208394bd609258a150e3e79096e5dfbd2b59d65f66",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-19",
+      "input_sha256": "2945660d2b74d8c36d57a3b56d8e73ff17b8f4a6090b6e697e34967fb8c7064c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-19",
+      "input_sha256": "95ced09672e362a2e021ec5ebe2fc42650bf731a60472a88c4033a20dca9f602",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-19",
+      "input_sha256": "f0244d9178f193f864ecb11c4526ba65a2fbb0dc68bf2c264892634e669b150c",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-20",
+      "input_sha256": "d5ebd023eca648c14cedcbc74a7961b0844d1bda0adf237bea93b75107c91810",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-20",
+      "input_sha256": "2f4e98d19f20049d6c05f583bea0a6682f84dda9563e2b273524cc36d0ff7b00",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-20",
+      "input_sha256": "3726c07e06bf3fdef89ace8dcb0146627f80e22018e02ab32d6ecdc545f38954",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-20",
+      "input_sha256": "7f434f8468b1b781da5b340bc0201ba653fc1119f3552bb308345b7293c33b1e",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-20",
+      "input_sha256": "c597c1036094c8639f6006c69f3b706fba8ce1b42f4a5867eae6a9b953c93b72",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "chi",
+      "event_date": "2026-12-21",
+      "input_sha256": "98116e360e207bb26fb89b0cddfcc2b9326bfbe13fab0a3506e5a49ba80429b1",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "mia",
+      "event_date": "2026-12-21",
+      "input_sha256": "7253d2e0004fd91c6a3327f3fdd939157c99d9bf12a68e6becf9a75f41de3459",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "aus",
+      "event_date": "2026-12-21",
+      "input_sha256": "fbd54f77e67477753dd7254e329548d6157f67729f976e02bdd2c35fdb49387f",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "lax",
+      "event_date": "2026-12-21",
+      "input_sha256": "f0613431996cd7a319a1b99e51c7055a18b1a5c0c7375cbccd7f098592b77c75",
+      "reasons": [],
+      "status": "sealed"
+    },
+    {
+      "city": "phil",
+      "event_date": "2026-12-21",
+      "input_sha256": "d19a0832b43d86b120cc191d8221a636f5a5980a241306ea7ab8fa6610e04b30",
+      "reasons": [],
+      "status": "sealed"
+    }
+  ],
+  "config_sha256": "dfda044ae138d6cf48fa1330dcf3232992db95383f1a200474fd5d2ee7c57056",
+  "counts": {
+    "excluded": 9,
+    "sealed": 641
+  },
+  "experiment_id": "past-days-1400",
+  "predictions_sha256": "614de913d2d040ce0fab1214f62a982f3f2dfa55f0c3c7bc22de2cc4d63c0d35",
+  "registered_sha256": "9625975fa9458a768cc964a1bb014efa0f3df3c1fd951e03c01b462d3cfd2693",
+  "registration_sha256": "1f94d991ed970067265846d1593ed6bfc6997261a8772f7219141fb4ef996f5a",
+  "results_sha256": "aac57da93b124f3aaebede1a76f69a438c56758297355f74e0dbe3edb7df48f0",
+  "rules_parser": "rules-twc-v1",
+  "sealed_utc": "2026-12-23T04:52:02Z"
+}
