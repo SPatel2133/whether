@@ -1,0 +1,103 @@
+# The past-days check: v4's 14:00 test, run once on settled days that no test had used. Registered in
+# docs/past-days-check.md. The [registered] tables are frozen: sealing and scoring refuse to run if any value changes.
+# Model, quotes, cities and bootstrap are v4's (tests/test_past_days.py compares them). The other tables are plumbing.
+experiment_id = "past-days-1400"
+feature_version = "feat-v4"
+
+[registered]
+registered_on = "2026-12-22"
+regime = "TWC"                # The Weather Company settlement, as in v4
+cutoff_local = "14:00"
+window_start = "2026-08-14"   # the first Weather Company day, and the day after v3's last test day
+window_end = "2026-12-21"     # 130 days, all settled when this was registered
+score_on = "2026-12-23"       # UTC; results settled after this day do not count
+min_events = 500
+
+[registered.model]
+baseline = "market_raw"
+candidate = "market_recal_pooled"
+alpha = 1.281918531631442     # v3's 14:00 pooled alpha, as in v4
+prob_floor = 1e-4
+source = "evidence/v3/pooled-1400/pooled_state.json"
+source_sha256 = "9c0dce0d3d9d3d1c63fa41f12bc25fc2716c4503b7d84087ae1406d315b89e6e"
+
+[registered.quotes]
+candle_period_min = 60
+max_quote_age_h = 24.0
+history_window_h = 6.0
+empty_book = "exclude"
+
+[registered.decision]
+threshold_nats = 0.01         # held: a mean gain of at least this much, and a 95% interval below 0
+stop_above_nats = -0.005      # not worth it: a mean gain smaller than this
+block_days = 7
+block_sensitivity = [3, 14]
+bootstrap_reps = 2000
+seed = 20260813
+
+[registered.cities.chi]
+series = "KXHIGHCHI"
+timezone = "America/Chicago"
+
+[registered.cities.mia]
+series = "KXHIGHMIA"
+timezone = "America/New_York"
+
+[registered.cities.aus]
+series = "KXHIGHAUS"
+timezone = "America/Chicago"
+
+[registered.cities.lax]
+series = "KXHIGHLAX"
+timezone = "America/Los_Angeles"
+
+[registered.cities.phil]
+series = "KXHIGHPHIL"
+timezone = "America/New_York"
+
+# Station names as the Weather Company rules gave them on 2026-12-22.
+[stations.chi]
+phrase = "Chicago (CLIMDW)"
+mos = "KMDW"
+asos = "MDW"
+
+[stations.mia]
+phrase = "Miami (CLIMIA)"
+mos = "KMIA"
+asos = "MIA"
+
+[stations.aus]
+phrase = "Austin (CLIAUS)"
+mos = "KAUS"
+asos = "AUS"
+
+[stations.lax]
+phrase = "Los Angeles (CLILAX)"
+mos = "KLAX"
+asos = "LAX"
+
+[stations.phil]
+phrase = "Philadelphia (CLIPHL)"
+mos = "KPHL"
+asos = "PHL"
+
+[paths]
+cache_dir = "data/past-days/cache"
+input_dir = "data/past-days/inputs"
+outcome_file = "data/past-days/results.json"
+evidence_dir = "evidence/past-days-1400"
+
+[sources]
+kalshi_base = "https://api.elections.kalshi.com/trade-api/v2"
+
+[http]
+timeout_s = 30
+max_retries = 4
+backoff_s = 1.5
+min_interval_s = 0.3
+
+# No weather data is downloaded for this check. The shared snapshot code still needs these values.
+[weather]
+day_window = "lst"
+lag_h = 7.5
+obs_latency_min = 10

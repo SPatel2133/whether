@@ -57,8 +57,9 @@ This creates deterministic `.jsonl.gz` files and `evidence/v3/CHECKSUMS.sha256`;
 
 ## V4 live test
 
-State on 2026-12-21: registered (`docs/v4-preregistration.md`), nothing captured, nothing scored. `CFG` below is
-`configs/v4-live-1400.toml`.
+**Withdrawn on 2026-12-23, before its first day**, because of the past-days check (`evidence/past-days-1400/REPORT.md`). Do not schedule the
+collector. The steps below are kept because the collector, the seal and the scorer work and could serve another live test, which would need
+its own registration. `CFG` is `configs/v4-live-1400.toml`.
 
 Run it from a permanent checkout, not a temporary worktree. Captures go to `data/v4/captures/`, which git ignores and which cannot be
 downloaded again later. Back that folder up.
@@ -77,3 +78,9 @@ downloaded again later. Back that folder up.
    Update the README and the v4 line in `docs/demo/index.html` in the same change; a test fails until the page is updated.
 
 Do not look up results for the window before step 5.
+
+## V5 weather model
+
+Scored on 2026-12-23 (`evidence/v5-weather/REPORT.md`): supported at 08:00. The frozen model is `evidence/v5-weather/model.json`, one per cutoff.
+`scripts/v5_weather.py` has every step. The IEM archive refuses more than a few new connections in a row and slows down large requests, so
+the downloader keeps one connection open and can be rerun. Its data goes to `data/v5-weather/`, which git ignores.

@@ -1,0 +1,18 @@
+{
+  "boards": 641,
+  "experiment_id": "v5-weather",
+  "not_predicted": {
+    "08:00 forecast_unavailable": 5,
+    "11:00 forecast_unavailable": 5,
+    "14:00 forecast_unavailable": 5
+  },
+  "predictions_by_cutoff": {
+    "08:00": 636,
+    "11:00": 636,
+    "14:00": 636
+  },
+  "predictions_sha256": "5fef395b0c1bcb9da171b75bf58e02e7f22a36e5190b12f77eb299e2cdd12013",
+  "registered_sha256": "8c4fe53fbaeb5bd3513d4b2d79998380c174299a846ff8d3220ca0b75b57b019",
+  "registration_sha256": "651e7d481925f678b8153b85a50e6e1f87231354cb3f538e07b78e782f23778d",
+  "sealed_utc": "2026-12-23T05:47:24Z"
+}

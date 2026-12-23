@@ -109,11 +109,14 @@ def test_site_root_sends_visitors_to_the_demo():
     assert (ROOT / "docs/demo/index.html").is_file()
 
 
-def test_page_says_v4_is_not_yet_run_exactly_while_that_is_true():
+def test_page_points_to_the_newer_weather_model_and_claims_no_win_over_the_market():
     html = (ROOT / "docs/demo/index.html").read_text(encoding="utf-8")
-    assert "blob/main/docs/v4-preregistration.md" in html and (ROOT / "docs/v4-preregistration.md").is_file()
-    scored = (ROOT / "evidence/v4/summary.json").exists()
-    assert ("v4, one test on future days, is registered but not yet run" in html) is not scored
+    assert "blob/main/evidence/v5-weather/REPORT.md" in html and (ROOT / "evidence/v5-weather/REPORT.md").is_file()
+    summary = json.loads((ROOT / "evidence/v5-weather/summary.json").read_text(encoding="utf-8"))
+    primary = summary["results"][summary["primary_cutoff"]]
+    assert summary["h1_supported"] and f"a better weather model, tested on {primary['n']} later events" in html
+    assert primary["with_market_odds"]["market"] < primary["log_loss"]["new"] and "The market is still ahead of it." in html
+    assert "not yet run" not in html    # v4 was withdrawn, so nothing is announced as coming
 
 
 def test_demo_uses_six_families_in_order_and_marks_golden_pool_unavailable():
