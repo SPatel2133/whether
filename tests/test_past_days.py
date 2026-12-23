@@ -208,6 +208,17 @@ def test_unsettled_events_are_dropped_with_a_reason(cfg):
     assert score(cfg)["dropped_after_sealing"] == {"KXHIGHMIA-26AUG20": [R.SETTLEMENT_UNRESOLVED]}
 
 
+def test_no_score_if_too_few_results_are_valid(cfg):
+    cfg["registered"]["min_events"] = 25    # exactly as many as are sealed
+    kalshi = Kalshi(cfg, 2)
+    kalshi.boards["KXHIGHMIA-26AUG20"][3][0]["result"] = ""
+    check.download(cfg, lambda _: None, kalshi)
+    check.seal(cfg, NOW, v4.registered_sha256(cfg))
+    with pytest.raises(v4.Refusal, match="24 events have a valid result and the registered minimum is 25"):
+        score(cfg)
+    assert not (Path(cfg["paths"]["evidence_dir"]) / sealed.SUMMARY).exists()
+
+
 def test_committed_chances_come_from_the_script_and_match_the_registration():
     done = subprocess.run([sys.executable, str(ROOT / "scripts/past_days_check.py"), "power"], cwd=ROOT, capture_output=True, text=True)
     assert done.returncode == 0, done.stderr
