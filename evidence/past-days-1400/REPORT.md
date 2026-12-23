@@ -2,7 +2,7 @@
 
 **Registered answer: not worth it.** On 641 settled events from 2026-08-14 to 2026-12-21, recalibrated 14:00 odds beat the raw odds by only
 0.0032 nats, 95% CI [−0.0142, +0.0079]. The rule fixed before the download says that a gain below 0.005 means the live test (v4) is not worth
-eight months. **Recommendation: drop v4 before its first day.** v4 is still registered and has not started; the owner decides.
+eight months. **Recommendation: drop v4 before its first day.** It was withdrawn on 2026-12-23.
 
 Rules, and what had already been seen: [docs/past-days-check.md](../../docs/past-days-check.md).
 

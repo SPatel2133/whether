@@ -57,9 +57,9 @@ This creates deterministic `.jsonl.gz` files and `evidence/v3/CHECKSUMS.sha256`;
 
 ## V4 live test
 
-State on 2026-12-23: registered (`docs/v4-preregistration.md`) and not started. The past-days check recommends not running it
-(`evidence/past-days-1400/REPORT.md`), so do not schedule the collector unless the owner decides to go ahead anyway. The steps below apply only
-then. `CFG` is `configs/v4-live-1400.toml`.
+**Withdrawn on 2026-12-23, before its first day**, because of the past-days check (`evidence/past-days-1400/REPORT.md`). Do not schedule the
+collector. The steps below are kept because the collector, the seal and the scorer work and could serve another live test, which would need
+its own registration. `CFG` is `configs/v4-live-1400.toml`.
 
 Run it from a permanent checkout, not a temporary worktree. Captures go to `data/v4/captures/`, which git ignores and which cannot be
 downloaded again later. Back that folder up.

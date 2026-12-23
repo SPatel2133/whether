@@ -1,6 +1,10 @@
 # Experiment v4 pre-registration: does the 14:00 recalibration hold up on new days?
 
-Status: **registered 2026-12-21, not yet run.** Committed before any v4 day was captured. Every event in the test window is still in
+Status: **withdrawn on 2026-12-23, before its first day.** The same pattern was checked on 641 settled events from after v3
+([report](../evidence/past-days-1400/REPORT.md)). Most of the gain was gone, and the rule fixed for that check said that v4 was not worth eight
+months. No v4 day was captured and nothing was scored. Everything below is the registration as it stood.
+
+Original status: **registered 2026-12-21, not yet run.** Committed before any v4 day was captured. Every event in the test window is still in
 the future, so its outcome does not exist yet. Nothing in §1 to §8 may change after this commit. The one permitted repair is the
 rule-wording check in §9. Any other departure is reported as a deviation.
 
