@@ -1,0 +1,70 @@
+{
+  "coverage": {
+    "excluded": 9,
+    "sealed": 641
+  },
+  "dropped_after_sealing": {},
+  "excluded_before_sealing": {
+    "other_regime": 9,
+    "unknown_rule_wording": 9
+  },
+  "experiment_id": "past-days-1400",
+  "predictions_sha256": "614de913d2d040ce0fab1214f62a982f3f2dfa55f0c3c7bc22de2cc4d63c0d35",
+  "registered_sha256": "9625975fa9458a768cc964a1bb014efa0f3df3c1fd951e03c01b462d3cfd2693",
+  "result": {
+    "answer": "not worth it",
+    "block_days": 7,
+    "calendar_span": [
+      "2026-08-14",
+      "2026-12-21"
+    ],
+    "ci95_block": [
+      -0.014216646959165762,
+      0.007875896261960473
+    ],
+    "mean_delta": -0.0031502670653642995,
+    "n": 641,
+    "sensitivity": {
+      "14": [
+        -0.011834819243489276,
+        0.005853801105095619
+      ],
+      "3": [
+        -0.014938389187672036,
+        0.00927578651488137
+      ]
+    },
+    "stop_above_nats": -0.005,
+    "threshold_nats": 0.01
+  },
+  "scored_utc": "2026-12-23T04:52:06Z",
+  "seal_commit": "c70150f413b18d0b17dbfdaef65872e455976818",
+  "secondary": {
+    "by_city": {
+      "aus": {
+        "mean_delta": 0.007735642659247748,
+        "n": 128
+      },
+      "chi": {
+        "mean_delta": -0.00536723554605042,
+        "n": 128
+      },
+      "lax": {
+        "mean_delta": -0.019960167275495055,
+        "n": 129
+      },
+      "mia": {
+        "mean_delta": -0.0042266988165788775,
+        "n": 128
+      },
+      "phil": {
+        "mean_delta": 0.006198450997446748,
+        "n": 128
+      }
+    },
+    "mean_log_loss": {
+      "log_loss_raw": 0.4522881033985781,
+      "log_loss_recalibrated": 0.44913783633321375
+    }
+  }
+}

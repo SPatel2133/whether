@@ -4,8 +4,9 @@ Can a model beat Kalshi weather markets?
 
 **A well-measured null:** Pre-registered on 1,140 events in 5 cities, recalibration Δ = −0.0063 nats [−0.0146, +0.0016] was not supported. No supported profit after fees: −$0.0010/event [−$0.0049, +$0.0028].
 
-**Next, registered and not yet run:** [v4](docs/v4-preregistration.md) will test v3's best exploratory lead, recalibration at 14:00, on days
-that had not happened when it was registered. It has no data and no result yet.
+**The best lead, checked again:** v3's strongest exploratory gain, recalibration at 14:00, shrank from 0.019 to 0.003 nats [−0.014, +0.008] on 641
+later events, under rules fixed before the data was downloaded ([report](evidence/past-days-1400/REPORT.md)). By those rules, the eight-month live
+test of it, [v4](docs/v4-preregistration.md), is not worth running. v4 is registered and not yet run.
 
 ![Paper P&L per strategy after fees](docs/figures/pnl_0800.svg)
 
@@ -28,11 +29,12 @@ trust a null result is the point of the project.
 | [v1](evidence/nyc-0800-v1/REPORT.md) NYC, 287 events | Does an adaptive market + weather blend beat a fixed blend? | No: Δ = +0.0001 nats, 95% CI [−0.00005, +0.0003]. The fixed blend puts 100% weight on the market. |
 | [v2](evidence/nyc-0800-v2/REPORT.md) NYC, 287 events | Do a full-day forecast proxy and morning observations help? | Weather model improves by 0.16 nats (CI [−0.22, −0.10]), but it still trails the market (1.44 vs 0.99), and blends stay ≈ market. |
 | [v3](evidence/v3/REPORT.md) 5 new cities, 1,140 events | Pre-registered: does sharpening market odds (p^α, α ≈ 1.2) help, and is it profitable after fees? | Log loss Δ = −0.0063, CI [−0.0146, +0.0016]: not supported. P&L = −$0.0010 per event, CI [−0.0049, +0.0028]: no supported profit. A post-hoc leak-free rerun (pooled fit only on data before the first test day) agrees. |
-| [v4](docs/v4-preregistration.md) the same 5 cities, future days | Pre-registered: does v3's exploratory 14:00 gain hold on new days? | **Not run yet.** Window 2027-01-11 to 2027-08-22, scored once on 2027-08-30, at least 850 events. |
+| [v4](docs/v4-preregistration.md) the same 5 cities, future days | Pre-registered: does v3's exploratory 14:00 gain hold on new days? | **Not run yet**, and the check below recommends not running it. Window 2027-01-11 to 2027-08-22. |
+| [Past-days check](evidence/past-days-1400/REPORT.md) the same 5 cities, 641 events after v3 | Registered before the download, but the results already existed: did the 14:00 gain hold on later days? | Mostly not: Δ = −0.0032, CI [−0.0142, +0.0079], against a pass mark of −0.01. |
 
 The weather model loses money (−$0.053 per event), and buying the favourite breaks even before fees but loses after them.
 Later in the day the market's lead over the weather model *grows*, from 0.46 to 0.62 nats. The exploratory 14:00 cutoff shows
-the strongest calibration gain (Δ −0.019, CI excludes 0). That is a lead and not a result; v4 is the test of it.
+the strongest calibration gain (Δ −0.019, CI excludes 0). That was a lead and not a result, and most of it was gone on later days.
 
 ## v4: registered, not yet run
 
@@ -113,11 +115,12 @@ Kalshi and IEM payloads are not committed because their redistribution terms are
 .venv/bin/python -m ruff check .
 .venv/bin/python scripts/make_figures.py   # figures from committed evidence
 .venv/bin/python scripts/v4_power.py       # recompute and check v4's sample size
+.venv/bin/python scripts/past_days_check.py power   # recompute the chances registered for the past-days check
 ```
 
 Full pipeline commands (download → build → fit → evaluate → backtest → pooled) are in [docs/CHECKPOINT.md](docs/CHECKPOINT.md);
-experiment specs are in [docs/experiment.md](docs/experiment.md), [docs/v3-preregistration.md](docs/v3-preregistration.md) and
-[docs/v4-preregistration.md](docs/v4-preregistration.md).
+experiment specs are in [docs/experiment.md](docs/experiment.md), [docs/v3-preregistration.md](docs/v3-preregistration.md),
+[docs/v4-preregistration.md](docs/v4-preregistration.md) and [docs/past-days-check.md](docs/past-days-check.md).
 
 ## Limitations
 
