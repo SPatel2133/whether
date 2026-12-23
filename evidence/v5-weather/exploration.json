@@ -1,0 +1,125 @@
+{
+  "08:00": {
+    "by_city_new_minus_old": {
+      "aus": -0.213,
+      "chi": -0.2483,
+      "lax": 0.005,
+      "mia": -0.1768,
+      "phil": -0.2832
+    },
+    "chance_to_pass_by_true_gain": {
+      "-0.0922": 0.657,
+      "-0.1843": 0.996,
+      "0.0000": 0.04
+    },
+    "ci95_block": [
+      -0.2495,
+      -0.1271
+    ],
+    "events": 1139,
+    "log_loss": {
+      "market": 1.0771,
+      "new": 1.3484,
+      "old": 1.5327
+    },
+    "mixed_with_market": {
+      "ci95_block": [
+        -0.0001,
+        0.0024
+      ],
+      "minus_sharpened_market": 0.001,
+      "weights_market_and_weather": [
+        1.173,
+        -0.016
+      ]
+    },
+    "new_minus_old": -0.1843,
+    "old_model_reproduced": {
+      "events": 150,
+      "largest_difference": 0.0
+    },
+    "without_inputs": 1
+  },
+  "11:00": {
+    "by_city_new_minus_old": {
+      "aus": -0.2115,
+      "chi": -0.3538,
+      "lax": 0.0364,
+      "mia": -0.1074,
+      "phil": -0.3168
+    },
+    "chance_to_pass_by_true_gain": {
+      "-0.0950": 0.686,
+      "-0.1900": 1.0,
+      "0.0000": 0.043
+    },
+    "ci95_block": [
+      -0.2603,
+      -0.1256
+    ],
+    "events": 1139,
+    "log_loss": {
+      "market": 0.9447,
+      "new": 1.2485,
+      "old": 1.4384
+    },
+    "mixed_with_market": {
+      "ci95_block": [
+        -0.0003,
+        0.0008
+      ],
+      "minus_sharpened_market": 0.0002,
+      "weights_market_and_weather": [
+        1.194,
+        0.001
+      ]
+    },
+    "new_minus_old": -0.19,
+    "old_model_reproduced": {
+      "events": 150,
+      "largest_difference": 0.0
+    },
+    "without_inputs": 0
+  },
+  "14:00": {
+    "by_city_new_minus_old": {
+      "aus": -0.0927,
+      "chi": -0.4376,
+      "lax": -0.234,
+      "mia": -0.199,
+      "phil": -0.3017
+    },
+    "chance_to_pass_by_true_gain": {
+      "-0.1101": 0.815,
+      "-0.2202": 1.0,
+      "0.0000": 0.039
+    },
+    "ci95_block": [
+      -0.2909,
+      -0.1465
+    ],
+    "events": 1139,
+    "log_loss": {
+      "market": 0.5777,
+      "new": 0.9787,
+      "old": 1.1989
+    },
+    "mixed_with_market": {
+      "ci95_block": [
+        -0.0003,
+        0.0019
+      ],
+      "minus_sharpened_market": 0.0007,
+      "weights_market_and_weather": [
+        1.308,
+        -0.027
+      ]
+    },
+    "new_minus_old": -0.2202,
+    "old_model_reproduced": {
+      "events": 150,
+      "largest_difference": 0.0
+    },
+    "without_inputs": 0
+  }
+}

@@ -1,0 +1,65 @@
+# Experiment v5: is the NBM-based weather model better than v3's weather model? Registered in docs/v5-preregistration.md.
+# The [registered] tables are frozen: sealing and scoring refuse to run if any value changes.
+experiment_id = "v5-weather"
+
+[registered]
+registered_on = "2026-12-23"
+train_start = "2023-06-01"
+train_end = "2026-08-13"      # the new model never sees a later day
+window_start = "2026-08-14"
+window_end = "2026-12-21"     # 130 days, no weather model of this project was ever run on them
+primary_cutoff = "08:00"      # local time, the cutoff that v1 to v3 registered
+secondary_cutoffs = ["11:00", "14:00"]
+min_events = 500
+prob_floor = 1e-4
+
+[registered.new_model]
+forecast = "NBS"              # National Blend of Models, short-range text product
+lag_h = 3.0
+obs_latency_min = 10
+state_sha256 = "badd808ac3434b9ae2cbb7f644232313c5ef16b95f39f5d82c3afb1f30127bd8"    # of evidence/v5-weather/model.json
+
+[registered.old_model]        # v3's weather model with the numbers it was scored with
+forecast = "GFS"
+lag_h = 7.5
+obs_latency_min = 10
+day_window = "lst"
+
+[registered.decision]
+threshold_nats = 0.05
+block_days = 7
+block_sensitivity = [3, 14]
+bootstrap_reps = 2000
+seed = 20260813
+
+[registered.cities.chi]
+mos = "KMDW"
+asos = "MDW"
+timezone = "America/Chicago"
+
+[registered.cities.mia]
+mos = "KMIA"
+asos = "MIA"
+timezone = "America/New_York"
+
+[registered.cities.aus]
+mos = "KAUS"
+asos = "AUS"
+timezone = "America/Chicago"
+
+[registered.cities.lax]
+mos = "KLAX"
+asos = "LAX"
+timezone = "America/Los_Angeles"
+
+[registered.cities.phil]
+mos = "KPHL"
+asos = "PHL"
+timezone = "America/New_York"
+
+[paths]
+data_dir = "data/v5-weather"
+evidence_dir = "evidence/v5-weather"
+boards = "evidence/past-days-1400/predictions.jsonl"     # the 641 boards of the past-days check
+results = "evidence/past-days-1400/outcomes.jsonl"
+prices = "data/past-days/inputs"                         # for the market's odds at 08:00 and 11:00; not in git
