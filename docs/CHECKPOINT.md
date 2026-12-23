@@ -78,3 +78,9 @@ downloaded again later. Back that folder up.
    Update the README and the v4 line in `docs/demo/index.html` in the same change; a test fails until the page is updated.
 
 Do not look up results for the window before step 5.
+
+## V5 weather model
+
+Scored on 2026-12-23 (`evidence/v5-weather/REPORT.md`): supported at 08:00. The frozen model is `evidence/v5-weather/model.json`, one per cutoff.
+`scripts/v5_weather.py` has every step. The IEM archive refuses more than a few new connections in a row and slows down large requests, so
+the downloader keeps one connection open and can be rerun. Its data goes to `data/v5-weather/`, which git ignores.
