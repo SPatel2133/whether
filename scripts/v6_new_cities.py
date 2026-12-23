@@ -124,7 +124,7 @@ def catalogue(client, series, wanted):
 
 def download_prices(cfg, workers=8):
     """One-minute quotes around the cutoffs. Results go to a separate file and are never printed."""
-    client, reg, path = fresh.Client(fresh.KALSHI, gap=0.13), cfg["registered"], folder(cfg, "boards")
+    client, reg, path = fresh.Client(fresh.KALSHI, gap=0.2), cfg["registered"], folder(cfg, "boards")
     outcomes, jobs = {}, []
     for code, place in reg["cities"].items():
         wanted = {event_id(place, day): day for day in days(cfg)}
