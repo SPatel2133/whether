@@ -1,0 +1,9 @@
+{
+  "boards": 1436,
+  "predictions_sha256": "46625630aa163c3833df07e470cc4e1a919b684cd149be979bfe99049a88f504",
+  "rules_sha256": "057ada4679173148d8ff91d79891ec0d11e79b5927b8f96aa8690940b41ec6fc",
+  "skipped": {
+    "no usable prices": 14
+  },
+  "trades": 2926
+}
