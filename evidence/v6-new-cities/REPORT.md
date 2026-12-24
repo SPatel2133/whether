@@ -30,8 +30,8 @@ From `scripts/v6_recheck.py`, committed before any result was opened. An indepen
 - **Placebo,** the odds of a week earlier: far worse, as it should be. So the model does know something. The market already knew it.
 
 ## What did improve: the weather model
-Not part of the registration, computed after scoring with `scripts/v6_against_v5.py`. Both models had been frozen before these cities' data was downloaded, and neither
-was trained on them.
+Not part of the registration, computed after scoring with `scripts/v6_against_v5.py`. Both models had been frozen before any reading, price or result of these cities
+was downloaded, and neither was trained on them.
 
 | Local time | Predictions | v5 | v6 | v6 − v5, 7-day 95% CI |
 |---|---|---|---|---|

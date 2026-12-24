@@ -1,6 +1,6 @@
 """After v6 was scored: v5's frozen model on the same 13 cities, for scale. Exploratory, because v6's registration did not plan it.
 
-Both models were frozen before any of these cities' data was downloaded, and neither was trained on them."""
+Both models were frozen before any reading, price or result of these cities was downloaded, and neither was trained on them."""
 import json
 import math
 import sys
