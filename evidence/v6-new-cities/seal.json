@@ -1,0 +1,15 @@
+{
+  "boards": 1690,
+  "experiment_id": "v6-new-cities",
+  "predictions": 3324,
+  "predictions_sha256": "812e5062c6dc21ffce3da3cc0518c7d0dea20c034ab67d46f6ac334fad77441a",
+  "registered_sha256": "444fa7f7eed8f1995eafbf742fbef2dda9cc0117eb5c84bf54d30f3f4bdcf4fa",
+  "registration_sha256": "040a693dcc5f3d2631fcdd275ba0621752da8b66796cd371d73c9b17eeaafd4e",
+  "sealed_utc": "2026-12-24T02:03:12Z",
+  "skipped": {
+    "board not as registered": 26,
+    "no usable prices": 4,
+    "no weather inputs": 26
+  },
+  "trades": 2511
+}
