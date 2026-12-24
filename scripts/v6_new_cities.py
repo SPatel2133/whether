@@ -7,6 +7,7 @@ import json
 import math
 import sys
 import tomllib
+from bisect import bisect_left, bisect_right
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
@@ -170,6 +171,7 @@ def rows(cfg):
     """Every city-day the model can speak about, with each forecast's own recent misses filled in."""
     places, out, observed = cfg["registered"]["cities"], [], {}
     known = {code: readings(cfg, code) for code in places}
+    at = {code: [[item[0] for item in items] for items in known[code][:2]] for code in places}
     runs = {name.stem: json.loads(name.read_text()) for name in folder(cfg, "models").glob("*.json")}
     for hourly in runs.values():
         for place in hourly or []:
@@ -177,8 +179,9 @@ def rows(cfg):
     for code, place in places.items():
         for day in days(cfg, WARM_UP):
             start = midnight(place, day)
-            if len(blend._between(known[code][0], start, start + timedelta(days=1) - timedelta(minutes=1))) >= 18:
-                observed[code, day] = blend.highest(known[code][0], start, start + timedelta(days=1) - timedelta(minutes=1))
+            whole = known[code][0][bisect_left(at[code][0], start):bisect_left(at[code][0], start + timedelta(days=1))]
+            if len(whole) >= 18:
+                observed[code, day] = blend.highest(whole, start, start + timedelta(days=1) - timedelta(minutes=1))
     for path in sorted(folder(cfg, "nbm").glob("*.json")):
         for block in json.loads(path.read_text()):
             code, day, hour = block["city"], date.fromisoformat(block["day"]), block["cutoff"]
@@ -187,7 +190,9 @@ def rows(cfg):
             place, (reports, five, station) = places[code], known[code]
             cut, texts = cutoff(place, day, hour), [(datetime.fromisoformat(block[k]["run"]), block[k]["text"]) for k in ("nbh", "nbs")]
             older, _ = nbm.day_inputs(station, day, cut, place["timezone"], 3.0, 10)
-            row = blend.day_inputs(cut, midnight(place, day), *texts, reports, five, (older["high"], older["spread"]) if older else None)
+            start = midnight(place, day)
+            near = [items[bisect_left(times, start):bisect_right(times, start + timedelta(days=1))] for items, times in ((reports, at[code][0]), (five, at[code][1]))]
+            row = blend.day_inputs(cut, start, *texts, *near, (older["high"], older["spread"]) if older else None)
             if row is None:
                 continue
             row |= {"city": code, "day": day, "cutoff": hour, "hrrr": None}

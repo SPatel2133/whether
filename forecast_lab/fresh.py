@@ -14,7 +14,7 @@ from email.utils import parsedate_to_datetime
 from .blend import GLOBAL_MODELS
 
 NBM_HOST, OPEN_METEO, KALSHI = "noaa-nbm-grib2-pds.s3.amazonaws.com", "single-runs-api.open-meteo.com", "api.elections.kalshi.com"
-TITLE = re.compile(r"(?:^|\n) ?([A-Z0-9]{3,8}) +NBM +(?:V[\d.]+ +)?NB[HS] GUIDANCE")
+TITLE = re.compile(r"(?:^|\n) ?([A-Z0-9]{3,8}) +NBM +(?:V[\d.]+ +)?NB[HSP] GUIDANCE")
 AGENT = {"User-Agent": "forecast-lab/0.1 (research)"}
 BEFORE, WINDOW = 3300, 10000    # bytes read around a station's expected place
 

@@ -1,0 +1,284 @@
+# Experiment v7: learn how far to lean away from the market's odds, predict every week from earlier weeks only, and test it in cities the
+# method was never tried on. Registered in docs/v7-preregistration.md. The [registered] tables are frozen: sealing and scoring refuse to run
+# if any value, or the code of the method itself, changes.
+experiment_id = "v7-forward"
+
+[registered]
+registered_on = "2026-12-24"
+cutoffs = [8, 11]                  # local time
+hrrr_runs = [9, 12, 15]            # UTC
+train_groups = ["five", "thirteen"]
+exam_group = "exam"
+rehearsal_start = "2026-08-28"
+window_start = "2026-08-28"        # the first day on which all six exam cities have boards
+window_end = "2026-12-21"
+min_predictions = 1000             # of at most 1,392
+left_out = [["nyc", "2026-09-18"]]    # its result was shown by accident on 2026-12-22
+
+[registered.method]                # sha256 of the code that turns inputs into odds
+"forecast_lab/blend.py" = "58a51675e3fe3ef0c3b6a1f8f3b095c90b4c43b919d223a0465f6c72ffdf03ec"
+"forecast_lab/edge.py" = "e3ea6ca07e5a1cf76f1b076e11141c0259dae80e54093c67e6fda11f356b8922"
+
+[registered.trades]                # pretend trades, one contract each, at the listed price two minutes after the cutoff
+edge_c = 1                         # least expected gain after the fee, in cents
+
+[registered.decision]              # first question: better than the market. Only if yes, second question: profit per day above zero.
+block_days = 7
+bootstrap_reps = 2000
+seed = 20260813
+
+[registered.groups.five]
+window_start = "2025-09-28"
+window_end = "2026-12-21"
+
+[registered.groups.five.cities.aus]
+series = "KXHIGHAUS"
+station = "KAUS"
+asos = "AUS"
+phrase = "(CLI"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 30.183
+lon = -97.68
+
+[registered.groups.five.cities.chi]
+series = "KXHIGHCHI"
+station = "KMDW"
+asos = "MDW"
+phrase = "(CLI"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 41.786
+lon = -87.752
+
+[registered.groups.five.cities.lax]
+series = "KXHIGHLAX"
+station = "KLAX"
+asos = "LAX"
+phrase = "(CLI"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 33.938
+lon = -118.389
+
+[registered.groups.five.cities.mia]
+series = "KXHIGHMIA"
+station = "KMIA"
+asos = "MIA"
+phrase = "(CLI"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 25.788
+lon = -80.317
+
+[registered.groups.five.cities.phil]
+series = "KXHIGHPHIL"
+station = "KPHL"
+asos = "PHL"
+phrase = "(CLI"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 39.873
+lon = -75.227
+
+[registered.groups.thirteen]
+window_start = "2026-08-14"
+window_end = "2026-12-21"
+
+[registered.groups.thirteen.cities.atl]
+series = "KXHIGHTATL"
+station = "KATL"
+asos = "ATL"
+phrase = "CLIATL"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 33.63
+lon = -84.442
+
+[registered.groups.thirteen.cities.bos]
+series = "KXHIGHTBOS"
+station = "KBOS"
+asos = "BOS"
+phrase = "CLIBOS"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 42.361
+lon = -71.01
+
+[registered.groups.thirteen.cities.dal]
+series = "KXHIGHTDAL"
+station = "KDFW"
+asos = "DFW"
+phrase = "CLIDFW"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 32.898
+lon = -97.019
+
+[registered.groups.thirteen.cities.dc]
+series = "KXHIGHTDC"
+station = "KDCA"
+asos = "DCA"
+phrase = "CLIDCA"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 38.847
+lon = -77.035
+
+[registered.groups.thirteen.cities.hou]
+series = "KXHIGHTHOU"
+station = "KHOU"
+asos = "HOU"
+phrase = "CLIHOU"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.638
+lon = -95.282
+
+[registered.groups.thirteen.cities.lv]
+series = "KXHIGHTLV"
+station = "KLAS"
+asos = "LAS"
+phrase = "CLILAS"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 36.072
+lon = -115.163
+
+[registered.groups.thirteen.cities.min]
+series = "KXHIGHTMIN"
+station = "KMSP"
+asos = "MSP"
+phrase = "CLIMSP"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 44.883
+lon = -93.229
+
+[registered.groups.thirteen.cities.nola]
+series = "KXHIGHTNOLA"
+station = "KMSY"
+asos = "MSY"
+phrase = "CLIMSY"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.993
+lon = -90.251
+
+[registered.groups.thirteen.cities.okc]
+series = "KXHIGHTOKC"
+station = "KOKC"
+asos = "OKC"
+phrase = "CLIOKC"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 35.389
+lon = -97.601
+
+[registered.groups.thirteen.cities.phx]
+series = "KXHIGHTPHX"
+station = "KPHX"
+asos = "PHX"
+phrase = "CLIPHX"
+timezone = "America/Phoenix"
+standard_offset = -7
+lat = 33.428
+lon = -112.004
+
+[registered.groups.thirteen.cities.satx]
+series = "KXHIGHTSATX"
+station = "KSAT"
+asos = "SAT"
+phrase = "CLISAT"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.544
+lon = -98.484
+
+[registered.groups.thirteen.cities.sea]
+series = "KXHIGHTSEA"
+station = "KSEA"
+asos = "SEA"
+phrase = "CLISEA"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 47.445
+lon = -122.314
+
+[registered.groups.thirteen.cities.sfo]
+series = "KXHIGHTSFO"
+station = "KSFO"
+asos = "SFO"
+phrase = "CLISFO"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 37.62
+lon = -122.365
+
+[registered.groups.exam]
+window_start = "2026-08-28"
+window_end = "2026-12-21"
+
+[registered.groups.exam.cities.den]
+series = "KXHIGHDEN"
+station = "KDEN"
+asos = "DEN"
+phrase = "CLIDEN"
+timezone = "America/Denver"
+standard_offset = -7
+lat = 39.847
+lon = -104.656
+
+[registered.groups.exam.cities.ewr]
+series = "KXHIGHTEWR"
+station = "KEWR"
+asos = "EWR"
+phrase = "CLIEWR"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 40.683
+lon = -74.169
+
+[registered.groups.exam.cities.nyc]
+series = "KXHIGHNY"
+station = "KNYC"
+asos = "NYC"
+phrase = "CLINYC"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 40.779
+lon = -73.969
+
+[registered.groups.exam.cities.san]
+series = "KXHIGHTSAN"
+station = "KSAN"
+asos = "SAN"
+phrase = "CLISAN"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 32.734
+lon = -117.183
+
+[registered.groups.exam.cities.sdf]
+series = "KXHIGHTSDF"
+station = "KSDF"
+asos = "SDF"
+phrase = "CLISDF"
+timezone = "America/Kentucky/Louisville"
+standard_offset = -5
+lat = 38.174
+lon = -85.736
+
+[registered.groups.exam.cities.ttn]
+series = "KXHIGHTTTN"
+station = "KTTN"
+asos = "TTN"
+phrase = "CLITTN"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 40.277
+lon = -74.816
+
+[paths]
+data_dir = "data/v7"
+evidence_dir = "evidence/v7-forward"
