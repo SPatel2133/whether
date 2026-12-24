@@ -138,18 +138,24 @@ def slim(candle):
     return [candle["end_period_ts"], *(close(name) for name in PRICE_FIELDS)]
 
 
-def minutes(client, tickers, start, end, archive):
+def traded(candle):
+    """slim() plus the lowest and highest price paid in that minute and the number of contracts."""
+    paid = candle.get("price") or {}
+    return [*slim(candle), *(paid.get(name, paid.get(f"{name}_dollars")) for name in ("low", "high")), candle.get("volume_fp") or candle.get("volume")]
+
+
+def minutes(client, tickers, start, end, archive, shape=slim):
     """{ticker: [[end, bid, ask], ...]} for one board. Minutes without a change are not listed."""
     span = f"start_ts={start}&end_ts={end}&period_interval=1"
     if not archive:
         status, _, body = client(f"/trade-api/v2/markets/candlesticks?market_tickers={','.join(tickers)}&{span}")
-        return {m["market_ticker"]: [slim(c) for c in m["candlesticks"]] for m in json.loads(body)["markets"]} if status == 200 else None
+        return {m["market_ticker"]: [shape(c) for c in m["candlesticks"]] for m in json.loads(body)["markets"]} if status == 200 else None
     prices = {}
     for ticker in tickers:
         status, _, body = client(f"/trade-api/v2/historical/markets/{ticker}/candlesticks?{span}")
         if status != 200:
             return None
-        prices[ticker] = [slim(c) for c in json.loads(body)["candlesticks"]]
+        prices[ticker] = [shape(c) for c in json.loads(body)["candlesticks"]]
     return prices
 
 
