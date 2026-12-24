@@ -1,6 +1,8 @@
 # Experiment v8 pre-registration: does the edge survive the cost of trading, on days nobody has seen?
 
-Status: **registered 2026-12-24. The first test day is 2026-12-26 and the last is 2027-03-26.** The method, its fitted numbers and the trading rules are frozen. Nothing in §2 and §3 may change after
+Status: **withdrawn 2026-12-24, before its first day.** The owner decided against a test of three months. No test day was looked at. The rest of this document is unchanged and says what was planned.
+
+It had been registered the same day, with a first test day of 2026-12-26 and a last of 2027-03-26. The method, its fitted numbers and the trading rules are frozen. Nothing in §2 and §3 may change after
 this commit. Any departure is reported as a deviation.
 
 The values are frozen in the `[registered]` tables of `configs/v8-future.toml`. The sha256 of their canonical JSON is
