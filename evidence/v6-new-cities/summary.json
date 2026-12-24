@@ -1,0 +1,411 @@
+{
+  "adds_information": false,
+  "by_city": {
+    "atl": {
+      "log_loss": {
+        "market": 0.9167,
+        "mix": 0.9297,
+        "model": 1.1226
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.01385,
+          0.04599
+        ],
+        "mean": 0.01307
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -15.50426,
+          8.22704
+        ],
+        "mean": -3.07938
+      },
+      "profit_per_trade_c": -2.147,
+      "profit_total_dollars": -3.97,
+      "trades": 185
+    },
+    "bos": {
+      "log_loss": {
+        "market": 0.877,
+        "mix": 0.8922,
+        "model": 1.1197
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.01437,
+          0.05018
+        ],
+        "mean": 0.01526
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -21.59363,
+          2.85763
+        ],
+        "mean": -9.85729
+      },
+      "profit_per_trade_c": -5.806,
+      "profit_total_dollars": -12.72,
+      "trades": 219
+    },
+    "dal": {
+      "log_loss": {
+        "market": 0.8494,
+        "mix": 0.8232,
+        "model": 1.0064
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.04945,
+          -0.00265
+        ],
+        "mean": -0.02626
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -3.60639,
+          17.92271
+        ],
+        "mean": 6.57039
+      },
+      "profit_per_trade_c": 4.017,
+      "profit_total_dollars": 8.48,
+      "trades": 211
+    },
+    "dc": {
+      "log_loss": {
+        "market": 1.0062,
+        "mix": 1.0175,
+        "model": 1.2109
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.0188,
+          0.04209
+        ],
+        "mean": 0.01127
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -16.75173,
+          5.7873
+        ],
+        "mean": -5.84318
+      },
+      "profit_per_trade_c": -3.572,
+      "profit_total_dollars": -7.54,
+      "trades": 211
+    },
+    "hou": {
+      "log_loss": {
+        "market": 0.9247,
+        "mix": 0.9402,
+        "model": 1.1673
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.01003,
+          0.0442
+        ],
+        "mean": 0.01551
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -15.62126,
+          7.14344
+        ],
+        "mean": -4.08271
+      },
+      "profit_per_trade_c": -3.42,
+      "profit_total_dollars": -5.27,
+      "trades": 154
+    },
+    "lv": {
+      "log_loss": {
+        "market": 0.761,
+        "mix": 0.7595,
+        "model": 1.044
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.02145,
+          0.02074
+        ],
+        "mean": -0.00149
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -7.06076,
+          10.69787
+        ],
+        "mean": 1.9043
+      },
+      "profit_per_trade_c": 1.46,
+      "profit_total_dollars": 2.44,
+      "trades": 167
+    },
+    "min": {
+      "log_loss": {
+        "market": 1.0367,
+        "mix": 1.0543,
+        "model": 1.228
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.01113,
+          0.04556
+        ],
+        "mean": 0.01759
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -11.13799,
+          8.27356
+        ],
+        "mean": -1.8186
+      },
+      "profit_per_trade_c": -1.117,
+      "profit_total_dollars": -2.35,
+      "trades": 210
+    },
+    "nola": {
+      "log_loss": {
+        "market": 0.8766,
+        "mix": 0.8961,
+        "model": 1.1228
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.0077,
+          0.0465
+        ],
+        "mean": 0.01952
+      },
+      "predictions": 255,
+      "profit_per_day_c": {
+        "ci95": [
+          -21.52504,
+          1.75975
+        ],
+        "mean": -10.08736
+      },
+      "profit_per_trade_c": -7.61,
+      "profit_total_dollars": -13.01,
+      "trades": 171
+    },
+    "okc": {
+      "log_loss": {
+        "market": 0.9294,
+        "mix": 0.9424,
+        "model": 1.1898
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.01111,
+          0.03871
+        ],
+        "mean": 0.01304
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -14.85339,
+          4.24093
+        ],
+        "mean": -5.36093
+      },
+      "profit_per_trade_c": -3.602,
+      "profit_total_dollars": -6.92,
+      "trades": 192
+    },
+    "phx": {
+      "log_loss": {
+        "market": 0.9231,
+        "mix": 0.904,
+        "model": 1.108
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.0355,
+          -0.00356
+        ],
+        "mean": -0.01909
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -8.85609,
+          7.42018
+        ],
+        "mean": -1.24617
+      },
+      "profit_per_trade_c": -0.979,
+      "profit_total_dollars": -1.6,
+      "trades": 163
+    },
+    "satx": {
+      "log_loss": {
+        "market": 0.8535,
+        "mix": 0.8459,
+        "model": 1.029
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.02632,
+          0.01229
+        ],
+        "mean": -0.00764
+      },
+      "predictions": 256,
+      "profit_per_day_c": {
+        "ci95": [
+          -8.84676,
+          9.09672
+        ],
+        "mean": 0.13093
+      },
+      "profit_per_trade_c": 0.142,
+      "profit_total_dollars": 0.17,
+      "trades": 119
+    },
+    "sea": {
+      "log_loss": {
+        "market": 0.9614,
+        "mix": 0.9569,
+        "model": 1.059
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.02379,
+          0.01689
+        ],
+        "mean": -0.00457
+      },
+      "predictions": 254,
+      "profit_per_day_c": {
+        "ci95": [
+          -15.13057,
+          4.02438
+        ],
+        "mean": -4.87859
+      },
+      "profit_per_trade_c": -3.927,
+      "profit_total_dollars": -6.24,
+      "trades": 159
+    },
+    "sfo": {
+      "log_loss": {
+        "market": 1.1365,
+        "mix": 1.1725,
+        "model": 1.4492
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.00384,
+          0.07837
+        ],
+        "mean": 0.03595
+      },
+      "predictions": 255,
+      "profit_per_day_c": {
+        "ci95": [
+          -14.4703,
+          11.01666
+        ],
+        "mean": -1.8582
+      },
+      "profit_per_trade_c": -0.68,
+      "profit_total_dollars": -2.38,
+      "trades": 350
+    }
+  },
+  "by_cutoff": {
+    "11": {
+      "log_loss": {
+        "market": 0.8784,
+        "mix": 0.8744,
+        "model": 1.0784
+      },
+      "mix_minus_market": {
+        "ci95": [
+          -0.01151,
+          0.00396
+        ],
+        "mean": -0.004
+      },
+      "predictions": 1664,
+      "profit_per_day_c": {
+        "ci95": [
+          -41.19954,
+          10.80875
+        ],
+        "mean": -14.22594
+      },
+      "profit_per_trade_c": -1.718,
+      "profit_total_dollars": -18.21,
+      "trades": 1060
+    },
+    "8": {
+      "log_loss": {
+        "market": 0.9758,
+        "mix": 0.9924,
+        "model": 1.2073
+      },
+      "mix_minus_market": {
+        "ci95": [
+          0.00753,
+          0.02632
+        ],
+        "mean": 0.01665
+      },
+      "predictions": 1660,
+      "profit_per_day_c": {
+        "ci95": [
+          -54.67638,
+          2.70806
+        ],
+        "mean": -25.34403
+      },
+      "profit_per_trade_c": -2.253,
+      "profit_total_dollars": -32.69,
+      "trades": 1451
+    }
+  },
+  "experiment_id": "v6-new-cities",
+  "makes_pretend_money": false,
+  "overall": {
+    "log_loss": {
+      "market": 0.927,
+      "mix": 0.9333,
+      "model": 1.1428
+    },
+    "mix_minus_market": {
+      "ci95": [
+        -0.00102,
+        0.01404
+      ],
+      "mean": 0.00631
+    },
+    "predictions": 3324,
+    "profit_per_day_c": {
+      "ci95": [
+        -89.47347,
+        8.15748
+      ],
+      "mean": -39.45969
+    },
+    "profit_per_trade_c": -2.027,
+    "profit_total_dollars": -50.9,
+    "trades": 2511
+  },
+  "scored_utc": "2026-12-24T02:03:27Z",
+  "unsettled": 0
+}

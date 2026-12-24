@@ -84,3 +84,8 @@ Do not look up results for the window before step 5.
 Scored on 2026-12-23 (`evidence/v5-weather/REPORT.md`): supported at 08:00. The frozen model is `evidence/v5-weather/model.json`, one per cutoff.
 `scripts/v5_weather.py` has every step. The IEM archive refuses more than a few new connections in a row and slows down large requests, so
 the downloader keeps one connection open and can be rerun. Its data goes to `data/v5-weather/`, which git ignores.
+
+## v6: blended forecasts, 13 new cities
+Scored on 2026-12-23 (`evidence/v6-new-cities/REPORT.md`): no to both registered questions. `scripts/v6_new_cities.py` has every step (nbm, models, readings, prices,
+seal, score), `scripts/v6_recheck.py` the attempts to break the result and `scripts/v6_against_v5.py` the comparison with v5. Data goes to `data/v6-new/`, which git
+ignores. Open-Meteo allows 10,000 calls a day, counted per city, so the forecasts of 13 cities take two days.

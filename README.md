@@ -34,6 +34,7 @@ trust a null result is the point of the project.
 | [v4](docs/v4-preregistration.md) the same 5 cities, future days | Pre-registered: does v3's exploratory 14:00 gain hold on new days? | **Withdrawn before its first day**, because of the next row. |
 | [Past-days check](evidence/past-days-1400/REPORT.md) the same 5 cities, 641 events after v3 | Registered before the download, but the results already existed: did the 14:00 gain hold on later days? | Mostly not: Δ = −0.0032, CI [−0.0142, +0.0079], against a pass mark of −0.01. |
 | [v5](evidence/v5-weather/REPORT.md) the same 5 cities, 636 events after v3 | Registered with a frozen model: is an NBM-based weather model better than v3's? | Yes: Δ = −0.167 nats at 08:00, CI [−0.235, −0.099]. It still trails the market by 0.35. |
+| [v6](evidence/v6-new-cities/REPORT.md) 13 cities no version had used, 3,324 predictions | Registered with a frozen model: do fresher, blended forecasts add anything to the market's odds, and is it profitable after fees? | No and no: Δ = +0.0063 nats, CI [−0.0010, +0.0140]; −2.0 cents per pretend trade. As a weather model it beats v5 in all 13 cities (log loss 1.39 → 1.14, exploratory) |
 
 v3's weather model loses money (−$0.053 per event), and buying the favourite breaks even before fees but loses after them.
 Later in the day the market's lead over the weather model *grows*, from 0.46 to 0.62 nats. The exploratory 14:00 cutoff shows
@@ -147,7 +148,7 @@ experiment specs are in [docs/experiment.md](docs/experiment.md), [docs/v3-prere
 
 | Path | Contents |
 |---|---|
-| `forecast_lab/` | `fetch` (cache, retries), `kalshi`, `contracts` (rules → buckets/labels), `weather` (MOS/ASOS), `nbm` (v5's weather model), `replay` (as-of snapshot), `dataset`, `models`, `evaluation`, `backtest`, `pooled`, `service` + `demo`; for v4: `v4` (registered values), `collect`, `sealed` |
+| `forecast_lab/` | `fetch` (cache, retries), `kalshi`, `contracts` (rules → buckets/labels), `weather` (MOS/ASOS), `nbm` (v5's weather model), `blend` and `fresh` (v6's model and downloads), `replay` (as-of snapshot), `dataset`, `models`, `evaluation`, `backtest`, `pooled`, `service` + `demo`; for v4: `v4` (registered values), `collect`, `sealed` |
 | `configs/` | one frozen TOML per experiment / city / cutoff |
 | `evidence/` | reports, summaries, sealed predictions, trades, checksums |
 | `docs/` | experiment specs, pre-registration, fees, erratum, figures |
