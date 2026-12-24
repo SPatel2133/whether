@@ -1,0 +1,71 @@
+{
+  "cents_per_trade": {
+    "grown up": {
+      "ci95": [
+        -6.303,
+        -1.4064
+      ],
+      "mean": -3.9612,
+      "n": 1599
+    },
+    "grown up, price seen in a real trade": {
+      "ci95": [
+        -6.1653,
+        -1.2291
+      ],
+      "mean": -3.8143,
+      "n": 1567
+    },
+    "young": {
+      "ci95": [
+        -5.1021,
+        0.3977
+      ],
+      "mean": -2.3842,
+      "n": 1317
+    },
+    "young, price seen in a real trade": {
+      "ci95": [
+        -6.1121,
+        -0.4405
+      ],
+      "mean": -3.2962,
+      "n": 1249
+    }
+  },
+  "log_loss_minus_market": {
+    "grown up, mix": {
+      "ci95": [
+        0.0317,
+        0.1121
+      ],
+      "mean": 0.0685,
+      "n": 726
+    },
+    "grown up, model": {
+      "ci95": [
+        0.175,
+        0.3844
+      ],
+      "mean": 0.2689,
+      "n": 726
+    },
+    "young, mix": {
+      "ci95": [
+        -0.0032,
+        0.0481
+      ],
+      "mean": 0.0222,
+      "n": 706
+    },
+    "young, model": {
+      "ci95": [
+        0.0921,
+        0.2274
+      ],
+      "mean": 0.1553,
+      "n": 706
+    }
+  },
+  "young_markets_beatable": false
+}
