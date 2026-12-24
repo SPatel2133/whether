@@ -89,3 +89,8 @@ the downloader keeps one connection open and can be rerun. Its data goes to `dat
 Scored on 2026-12-23 (`evidence/v6-new-cities/REPORT.md`): no to both registered questions. `scripts/v6_new_cities.py` has every step (nbm, models, readings, prices,
 seal, score), `scripts/v6_recheck.py` the attempts to break the result and `scripts/v6_against_v5.py` the comparison with v5. Data goes to `data/v6-new/`, which git
 ignores. Open-Meteo allows 10,000 calls a day, counted per city, so the forecasts of 13 cities take two days.
+
+## v7: learning how far to lean away from the market
+Scored on 2026-12-24 (`evidence/v7-forward/REPORT.md`): better odds than the market in six new cities, profit not shown. `scripts/v7_forward.py` has every step
+(`--group` chooses the cities to download), `scripts/v7_recheck.py` the attempts to break it. The method is `forecast_lab/edge.py`, frozen by hash in the config. Data goes to
+`data/v7/`, which git ignores. Every source it reads stays available afterwards, so a test on future days needs no daily collector.
