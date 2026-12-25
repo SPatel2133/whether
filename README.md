@@ -104,6 +104,12 @@ Engineering choices worth a look:
   24 h freshness rule. Empty books are excluded. The NWS climate day runs midnight to midnight *standard* time, which v2 got wrong
   and v3 corrects ([docs/v2-erratum.md](docs/v2-erratum.md)).
 
+## Playable demo
+
+[spatel2133.github.io/whether/demo](https://spatel2133.github.io/whether/demo/): pick a city and a past morning, guess the high, and compare the market's odds with this project's. Plain HTML, CSS and JavaScript in
+`docs/demo/index.html`, with no build step and nothing loaded from other sites. `scripts/build_demo_v9.py` makes its data from the committed evidence of v9, and `tests/test_demo_v9.py` checks every figure on the page
+against it. The first version's replay is kept at `docs/demo/v3.html`.
+
 ## Replay demo
 
 A local standard-library server with a plain HTML/JS page. It rewinds a real market to 08:00, shows the market odds, the

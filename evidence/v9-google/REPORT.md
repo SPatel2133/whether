@@ -9,7 +9,7 @@ above zero after fees. It is the first version to pass all three. It describes M
 
 | Log loss | v7's inputs | With Google | Change, 7-day 95% CI |
 |---|---|---|---|
-| **Weather model alone (Q1)** | 1.154 | 1.110 | **−0.0445 [−0.0627, −0.0262]** |
+| **Weather model alone (Q1)** | 1.154 | 1.109 | **−0.0445 [−0.0627, −0.0262]** |
 | Combined with the market | 1.049 | 1.035 | −0.0141 [−0.0223, −0.0062] |
 | The market | 1.081 | 1.081 | |
 

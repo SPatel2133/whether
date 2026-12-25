@@ -85,7 +85,7 @@ def test_events_are_outcome_free_and_cover_all_city_families():
 
 
 def test_outcomes_url_is_only_referenced_inside_reveal():
-    html = (ROOT / "docs/demo/index.html").read_text(encoding="utf-8")
+    html = (ROOT / "docs/demo/v3.html").read_text(encoding="utf-8")
     assert html.count("outcomes.json") == 1
     reveal_start = html.index("async function reveal()")
     reveal_end = html.index("function currentCityEvents()", reveal_start)
@@ -95,7 +95,7 @@ def test_outcomes_url_is_only_referenced_inside_reveal():
 
 
 def test_demo_opens_on_a_city_where_prev_and_next_have_somewhere_to_go():
-    html = (ROOT / "docs/demo/index.html").read_text(encoding="utf-8")
+    html = (ROOT / "docs/demo/v3.html").read_text(encoding="utf-8")
     events = json.loads((DATA_DIR / "events.json").read_text(encoding="utf-8"))["events"]
     start = re.search(r'const START_CITY = "(\w+)";', html).group(1)
     assert sum(event["city"] == start for event in events) > 100
@@ -110,7 +110,7 @@ def test_site_root_sends_visitors_to_the_demo():
 
 
 def test_page_points_to_the_newer_weather_model_and_claims_no_win_over_the_market():
-    html = (ROOT / "docs/demo/index.html").read_text(encoding="utf-8")
+    html = (ROOT / "docs/demo/v3.html").read_text(encoding="utf-8")
     assert "blob/main/evidence/v5-weather/REPORT.md" in html and (ROOT / "evidence/v5-weather/REPORT.md").is_file()
     summary = json.loads((ROOT / "evidence/v5-weather/summary.json").read_text(encoding="utf-8"))
     primary = summary["results"][summary["primary_cutoff"]]
@@ -120,7 +120,7 @@ def test_page_points_to_the_newer_weather_model_and_claims_no_win_over_the_marke
 
 
 def test_demo_uses_six_families_in_order_and_marks_golden_pool_unavailable():
-    html = (ROOT / "docs/demo/index.html").read_text(encoding="utf-8")
+    html = (ROOT / "docs/demo/v3.html").read_text(encoding="utf-8")
     match = re.search(r"const FAMILY_ORDER = \[(.*?)\];", html, re.DOTALL)
     assert match
     assert re.findall(r'"([^"]+)"', match.group(1)) == [
