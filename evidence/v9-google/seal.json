@@ -1,0 +1,16 @@
+{
+  "experiment_id": "v9-google",
+  "predictions": 2577,
+  "predictions_sha256": "71cb8adb3120cca99e44146a5d35574ed8a9b1a06468e9e087b915df1a2e4501",
+  "registered_sha256": "24c46c8e5f63d30728815cde8abf59aae4fde8943792f9b260c4c8e4686756f3",
+  "registration_sha256": "6609940d293d6de6dd515c1ff55275104098315958b7251a842f00e9d1c5d00e",
+  "sealed_utc": "2026-12-25T01:26:41Z",
+  "skipped": {
+    "no usable prices": 14,
+    "no weather inputs": 9
+  },
+  "trades": {
+    "google": 6232,
+    "now": 5108
+  }
+}
