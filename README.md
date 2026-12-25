@@ -36,6 +36,7 @@ trust a null result is the point of the project.
 | [v5](evidence/v5-weather/REPORT.md) the same 5 cities, 636 events after v3 | Registered with a frozen model: is an NBM-based weather model better than v3's? | Yes: Δ = −0.167 nats at 08:00, CI [−0.235, −0.099]. It still trails the market by 0.35. |
 | [v6](evidence/v6-new-cities/REPORT.md) 13 cities no version had used, 3,324 predictions | Registered with a frozen model: do fresher, blended forecasts add anything to the market's odds, and is it profitable after fees? | No and no: Δ = +0.0063 nats, CI [−0.0010, +0.0140]; −2.0 cents per pretend trade. As a weather model it beats v5 in all 13 cities (log loss 1.39 → 1.14, exploratory) |
 | [v7](evidence/v7-forward/REPORT.md) 6 more cities, 1,314 predictions, refitted weekly on earlier days of 18 others | Registered with frozen code: does learning how far to lean away from the market beat it, and is it profitable after fees? | Yes: Δ = −0.035 nats, CI [−0.064, −0.006]. Profit not shown: +0.7 cents per pretend trade, CI includes zero. The gain sits in thinly traded boards |
+| [v9](evidence/v9-google/REPORT.md) 13 cities, 100 days no version had opened (May to August 2026), 2,577 predictions | Registered with frozen code: does Google's WeatherNext 3 make the weather model better, do the combined odds beat the market of that time, and is it profitable after fees? | Yes, yes and yes, on paper: weather model Δ = −0.0445 nats, CI [−0.0627, −0.0262]; combined odds against the market Δ = −0.0454, CI [−0.0608, −0.0303]; pretend trades +4.7¢ each. The market has become sharper since, and Google's forecasts for those days were published later |
 
 v3's weather model loses money (−$0.053 per event), and buying the favourite breaks even before fees but loses after them.
 Later in the day the market's lead over the weather model *grows*, from 0.46 to 0.62 nats. The exploratory 14:00 cutoff shows
@@ -149,7 +150,7 @@ experiment specs are in [docs/experiment.md](docs/experiment.md), [docs/v3-prere
 
 | Path | Contents |
 |---|---|
-| `forecast_lab/` | `fetch` (cache, retries), `kalshi`, `contracts` (rules → buckets/labels), `weather` (MOS/ASOS), `nbm` (v5's weather model), `blend` and `fresh` (v6's model and downloads), `edge` (v7's lean away from the market), `replay` (as-of snapshot), `dataset`, `models`, `evaluation`, `backtest`, `pooled`, `service` + `demo`; for v4: `v4` (registered values), `collect`, `sealed` |
+| `forecast_lab/` | `fetch` (cache, retries), `kalshi`, `contracts` (rules → buckets/labels), `weather` (MOS/ASOS), `nbm` (v5's weather model), `blend` and `fresh` (v6's model and downloads), `edge` (v7's lean away from the market), `wnext` (v9's Google input), `replay` (as-of snapshot), `dataset`, `models`, `evaluation`, `backtest`, `pooled`, `service` + `demo`; for v4: `v4` (registered values), `collect`, `sealed` |
 | `configs/` | one frozen TOML per experiment / city / cutoff |
 | `evidence/` | reports, summaries, sealed predictions, trades, checksums |
 | `docs/` | experiment specs, pre-registration, fees, erratum, figures |

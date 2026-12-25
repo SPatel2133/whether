@@ -1,0 +1,181 @@
+{
+  "1 cent worse": {
+    "cents_each": [
+      3.71,
+      2.09,
+      5.16
+    ],
+    "dollars": 197.4,
+    "trades": 5326
+  },
+  "10 minutes late": {
+    "cents_each": [
+      4.18,
+      2.67,
+      5.6
+    ],
+    "dollars": 226.42,
+    "trades": 5411
+  },
+  "2 cents worse": {
+    "cents_each": [
+      2.71,
+      1.09,
+      4.16
+    ],
+    "dollars": 144.15,
+    "trades": 5326
+  },
+  "5 minutes late": {
+    "cents_each": [
+      4.84,
+      3.19,
+      6.37
+    ],
+    "dollars": 258.79,
+    "trades": 5352
+  },
+  "by month": {
+    "2026-05": {
+      "google": {
+        "cents_each": [
+          6.06,
+          4.67,
+          7.16
+        ],
+        "dollars": 81.24,
+        "trades": 1341
+      },
+      "market_error": 1.12
+    },
+    "2026-06": {
+      "google": {
+        "cents_each": [
+          3.97,
+          -1.72,
+          7.75
+        ],
+        "dollars": 60.08,
+        "trades": 1513
+      },
+      "market_error": 1.052
+    },
+    "2026-07": {
+      "google": {
+        "cents_each": [
+          4.49,
+          2.42,
+          6.19
+        ],
+        "dollars": 76.11,
+        "trades": 1694
+      },
+      "market_error": 1.116
+    },
+    "2026-08": {
+      "google": {
+        "cents_each": [
+          4.25,
+          4.15,
+          4.33
+        ],
+        "dollars": 33.04,
+        "trades": 778
+      },
+      "market_error": 0.984
+    }
+  },
+  "days that ended up": 0.71,
+  "earlier days only, google": {
+    "cents_each": [
+      3.93,
+      1.7,
+      5.92
+    ],
+    "combined_minus_market_x1000": [
+      -26.66,
+      -42.7,
+      -10.59
+    ],
+    "dollars": 183.58,
+    "trades": 4676
+  },
+  "earlier days only, now": {
+    "cents_each": [
+      1.74,
+      -0.89,
+      4.26
+    ],
+    "combined_minus_market_x1000": [
+      -17.0,
+      -29.33,
+      -4.52
+    ],
+    "dollars": 57.92,
+    "trades": 3333
+  },
+  "one-contract fee": {
+    "google": {
+      "cents_each": [
+        4.7,
+        3.09,
+        6.15
+      ],
+      "dollars": 250.47,
+      "trades": 5326
+    },
+    "now": {
+      "cents_each": [
+        3.21,
+        1.52,
+        4.9
+      ],
+      "dollars": 136.75,
+      "trades": 4265
+    }
+  },
+  "opposite side of every trade": {
+    "cents_each": [
+      -10.1,
+      -11.66,
+      -8.45
+    ],
+    "dollars": -537.18,
+    "trades": 5320
+  },
+  "price gap 2c or less": {
+    "cents_each": [
+      4.75,
+      2.85,
+      6.65
+    ],
+    "dollars": 179.55,
+    "trades": 3781
+  },
+  "recount_log_loss": {
+    "final_google": 1.0352,
+    "final_now": 1.0493,
+    "market": 1.0807,
+    "model_google": 1.1095,
+    "model_now": 1.154
+  },
+  "without the best city": {
+    "cents_each": [
+      4.26,
+      2.52,
+      5.84
+    ],
+    "city": "sea",
+    "dollars": 209.7,
+    "trades": 4928
+  },
+  "without the five best days": {
+    "cents_each": [
+      3.91,
+      2.25,
+      5.42
+    ],
+    "dollars": 197.26,
+    "trades": 5045
+  }
+}
