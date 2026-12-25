@@ -1,0 +1,307 @@
+# Experiment v8: frozen odds, pretend-traded on days that had not happened when this was committed.
+# Registered in docs/v8-preregistration.md. The [registered] tables are frozen: sealing and scoring refuse to run if any value, the method's
+# code or the saved models change, and sealing refuses to run before the last day is over.
+experiment_id = "v8-future"
+
+[registered]
+registered_on = "2026-12-24"
+window_start = "2026-12-26"
+window_end = "2027-03-26"          # 13 weeks
+hrrr_runs = [9, 12, 15]            # UTC, for the highs
+models_sha256 = "ea163afcd35f22598069ee475b306f719b634b1480209d6928b72ae2193bcded"
+training_highs_sha256 = "4e9a579252801421b80b2d4c408b4c9ae9cd0d6d64bed5185cfed4816faf995a"
+training_lows_sha256 = "98b32da1a7e6d9db33b7f3338348526b7e038eaa2743c1fedc757690073a02d3"
+
+[registered.method]                # sha256 of the code that turns inputs into odds
+"forecast_lab/blend.py" = "58a51675e3fe3ef0c3b6a1f8f3b095c90b4c43b919d223a0465f6c72ffdf03ec"
+"forecast_lab/edge.py" = "e3ea6ca07e5a1cf76f1b076e11141c0259dae80e54093c67e6fda11f356b8922"
+"forecast_lab/lows.py" = "6544c78577cc0af40c87ac14c518d777e865baba3a493f93319dd8d5ab3fab25"
+
+[registered.highs]                 # the main question: the day's high, on busy boards
+hours = [8, 11]                    # local time
+most_gap_c = 2                     # busy: average cents between the buying and the selling price two minutes after the decision
+edge_c = 1                         # a signal: least expected gain at the listed price after the fee (at the rate for 100 contracts), in cents
+min_busy_boards = 1000
+
+[registered.lows]                  # secondary: the day's low, decided at 21:00 the evening before, on busy boards
+hours = [21]
+most_gap_c = 3
+edge_c = 2
+min_busy_boards = 100
+
+[registered.patient]               # how a signal is traded, one contract: wait at the best buying price on our side, no fee, cancel after an hour
+wait_min = 60                      # filled only if real people then traded at a strictly better price for us
+
+[registered.decision]              # profitable if the whole interval of profit per calendar day is above zero
+confidence = 0.95                  # patient orders on the highs first; the listed price only after a yes; the lows are secondary
+block_days = 7
+bootstrap_reps = 10000
+seed = 20260813
+
+[registered.cities.atl]
+highs_series = "KXHIGHTATL"
+lows_series = "KXLOWTATL"
+station = "KATL"
+asos = "ATL"
+phrase = "CLIATL"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 33.63
+lon = -84.442
+
+[registered.cities.aus]
+highs_series = "KXHIGHAUS"
+lows_series = "KXLOWTAUS"
+station = "KAUS"
+asos = "AUS"
+phrase = "CLIAUS"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 30.183
+lon = -97.68
+
+[registered.cities.bos]
+highs_series = "KXHIGHTBOS"
+lows_series = "KXLOWTBOS"
+station = "KBOS"
+asos = "BOS"
+phrase = "CLIBOS"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 42.361
+lon = -71.01
+
+[registered.cities.chi]
+highs_series = "KXHIGHCHI"
+lows_series = "KXLOWTCHI"
+station = "KMDW"
+asos = "MDW"
+phrase = "CLIMDW"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 41.786
+lon = -87.752
+
+[registered.cities.dal]
+highs_series = "KXHIGHTDAL"
+lows_series = "KXLOWTDAL"
+station = "KDFW"
+asos = "DFW"
+phrase = "CLIDFW"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 32.898
+lon = -97.019
+
+[registered.cities.dc]
+highs_series = "KXHIGHTDC"
+lows_series = "KXLOWTDC"
+station = "KDCA"
+asos = "DCA"
+phrase = "CLIDCA"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 38.847
+lon = -77.035
+
+[registered.cities.den]
+highs_series = "KXHIGHDEN"
+lows_series = "KXLOWTDEN"
+station = "KDEN"
+asos = "DEN"
+phrase = "CLIDEN"
+timezone = "America/Denver"
+standard_offset = -7
+lat = 39.847
+lon = -104.656
+
+[registered.cities.ewr]
+highs_series = "KXHIGHTEWR"
+lows_series = "KXLOWTEWR"
+station = "KEWR"
+asos = "EWR"
+phrase = "CLIEWR"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 40.683
+lon = -74.169
+
+[registered.cities.hou]
+highs_series = "KXHIGHTHOU"
+lows_series = "KXLOWTHOU"
+station = "KHOU"
+asos = "HOU"
+phrase = "CLIHOU"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.638
+lon = -95.282
+
+[registered.cities.lax]
+highs_series = "KXHIGHLAX"
+lows_series = "KXLOWTLAX"
+station = "KLAX"
+asos = "LAX"
+phrase = "CLILAX"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 33.938
+lon = -118.389
+
+[registered.cities.lv]
+highs_series = "KXHIGHTLV"
+lows_series = "KXLOWTLV"
+station = "KLAS"
+asos = "LAS"
+phrase = "CLILAS"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 36.072
+lon = -115.163
+
+[registered.cities.mia]
+highs_series = "KXHIGHMIA"
+lows_series = "KXLOWTMIA"
+station = "KMIA"
+asos = "MIA"
+phrase = "CLIMIA"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 25.788
+lon = -80.317
+
+[registered.cities.min]
+highs_series = "KXHIGHTMIN"
+lows_series = "KXLOWTMIN"
+station = "KMSP"
+asos = "MSP"
+phrase = "CLIMSP"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 44.883
+lon = -93.229
+
+[registered.cities.nola]
+highs_series = "KXHIGHTNOLA"
+lows_series = "KXLOWTNOLA"
+station = "KMSY"
+asos = "MSY"
+phrase = "CLIMSY"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.993
+lon = -90.251
+
+[registered.cities.nyc]
+highs_series = "KXHIGHNY"
+lows_series = "KXLOWTNYC"
+station = "KNYC"
+asos = "NYC"
+phrase = "CLINYC"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 40.779
+lon = -73.969
+
+[registered.cities.okc]
+highs_series = "KXHIGHTOKC"
+lows_series = "KXLOWTOKC"
+station = "KOKC"
+asos = "OKC"
+phrase = "CLIOKC"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 35.389
+lon = -97.601
+
+[registered.cities.phil]
+highs_series = "KXHIGHPHIL"
+lows_series = "KXLOWTPHIL"
+station = "KPHL"
+asos = "PHL"
+phrase = "CLIPHL"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 39.873
+lon = -75.227
+
+[registered.cities.phx]
+highs_series = "KXHIGHTPHX"
+lows_series = "KXLOWTPHX"
+station = "KPHX"
+asos = "PHX"
+phrase = "CLIPHX"
+timezone = "America/Phoenix"
+standard_offset = -7
+lat = 33.428
+lon = -112.004
+
+[registered.cities.san]
+highs_series = "KXHIGHTSAN"
+lows_series = "KXLOWTSAN"
+station = "KSAN"
+asos = "SAN"
+phrase = "CLISAN"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 32.734
+lon = -117.183
+
+[registered.cities.satx]
+highs_series = "KXHIGHTSATX"
+lows_series = "KXLOWTSATX"
+station = "KSAT"
+asos = "SAT"
+phrase = "CLISAT"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.544
+lon = -98.484
+
+[registered.cities.sdf]
+highs_series = "KXHIGHTSDF"
+lows_series = "KXLOWTSDF"
+station = "KSDF"
+asos = "SDF"
+phrase = "CLISDF"
+timezone = "America/Kentucky/Louisville"
+standard_offset = -5
+lat = 38.174
+lon = -85.736
+
+[registered.cities.sea]
+highs_series = "KXHIGHTSEA"
+lows_series = "KXLOWTSEA"
+station = "KSEA"
+asos = "SEA"
+phrase = "CLISEA"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 47.445
+lon = -122.314
+
+[registered.cities.sfo]
+highs_series = "KXHIGHTSFO"
+lows_series = "KXLOWTSFO"
+station = "KSFO"
+asos = "SFO"
+phrase = "CLISFO"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 37.62
+lon = -122.365
+
+[registered.cities.ttn]
+highs_series = "KXHIGHTTTN"
+lows_series = "KXLOWTTTN"
+station = "KTTN"
+asos = "TTN"
+phrase = "CLITTN"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 40.277
+lon = -74.816
+
+[paths]
+data_dir = "data/v8-future"
+evidence_dir = "evidence/v8-future"

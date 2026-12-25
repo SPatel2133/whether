@@ -1,0 +1,22 @@
+4131 predictions, rehearsal
+recount: final minus market        -0.0222 [-0.0303, -0.0133] nats, below zero is better
+recount: pretend profit (6301 trades) +164.0 [+40.1, +284.4] cents a day
+--- harder trading
+5 minutes later (6373 trades)      +141.0 [+20.5, +250.7] cents a day
+9 minutes later (6649 trades)      +111.8 [-15.7, +228.0] cents a day
+1 cent worse (6301 trades)         +109.7 [-13.8, +229.9] cents a day
+2 cents worse (6301 trades)        +55.4 [-68.0, +173.8] cents a day
+only the best trade per board (3137 trades) +108.9 [+32.9, +179.0] cents a day
+edge of 2 cents (4290 trades)      +125.4 [+23.5, +221.0] cents a day
+edge of 4 cents (2235 trades)      +56.4 [-14.1, +121.4] cents a day
+--- leaving out the most helpful city
+without hou                        -0.0207 [-0.0285, -0.0121] nats
+without hou (5978 trades)          +139.9 [+22.7, +252.8] cents a day
+--- two halves
+before 2026-10-25                  -0.0267 [-0.0358, -0.0164] nats
+before 2026-10-25 (3493 trades)    +254.5 [+105.8, +408.1] cents a day
+from 2026-10-25                    -0.0178 [-0.0293, -0.0054] nats
+from 2026-10-25 (2808 trades)      +73.5 [-96.1, +228.8] cents a day
+--- placebo: the same lean, taken from this city and hour a week earlier
+placebo                            +0.0772 [+0.0589, +0.0961] nats, should not be below zero
+placebo (8607 trades)              -160.4 [-274.5, -52.7] cents a day

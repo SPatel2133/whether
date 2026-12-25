@@ -1,0 +1,13 @@
+{
+  "experiment_id": "v7-forward",
+  "predictions": 1316,
+  "predictions_sha256": "22f71d81f6dc721011c192f143d07baa2a636fd6d365498429ee6192c2efd2b1",
+  "registered_sha256": "2b21906c6c47a238c509e2c962761fa0df83790a18d29916ffafd5d166e63066",
+  "registration_sha256": "a33e020fa55600ee9543e6c432ec669b18f203386b919ef146750d2b67e212fd",
+  "sealed_utc": "2026-12-24T06:34:42Z",
+  "skipped_in_all_downloaded_days": {
+    "no usable prices": 61,
+    "no weather inputs": 13
+  },
+  "trades": 1527
+}

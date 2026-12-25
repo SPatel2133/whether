@@ -1,0 +1,1304 @@
+{
+  "beats_the_market_of_that_time": true,
+  "by_city": {
+    "atl": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.09655,
+          0.00837
+        ],
+        "mean": -0.04484
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.03852,
+          0.01554
+        ],
+        "mean": -0.01098
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.06966,
+          0.00228
+        ],
+        "mean": -0.03386
+      },
+      "log_loss": {
+        "final_google": 1.1932,
+        "final_now": 1.2041,
+        "market": 1.238,
+        "model_google": 1.2758,
+        "model_now": 1.3148,
+        "past_only_google": 1.3471,
+        "past_only_now": 1.4118
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.15957,
+          0.02345
+        ],
+        "mean": -0.06476
+      },
+      "predictions": 198,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            -8.24409,
+            43.55344
+          ],
+          "mean": 19.4353
+        },
+        "cents_per_trade": 4.397,
+        "trades": 442
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            -4.98576,
+            32.20825
+          ],
+          "mean": 14.0575
+        },
+        "cents_per_trade": 4.016,
+        "trades": 350
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.0762,
+          0.15682
+        ],
+        "mean": 0.03785
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.09964,
+          0.01891
+        ],
+        "mean": -0.03896
+      }
+    },
+    "bos": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.10459,
+          -0.00273
+        ],
+        "mean": -0.05575
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.05376,
+          0.00664
+        ],
+        "mean": -0.02208
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.07038,
+          0.00774
+        ],
+        "mean": -0.03367
+      },
+      "log_loss": {
+        "final_google": 1.0685,
+        "final_now": 1.0905,
+        "market": 1.1242,
+        "model_google": 1.0948,
+        "model_now": 1.101,
+        "past_only_google": 1.2653,
+        "past_only_now": 1.2591
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.1015,
+          0.09857
+        ],
+        "mean": 0.00621
+      },
+      "predictions": 198,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            5.48702,
+            45.72133
+          ],
+          "mean": 26.712
+        },
+        "cents_per_trade": 6.113,
+        "trades": 437
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            -8.46603,
+            32.22602
+          ],
+          "mean": 12.4215
+        },
+        "cents_per_trade": 3.286,
+        "trades": 378
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.12208,
+          0.06114
+        ],
+        "mean": -0.02942
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.07526,
+          0.05209
+        ],
+        "mean": -0.00618
+      }
+    },
+    "dal": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.06879,
+          0.05497
+        ],
+        "mean": -0.00702
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.01968,
+          0.06885
+        ],
+        "mean": 0.02419
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.06527,
+          0.00492
+        ],
+        "mean": -0.0312
+      },
+      "log_loss": {
+        "final_google": 1.0254,
+        "final_now": 1.0013,
+        "market": 1.0325,
+        "model_google": 1.2345,
+        "model_now": 1.1886,
+        "past_only_google": 1.2135,
+        "past_only_now": 1.1779
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.10017,
+          0.17598
+        ],
+        "mean": 0.03567
+      },
+      "predictions": 199,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            -5.14575,
+            59.5229
+          ],
+          "mean": 27.0092
+        },
+        "cents_per_trade": 5.592,
+        "trades": 483
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            5.29467,
+            49.76807
+          ],
+          "mean": 26.1743
+        },
+        "cents_per_trade": 6.729,
+        "trades": 389
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          0.05365,
+          0.36819
+        ],
+        "mean": 0.20208
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.06734,
+          0.16229
+        ],
+        "mean": 0.04593
+      }
+    },
+    "dc": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.14977,
+          -0.03489
+        ],
+        "mean": -0.08951
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.05392,
+          -0.0069
+        ],
+        "mean": -0.02989
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.10828,
+          -0.01403
+        ],
+        "mean": -0.05962
+      },
+      "log_loss": {
+        "final_google": 1.0883,
+        "final_now": 1.1182,
+        "market": 1.1778,
+        "model_google": 1.1111,
+        "model_now": 1.1943,
+        "past_only_google": 1.2294,
+        "past_only_now": 1.3278
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.16989,
+          -0.02388
+        ],
+        "mean": -0.09837
+      },
+      "predictions": 197,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            9.24495,
+            59.44695
+          ],
+          "mean": 33.9932
+        },
+        "cents_per_trade": 6.772,
+        "trades": 502
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            2.52163,
+            47.91005
+          ],
+          "mean": 24.3318
+        },
+        "cents_per_trade": 6.129,
+        "trades": 397
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.24346,
+          0.09303
+        ],
+        "mean": -0.06673
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.14767,
+          -0.01362
+        ],
+        "mean": -0.08321
+      }
+    },
+    "hou": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.06226,
+          0.00492
+        ],
+        "mean": -0.02972
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.0323,
+          0.04707
+        ],
+        "mean": 0.00492
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.06119,
+          -0.00973
+        ],
+        "mean": -0.03463
+      },
+      "log_loss": {
+        "final_google": 0.9968,
+        "final_now": 0.9919,
+        "market": 1.0266,
+        "model_google": 1.0345,
+        "model_now": 1.002,
+        "past_only_google": 1.0318,
+        "past_only_now": 1.0802
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.13006,
+          0.04796
+        ],
+        "mean": -0.04837
+      },
+      "predictions": 196,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            -9.7107,
+            35.71694
+          ],
+          "mean": 13.4735
+        },
+        "cents_per_trade": 3.278,
+        "trades": 411
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            2.69562,
+            37.25707
+          ],
+          "mean": 19.079
+        },
+        "cents_per_trade": 5.661,
+        "trades": 337
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.08713,
+          0.10973
+        ],
+        "mean": 0.00793
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.04963,
+          0.12991
+        ],
+        "mean": 0.03247
+      }
+    },
+    "lv": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.08968,
+          0.0004
+        ],
+        "mean": -0.04742
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.05678,
+          -0.00119
+        ],
+        "mean": -0.02795
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.06363,
+          0.03031
+        ],
+        "mean": -0.01947
+      },
+      "log_loss": {
+        "final_google": 0.6703,
+        "final_now": 0.6982,
+        "market": 0.7177,
+        "model_google": 0.729,
+        "model_now": 0.819,
+        "past_only_google": 0.8987,
+        "past_only_now": 1.1927
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.39393,
+          -0.18844
+        ],
+        "mean": -0.29404
+      },
+      "predictions": 198,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            2.19327,
+            39.08441
+          ],
+          "mean": 20.9439
+        },
+        "cents_per_trade": 4.665,
+        "trades": 449
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            -19.73159,
+            27.62387
+          ],
+          "mean": 3.9631
+        },
+        "cents_per_trade": 0.974,
+        "trades": 407
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.06827,
+          0.1025
+        ],
+        "mean": 0.01134
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.1626,
+          -0.02145
+        ],
+        "mean": -0.08999
+      }
+    },
+    "min": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.1039,
+          0.01791
+        ],
+        "mean": -0.0425
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.06413,
+          -0.00015
+        ],
+        "mean": -0.03206
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.07221,
+          0.05153
+        ],
+        "mean": -0.01043
+      },
+      "log_loss": {
+        "final_google": 1.0797,
+        "final_now": 1.1118,
+        "market": 1.1222,
+        "model_google": 1.1168,
+        "model_now": 1.1981,
+        "past_only_google": 1.223,
+        "past_only_now": 1.3467
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.21723,
+          -0.03257
+        ],
+        "mean": -0.12363
+      },
+      "predictions": 197,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            -14.69541,
+            44.59292
+          ],
+          "mean": 16.1801
+        },
+        "cents_per_trade": 3.243,
+        "trades": 494
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            -27.25766,
+            37.87253
+          ],
+          "mean": 5.29717
+        },
+        "cents_per_trade": 1.261,
+        "trades": 416
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.10531,
+          0.09509
+        ],
+        "mean": -0.0054
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.17732,
+          0.0048
+        ],
+        "mean": -0.08125
+      }
+    },
+    "nola": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.09345,
+          0.00636
+        ],
+        "mean": -0.04218
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.04803,
+          0.01284
+        ],
+        "mean": -0.01564
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.05194,
+          0.00034
+        ],
+        "mean": -0.02654
+      },
+      "log_loss": {
+        "final_google": 1.0211,
+        "final_now": 1.0368,
+        "market": 1.0633,
+        "model_google": 1.1016,
+        "model_now": 1.1349,
+        "past_only_google": 1.1603,
+        "past_only_now": 1.2195
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.16234,
+          0.04046
+        ],
+        "mean": -0.05926
+      },
+      "predictions": 199,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            -20.79515,
+            23.83992
+          ],
+          "mean": 1.9742
+        },
+        "cents_per_trade": 0.449,
+        "trades": 440
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            -11.93423,
+            18.01425
+          ],
+          "mean": 3.41
+        },
+        "cents_per_trade": 1.096,
+        "trades": 311
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.08079,
+          0.14584
+        ],
+        "mean": 0.03828
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.10148,
+          0.02929
+        ],
+        "mean": -0.03326
+      }
+    },
+    "okc": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.09222,
+          0.04742
+        ],
+        "mean": -0.02249
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.03943,
+          0.03256
+        ],
+        "mean": -0.00337
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.06391,
+          0.02573
+        ],
+        "mean": -0.01913
+      },
+      "log_loss": {
+        "final_google": 1.1289,
+        "final_now": 1.1323,
+        "market": 1.1514,
+        "model_google": 1.2534,
+        "model_now": 1.3014,
+        "past_only_google": 1.4092,
+        "past_only_now": 1.4734
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.19864,
+          0.07725
+        ],
+        "mean": -0.06415
+      },
+      "predictions": 199,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            -6.1671,
+            52.09664
+          ],
+          "mean": 23.5486
+        },
+        "cents_per_trade": 4.025,
+        "trades": 585
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            -21.61812,
+            32.59867
+          ],
+          "mean": 6.219
+        },
+        "cents_per_trade": 1.34,
+        "trades": 464
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.05153,
+          0.2614
+        ],
+        "mean": 0.10204
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.12981,
+          0.03008
+        ],
+        "mean": -0.04794
+      }
+    },
+    "phx": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.10875,
+          -0.04354
+        ],
+        "mean": -0.07666
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.06384,
+          -0.0177
+        ],
+        "mean": -0.03853
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.06539,
+          -0.01007
+        ],
+        "mean": -0.03813
+      },
+      "log_loss": {
+        "final_google": 0.8105,
+        "final_now": 0.8491,
+        "market": 0.8872,
+        "model_google": 0.8311,
+        "model_now": 0.9194,
+        "past_only_google": 0.9995,
+        "past_only_now": 1.1058
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.17798,
+          -0.03364
+        ],
+        "mean": -0.10624
+      },
+      "predictions": 200,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            7.50608,
+            49.16571
+          ],
+          "mean": 28.4466
+        },
+        "cents_per_trade": 5.939,
+        "trades": 479
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            -1.71857,
+            40.35505
+          ],
+          "mean": 19.3247
+        },
+        "cents_per_trade": 4.402,
+        "trades": 439
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.13886,
+          0.02907
+        ],
+        "mean": -0.05611
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.13574,
+          -0.04518
+        ],
+        "mean": -0.08832
+      }
+    },
+    "satx": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.08007,
+          0.10054
+        ],
+        "mean": -0.00173
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.03095,
+          0.06175
+        ],
+        "mean": 0.01283
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.0614,
+          0.04658
+        ],
+        "mean": -0.01456
+      },
+      "log_loss": {
+        "final_google": 1.0526,
+        "final_now": 1.0398,
+        "market": 1.0543,
+        "model_google": 1.1569,
+        "model_now": 1.1435,
+        "past_only_google": 1.3083,
+        "past_only_now": 1.2507
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.08262,
+          0.2318
+        ],
+        "mean": 0.05758
+      },
+      "predictions": 196,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            -34.55673,
+            44.89421
+          ],
+          "mean": 9.06879
+        },
+        "cents_per_trade": 2.004,
+        "trades": 448
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            -36.54788,
+            37.17019
+          ],
+          "mean": 3.64515
+        },
+        "cents_per_trade": 1.08,
+        "trades": 334
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.0408,
+          0.29017
+        ],
+        "mean": 0.10263
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.07845,
+          0.11652
+        ],
+        "mean": 0.0134
+      }
+    },
+    "sea": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.14408,
+          -0.07272
+        ],
+        "mean": -0.107
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.059,
+          -0.01053
+        ],
+        "mean": -0.03576
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.09929,
+          -0.04343
+        ],
+        "mean": -0.07124
+      },
+      "log_loss": {
+        "final_google": 1.0906,
+        "final_now": 1.1264,
+        "market": 1.1976,
+        "model_google": 1.0708,
+        "model_now": 1.1447,
+        "past_only_google": 1.1534,
+        "past_only_now": 1.2297
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.16141,
+          0.0101
+        ],
+        "mean": -0.07626
+      },
+      "predictions": 200,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            27.1765,
+            72.24241
+          ],
+          "mean": 49.1348
+        },
+        "cents_per_trade": 10.048,
+        "trades": 489
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            9.59715,
+            47.12284
+          ],
+          "mean": 28.5233
+        },
+        "cents_per_trade": 7.428,
+        "trades": 384
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.20513,
+          -0.04861
+        ],
+        "mean": -0.1268
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.13082,
+          -0.01555
+        ],
+        "mean": -0.07392
+      }
+    },
+    "sfo": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.09398,
+          0.05104
+        ],
+        "mean": -0.02326
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.03546,
+          0.01663
+        ],
+        "mean": -0.00873
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.07188,
+          0.04389
+        ],
+        "mean": -0.01453
+      },
+      "log_loss": {
+        "final_google": 1.2316,
+        "final_now": 1.2403,
+        "market": 1.2549,
+        "model_google": 1.4114,
+        "model_now": 1.5369,
+        "past_only_google": 1.5082,
+        "past_only_now": 1.7817
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.44904,
+          -0.13115
+        ],
+        "mean": -0.27351
+      },
+      "predictions": 200,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            0.28289,
+            40.27074
+          ],
+          "mean": 20.5039
+        },
+        "cents_per_trade": 3.578,
+        "trades": 573
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            -9.77343,
+            33.00535
+          ],
+          "mean": 12.3501
+        },
+        "cents_per_trade": 2.46,
+        "trades": 502
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.0163,
+          0.33208
+        ],
+        "mean": 0.15655
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.21726,
+          -0.03584
+        ],
+        "mean": -0.12552
+      }
+    }
+  },
+  "by_cutoff": {
+    "11": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.05997,
+          -0.03338
+        ],
+        "mean": -0.0466
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.01646,
+          -0.00434
+        ],
+        "mean": -0.01049
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.04744,
+          -0.02515
+        ],
+        "mean": -0.03611
+      },
+      "log_loss": {
+        "final_google": 0.9974,
+        "final_now": 1.0079,
+        "market": 1.044,
+        "model_google": 1.0759,
+        "model_now": 1.1184,
+        "past_only_google": 1.1838,
+        "past_only_now": 1.2767
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.13279,
+          -0.06166
+        ],
+        "mean": -0.09293
+      },
+      "predictions": 1298,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            105.42395,
+            183.91612
+          ],
+          "mean": 145.0016
+        },
+        "cents_per_trade": 4.792,
+        "trades": 3026
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            82.85614,
+            153.13667
+          ],
+          "mean": 117.0594
+        },
+        "cents_per_trade": 4.389,
+        "trades": 2667
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.00281,
+          0.06552
+        ],
+        "mean": 0.0319
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.06108,
+          -0.02363
+        ],
+        "mean": -0.04252
+      }
+    },
+    "8": {
+      "combined_google_minus_market": {
+        "ci95": [
+          -0.06354,
+          -0.02524
+        ],
+        "mean": -0.04428
+      },
+      "combined_google_minus_now": {
+        "ci95": [
+          -0.0292,
+          -0.00693
+        ],
+        "mean": -0.01779
+      },
+      "combined_now_minus_market": {
+        "ci95": [
+          -0.04079,
+          -0.01198
+        ],
+        "mean": -0.02648
+      },
+      "log_loss": {
+        "final_google": 1.0736,
+        "final_now": 1.0914,
+        "market": 1.1179,
+        "model_google": 1.1435,
+        "model_now": 1.1901,
+        "past_only_google": 1.2396,
+        "past_only_now": 1.3176
+      },
+      "past_only_google_minus_now": {
+        "ci95": [
+          -0.10176,
+          -0.05539
+        ],
+        "mean": -0.07801
+      },
+      "predictions": 1279,
+      "trades_google": {
+        "cents_per_day": {
+          "ci95": [
+            86.57464,
+            197.16495
+          ],
+          "mean": 145.17
+        },
+        "cents_per_trade": 4.528,
+        "trades": 3206
+      },
+      "trades_now": {
+        "cents_per_day": {
+          "ci95": [
+            7.6955,
+            112.56622
+          ],
+          "mean": 61.6478
+        },
+        "cents_per_trade": 2.526,
+        "trades": 2441
+      },
+      "weather_model_google_minus_market": {
+        "ci95": [
+          -0.01411,
+          0.06501
+        ],
+        "mean": 0.02568
+      },
+      "weather_model_google_minus_now": {
+        "ci95": [
+          -0.06737,
+          -0.02569
+        ],
+        "mean": -0.04656
+      }
+    }
+  },
+  "experiment_id": "v9-google",
+  "google_makes_the_weather_model_better": true,
+  "makes_pretend_money": true,
+  "overall": {
+    "combined_google_minus_market": {
+      "ci95": [
+        -0.06084,
+        -0.03032
+      ],
+      "mean": -0.04545
+    },
+    "combined_google_minus_now": {
+      "ci95": [
+        -0.02228,
+        -0.00623
+      ],
+      "mean": -0.01412
+    },
+    "combined_now_minus_market": {
+      "ci95": [
+        -0.04322,
+        -0.01911
+      ],
+      "mean": -0.03133
+    },
+    "log_loss": {
+      "final_google": 1.0352,
+      "final_now": 1.0493,
+      "market": 1.0807,
+      "model_google": 1.1095,
+      "model_now": 1.154,
+      "past_only_google": 1.2115,
+      "past_only_now": 1.297
+    },
+    "past_only_google_minus_now": {
+      "ci95": [
+        -0.10803,
+        -0.0653
+      ],
+      "mean": -0.08553
+    },
+    "predictions": 2577,
+    "trades_google": {
+      "cents_per_day": {
+        "ci95": [
+          202.21344,
+          371.87195
+        ],
+        "mean": 290.1716
+      },
+      "cents_per_trade": 4.656,
+      "trades": 6232
+    },
+    "trades_now": {
+      "cents_per_day": {
+        "ci95": [
+          98.76853,
+          255.7618
+        ],
+        "mean": 178.7072
+      },
+      "cents_per_trade": 3.499,
+      "trades": 5108
+    },
+    "weather_model_google_minus_market": {
+      "ci95": [
+        -0.00726,
+        0.06227
+      ],
+      "mean": 0.02881
+    },
+    "weather_model_google_minus_now": {
+      "ci95": [
+        -0.06265,
+        -0.02622
+      ],
+      "mean": -0.04452
+    }
+  },
+  "price_gap_2c_or_less": {
+    "combined_google_minus_market": {
+      "ci95": [
+        -0.06034,
+        -0.02674
+      ],
+      "mean": -0.04301
+    },
+    "combined_google_minus_now": {
+      "ci95": [
+        -0.02088,
+        -0.0027
+      ],
+      "mean": -0.01147
+    },
+    "combined_now_minus_market": {
+      "ci95": [
+        -0.04446,
+        -0.01876
+      ],
+      "mean": -0.03154
+    },
+    "log_loss": {
+      "final_google": 1.0078,
+      "final_now": 1.0193,
+      "market": 1.0508,
+      "model_google": 1.0741,
+      "model_now": 1.1086,
+      "past_only_google": 1.1755,
+      "past_only_now": 1.2561
+    },
+    "past_only_google_minus_now": {
+      "ci95": [
+        -0.10637,
+        -0.05863
+      ],
+      "mean": -0.08063
+    },
+    "predictions": 1771,
+    "trades_google": {
+      "cents_per_day": {
+        "ci95": [
+          141.4458,
+          277.07054
+        ],
+        "mean": 211.0135
+      },
+      "cents_per_trade": 4.742,
+      "trades": 4450
+    },
+    "trades_now": {
+      "cents_per_day": {
+        "ci95": [
+          56.37892,
+          189.94984
+        ],
+        "mean": 124.5939
+      },
+      "cents_per_trade": 3.342,
+      "trades": 3728
+    },
+    "weather_model_google_minus_market": {
+      "ci95": [
+        -0.01487,
+        0.058
+      ],
+      "mean": 0.02324
+    },
+    "weather_model_google_minus_now": {
+      "ci95": [
+        -0.05535,
+        -0.01397
+      ],
+      "mean": -0.03453
+    }
+  },
+  "scored_utc": "2026-12-25T01:28:05Z",
+  "unsettled": 0
+}

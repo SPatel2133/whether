@@ -1,0 +1,166 @@
+# Experiment v6: do blended weather odds add anything to the market's, in 13 cities this project had never opened?
+# Registered in docs/v6-preregistration.md. The [registered] tables are frozen: sealing and scoring refuse to run if any value changes.
+experiment_id = "v6-new-cities"
+
+[registered]
+registered_on = "2026-12-23"
+window_start = "2026-08-14"
+window_end = "2026-12-21"      # 130 days
+cutoffs = [8, 11]              # local time; 14:00 is left out because the model added nothing there
+hrrr_runs = [9, 12, 15]        # UTC
+min_predictions = 2000         # of at most 3,380
+prob_floor = 1e-4
+
+[registered.model]
+sha256 = "528fa9f52b5c1b70a6ad12fa6f4e7ccf7d0dc27c053ac0ec603dd10c61c5d392"    # of evidence/v6-new-cities/model.json
+training_cities = ["aus", "chi", "lax", "mia", "phil"]
+trained_until = "2026-08-13"
+
+[registered.model.weights]     # powers of the market's and the model's odds, fitted on five other cities before 2026-08-14
+h08 = [0.8572, 0.3731]
+h11 = [0.9242, 0.2856]
+
+[registered.trades]            # pretend trades at the listed price, one contract each
+delay_min = 2                  # prices are read two minutes after the odds
+model_edge_c = 5               # the model alone must see this much after the fee, in cents
+mix_edge_c = 1                 # and so must the mix
+
+[registered.decision]          # first question: mix better than market. Only if yes, second question: profit per day above zero.
+block_days = 7
+bootstrap_reps = 2000
+seed = 20260813
+
+[registered.cities.atl]
+series = "KXHIGHTATL"
+station = "KATL"
+asos = "ATL"
+phrase = "CLIATL"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 33.63
+lon = -84.442
+
+[registered.cities.bos]
+series = "KXHIGHTBOS"
+station = "KBOS"
+asos = "BOS"
+phrase = "CLIBOS"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 42.361
+lon = -71.01
+
+[registered.cities.dal]
+series = "KXHIGHTDAL"
+station = "KDFW"
+asos = "DFW"
+phrase = "CLIDFW"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 32.898
+lon = -97.019
+
+[registered.cities.dc]
+series = "KXHIGHTDC"
+station = "KDCA"
+asos = "DCA"
+phrase = "CLIDCA"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 38.847
+lon = -77.035
+
+[registered.cities.hou]
+series = "KXHIGHTHOU"
+station = "KHOU"
+asos = "HOU"
+phrase = "CLIHOU"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.638
+lon = -95.282
+
+[registered.cities.lv]
+series = "KXHIGHTLV"
+station = "KLAS"
+asos = "LAS"
+phrase = "CLILAS"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 36.072
+lon = -115.163
+
+[registered.cities.min]
+series = "KXHIGHTMIN"
+station = "KMSP"
+asos = "MSP"
+phrase = "CLIMSP"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 44.883
+lon = -93.229
+
+[registered.cities.nola]
+series = "KXHIGHTNOLA"
+station = "KMSY"
+asos = "MSY"
+phrase = "CLIMSY"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.993
+lon = -90.251
+
+[registered.cities.okc]
+series = "KXHIGHTOKC"
+station = "KOKC"
+asos = "OKC"
+phrase = "CLIOKC"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 35.389
+lon = -97.601
+
+[registered.cities.phx]
+series = "KXHIGHTPHX"
+station = "KPHX"
+asos = "PHX"
+phrase = "CLIPHX"
+timezone = "America/Phoenix"
+standard_offset = -7
+lat = 33.428
+lon = -112.004
+
+[registered.cities.satx]
+series = "KXHIGHTSATX"
+station = "KSAT"
+asos = "SAT"
+phrase = "CLISAT"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.544
+lon = -98.484
+
+[registered.cities.sea]
+series = "KXHIGHTSEA"
+station = "KSEA"
+asos = "SEA"
+phrase = "CLISEA"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 47.445
+lon = -122.314
+
+[registered.cities.sfo]
+series = "KXHIGHTSFO"
+station = "KSFO"
+asos = "SFO"
+phrase = "CLISFO"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 37.62
+lon = -122.365
+
+[paths]
+data_dir = "data/v6-new"
+outcomes = "data/v6-new/outcomes.json"
+evidence_dir = "evidence/v6-new-cities"

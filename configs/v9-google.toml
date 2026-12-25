@@ -1,0 +1,160 @@
+# Experiment v9: does Google's WeatherNext 3 make the weather model better, in 13 cities on days no version has opened? Registered in
+# docs/v9-preregistration.md. The [registered] tables are frozen: sealing and scoring refuse to run if any value, or the code of the method, changes.
+experiment_id = "v9-google"
+
+[registered]
+registered_on = "2026-12-24"
+cutoffs = [8, 11]                  # local time
+hrrr_runs = [9, 12, 15]            # UTC
+min_predictions = 2000             # of at most 2,600
+
+[registered.method]                # sha256 of the code that turns inputs into odds
+"forecast_lab/blend.py" = "58a51675e3fe3ef0c3b6a1f8f3b095c90b4c43b919d223a0465f6c72ffdf03ec"
+"forecast_lab/edge.py" = "e3ea6ca07e5a1cf76f1b076e11141c0259dae80e54093c67e6fda11f356b8922"
+"forecast_lab/wnext.py" = "91d5895dc3c04b6f1dd637247cbe2c32e300ec53414e62d9fab3f86abe571c2c"
+
+[registered.trades]                # pretend trades, one contract each, at the listed price two minutes after the cutoff
+edge_c = 1                         # least expected gain after the fee, in cents
+
+[registered.decision]
+block_days = 7
+bootstrap_reps = 2000
+seed = 20260813
+
+[registered.groups.summer]
+window_start = "2026-05-06"        # the day after the last day opened by the young-market check
+window_end = "2026-08-13"          # the day before v6's first day
+
+[registered.groups.summer.cities.atl]
+series = "KXHIGHTATL"
+station = "KATL"
+asos = "ATL"
+name = "Atlanta"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 33.63
+lon = -84.442
+
+[registered.groups.summer.cities.bos]
+series = "KXHIGHTBOS"
+station = "KBOS"
+asos = "BOS"
+name = "Boston"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 42.361
+lon = -71.01
+
+[registered.groups.summer.cities.dal]
+series = "KXHIGHTDAL"
+station = "KDFW"
+asos = "DFW"
+name = "Dallas"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 32.898
+lon = -97.019
+
+[registered.groups.summer.cities.dc]
+series = "KXHIGHTDC"
+station = "KDCA"
+asos = "DCA"
+name = "Washington DC"
+timezone = "America/New_York"
+standard_offset = -5
+lat = 38.847
+lon = -77.035
+
+[registered.groups.summer.cities.hou]
+series = "KXHIGHTHOU"
+station = "KHOU"
+asos = "HOU"
+name = "Houston"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.638
+lon = -95.282
+
+[registered.groups.summer.cities.lv]
+series = "KXHIGHTLV"
+station = "KLAS"
+asos = "LAS"
+name = "Las Vegas"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 36.072
+lon = -115.163
+
+[registered.groups.summer.cities.min]
+series = "KXHIGHTMIN"
+station = "KMSP"
+asos = "MSP"
+name = "Minneapolis"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 44.883
+lon = -93.229
+
+[registered.groups.summer.cities.nola]
+series = "KXHIGHTNOLA"
+station = "KMSY"
+asos = "MSY"
+name = "New Orleans"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.993
+lon = -90.251
+
+[registered.groups.summer.cities.okc]
+series = "KXHIGHTOKC"
+station = "KOKC"
+asos = "OKC"
+name = "Oklahoma City"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 35.389
+lon = -97.601
+
+[registered.groups.summer.cities.phx]
+series = "KXHIGHTPHX"
+station = "KPHX"
+asos = "PHX"
+name = "Phoenix"
+timezone = "America/Phoenix"
+standard_offset = -7
+lat = 33.428
+lon = -112.004
+
+[registered.groups.summer.cities.satx]
+series = "KXHIGHTSATX"
+station = "KSAT"
+asos = "SAT"
+name = "San Antonio"
+timezone = "America/Chicago"
+standard_offset = -6
+lat = 29.544
+lon = -98.484
+
+[registered.groups.summer.cities.sea]
+series = "KXHIGHTSEA"
+station = "KSEA"
+asos = "SEA"
+name = "Seattle"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 47.445
+lon = -122.314
+
+[registered.groups.summer.cities.sfo]
+series = "KXHIGHTSFO"
+station = "KSFO"
+asos = "SFO"
+name = "San Francisco"
+timezone = "America/Los_Angeles"
+standard_offset = -8
+lat = 37.62
+lon = -122.365
+
+[paths]
+data_dir = "data/v9-google"
+evidence_dir = "evidence/v9-google"

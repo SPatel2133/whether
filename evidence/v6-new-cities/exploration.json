@@ -1,0 +1,230 @@
+{
+ "note": "Exploration on the five original cities, 2026-08-14 to 2026-12-21, from the test's own code. These days were looked at many times and confirm nothing.",
+ "test_code_on_the_five_cities": {
+  "adds_information": true,
+  "by_city": {
+   "aus": {
+    "log_loss": {
+     "market": 0.9441,
+     "mix": 0.9286,
+     "model": 1.0522
+    },
+    "mix_minus_market": {
+     "ci95": [
+      -0.04244,
+      0.01247
+     ],
+     "mean": -0.01549
+    },
+    "predictions": 256,
+    "profit_per_day_c": {
+     "ci95": [
+      -3.50368,
+      13.48746
+     ],
+     "mean": 4.96938
+    },
+    "profit_per_trade_c": 4.245,
+    "profit_total_dollars": 6.41,
+    "trades": 151
+   },
+   "chi": {
+    "log_loss": {
+     "market": 0.9305,
+     "mix": 0.9098,
+     "model": 0.9874
+    },
+    "mix_minus_market": {
+     "ci95": [
+      -0.04353,
+      0.0056
+     ],
+     "mean": -0.02076
+    },
+    "predictions": 254,
+    "profit_per_day_c": {
+     "ci95": [
+      -6.31505,
+      16.34108
+     ],
+     "mean": 5.435
+    },
+    "profit_per_trade_c": 3.969,
+    "profit_total_dollars": 7.07,
+    "trades": 178
+   },
+   "lax": {
+    "log_loss": {
+     "market": 0.8985,
+     "mix": 0.8781,
+     "model": 0.9523
+    },
+    "mix_minus_market": {
+     "ci95": [
+      -0.03571,
+      -0.00531
+     ],
+     "mean": -0.02034
+    },
+    "predictions": 258,
+    "profit_per_day_c": {
+     "ci95": [
+      -5.2983,
+      13.1266
+     ],
+     "mean": 3.67791
+    },
+    "profit_per_trade_c": 2.396,
+    "profit_total_dollars": 4.74,
+    "trades": 198
+   },
+   "mia": {
+    "log_loss": {
+     "market": 0.956,
+     "mix": 0.949,
+     "model": 1.0503
+    },
+    "mix_minus_market": {
+     "ci95": [
+      -0.02998,
+      0.01735
+     ],
+     "mean": -0.007
+    },
+    "predictions": 256,
+    "profit_per_day_c": {
+     "ci95": [
+      -13.26636,
+      12.0744
+     ],
+     "mean": -0.65364
+    },
+    "profit_per_trade_c": -0.482,
+    "profit_total_dollars": -0.84,
+    "trades": 175
+   },
+   "phil": {
+    "log_loss": {
+     "market": 0.902,
+     "mix": 0.8868,
+     "model": 1.024
+    },
+    "mix_minus_market": {
+     "ci95": [
+      -0.03537,
+      0.00509
+     ],
+     "mean": -0.01515
+    },
+    "predictions": 252,
+    "profit_per_day_c": {
+     "ci95": [
+      -1.99783,
+      19.01607
+     ],
+     "mean": 8.21612
+    },
+    "profit_per_trade_c": 6.056,
+    "profit_total_dollars": 10.6,
+    "trades": 175
+   }
+  },
+  "by_cutoff": {
+   "11": {
+    "log_loss": {
+     "market": 0.8773,
+     "mix": 0.8572,
+     "model": 0.9493
+    },
+    "mix_minus_market": {
+     "ci95": [
+      -0.03074,
+      -0.00923
+     ],
+     "mean": -0.02006
+    },
+    "predictions": 642,
+    "profit_per_day_c": {
+     "ci95": [
+      -4.08234,
+      26.38153
+     ],
+     "mean": 11.94775
+    },
+    "profit_per_trade_c": 3.922,
+    "profit_total_dollars": 15.41,
+    "trades": 393
+   },
+   "8": {
+    "log_loss": {
+     "market": 0.9758,
+     "mix": 0.9644,
+     "model": 1.0778
+    },
+    "mix_minus_market": {
+     "ci95": [
+      -0.02557,
+      0.00267
+     ],
+     "mean": -0.01138
+    },
+    "predictions": 634,
+    "profit_per_day_c": {
+     "ci95": [
+      -5.8642,
+      24.25305
+     ],
+     "mean": 9.66423
+    },
+    "profit_per_trade_c": 2.596,
+    "profit_total_dollars": 12.56,
+    "trades": 484
+   }
+  },
+  "experiment_id": "v6-new-cities",
+  "makes_pretend_money": false,
+  "overall": {
+   "log_loss": {
+    "market": 0.9262,
+    "mix": 0.9105,
+    "model": 1.0131
+   },
+   "mix_minus_market": {
+    "ci95": [
+     -0.02586,
+     -0.00436
+    ],
+    "mean": -0.01575
+   },
+   "predictions": 1276,
+   "profit_per_day_c": {
+    "ci95": [
+     -3.44619,
+     46.47448
+    ],
+    "mean": 21.52008
+   },
+   "profit_per_trade_c": 3.19,
+   "profit_total_dollars": 27.98,
+   "trades": 877
+  },
+  "unsettled": 0
+ },
+ "trading_rules_tried": [
+  "model>= 0c mix>=0c: 1871 trades +0.92c each $+17.26 | per day +13.5c [-23.5,+46.7] | sd/day 175",
+  "model>= 0c mix>=1c: 1302 trades +1.05c each $+13.65 | per day +10.7c [-21.4,+40.3] | sd/day 159",
+  "model>= 0c mix>=2c:  914 trades +1.73c each $+15.81 | per day +12.4c [-13.8,+37.1] | sd/day 142",
+  "model>= 3c mix>=0c: 1279 trades +1.86c each $+23.73 | per day +18.5c [-14.2,+46.4] | sd/day 164",
+  "model>= 3c mix>=1c: 1028 trades +2.21c each $+22.73 | per day +17.8c [-9.9,+42.9] | sd/day 145",
+  "model>= 3c mix>=2c:  831 trades +2.04c each $+16.95 | per day +13.2c [-12.0,+36.5] | sd/day 135",
+  "model>= 5c mix>=0c: 1102 trades +2.47c each $+27.27 | per day +21.3c [-8.3,+47.5] | sd/day 160",
+  "model>= 5c mix>=1c:  871 trades +3.34c each $+29.06 | per day +22.7c [-0.4,+43.5] | sd/day 139",
+  "model>= 5c mix>=2c:  705 trades +3.20c each $+22.54 | per day +17.6c [-3.0,+37.2] | sd/day 127",
+  "model>= 8c mix>=0c:  910 trades +2.38c each $+21.68 | per day +16.9c [-8.4,+39.7] | sd/day 147",
+  "model>= 8c mix>=1c:  716 trades +2.79c each $+19.97 | per day +15.6c [-4.7,+33.6] | sd/day 130",
+  "model>= 8c mix>=2c:  571 trades +2.48c each $+14.15 | per day +11.1c [-7.0,+28.7] | sd/day 117",
+  "model>=10c mix>=0c:  824 trades +2.60c each $+21.42 | per day +16.7c [-9.0,+40.6] | sd/day 143",
+  "model>=10c mix>=1c:  649 trades +2.78c each $+18.05 | per day +14.1c [-7.5,+33.6] | sd/day 124",
+  "model>=10c mix>=2c:  514 trades +2.57c each $+13.23 | per day +10.3c [-7.7,+27.0] | sd/day 113"
+ ]
+}

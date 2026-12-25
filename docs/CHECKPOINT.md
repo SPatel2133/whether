@@ -84,3 +84,18 @@ Do not look up results for the window before step 5.
 Scored on 2026-12-23 (`evidence/v5-weather/REPORT.md`): supported at 08:00. The frozen model is `evidence/v5-weather/model.json`, one per cutoff.
 `scripts/v5_weather.py` has every step. The IEM archive refuses more than a few new connections in a row and slows down large requests, so
 the downloader keeps one connection open and can be rerun. Its data goes to `data/v5-weather/`, which git ignores.
+
+## v6: blended forecasts, 13 new cities
+Scored on 2026-12-23 (`evidence/v6-new-cities/REPORT.md`): no to both registered questions. `scripts/v6_new_cities.py` has every step (nbm, models, readings, prices,
+seal, score), `scripts/v6_recheck.py` the attempts to break the result and `scripts/v6_against_v5.py` the comparison with v5. Data goes to `data/v6-new/`, which git
+ignores. Open-Meteo allows 10,000 calls a day, counted per city, so the forecasts of 13 cities take two days.
+
+## v7: learning how far to lean away from the market
+Scored on 2026-12-24 (`evidence/v7-forward/REPORT.md`): better odds than the market in six new cities, profit not shown. `scripts/v7_forward.py` has every step
+(`--group` chooses the cities to download), `scripts/v7_recheck.py` the attempts to break it. The method is `forecast_lab/edge.py`, frozen by hash in the config. Data goes to
+`data/v7/`, which git ignores. Every source it reads stays available afterwards, so a test on future days needs no daily collector.
+
+## v9: Google's WeatherNext 3
+Scored on 2026-12-24 (`evidence/v9-google/REPORT.md`): three yeses on unseen days from May to August 2026. `scripts/v9_google.py` has every step, `scripts/v9_recheck.py` the attempts to break it. The method is
+`forecast_lab/wnext.py` on top of `edge.py`, frozen by hash. The `google` step needs `zarr`, `obstore`, an account Google has approved for WeatherNext, and `gcloud auth login`; the bucket is free to read. Data goes to `data/v9-google/`.
+Not yet built in: Google's 10th to 90th percentile range as a width input, which helped on days already used.
